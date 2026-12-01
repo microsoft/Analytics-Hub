@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Analytics Hub YouTube Snapshot uses read-only channel authorization to publish channel performance reporting.">
+  <meta name="color-scheme" content="light dark">
+  <title>Analytics Hub YouTube Snapshot</title>
+  <link rel="canonical" href="https://microsoft.github.io/Analytics-Hub/youtube-analytics/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="oauth.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="../">Analytics Hub</a>
+    <nav aria-label="YouTube Snapshot">
+      <a href="./" aria-current="page">About</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+  <main id="content">
+    <h1>Analytics Hub YouTube Snapshot</h1>
+    <p class="lead">Read-only channel reporting for the Analytics Hub team. This integration retrieves the MSFTAnalyticsHub channel's performance metrics and publishes them in the Hub's video analytics dashboard.</p>
+    <p><a href="../pages-analytics/video.html">View channel analytics</a> &middot; <a href="https://www.youtube.com/channel/UC5vdN46PuzU-kYdZQAEO_BA">View the YouTube channel</a></p>
+
+    <h2>What the integration does</h2>
+    <p>A channel administrator authorizes a scheduled GitHub Actions collector to read YouTube Analytics reports and channel/video metadata. The collector stores reporting history and exports data for the Hub dashboard. Visitors do not need to sign in or connect their own channels.</p>
+    <p>The configured reports cover views, watch time, average viewing duration and percentage, subscriber gains and losses, and channel/video information. Estimated revenue collection is disabled in the current workflow.</p>
+
+    <h2>Read-only access</h2>
+    <p>The integration requests these two Google OAuth permissions:</p>
+    <dl>
+      <dt><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></dt>
+      <dd>Read performance reports for the authorized YouTube channel.</dd>
+      <dt><code>https://www.googleapis.com/auth/youtube.readonly</code></dt>
+      <dd>Read channel and video information and support YouTube Analytics queries.</dd>
+    </dl>
+    <p>The collector does not upload, edit or delete videos, post comments, or change channel settings. Its configured target is the MSFTAnalyticsHub channel, not a visitor's channel.</p>
+
+    <h2>The reporting output is public</h2>
+    <p>Channel/video metrics and metadata exported by this collector are published on this website and in the public Analytics-Hub GitHub repository, including its JSON and SQLite reporting files and retained Git history. Channel administrators should authorize this integration only when those outputs are approved for public release.</p>
+    <p>OAuth credentials are stored separately as GitHub Actions secrets, not in the reporting files. Read the <a href="privacy.html">privacy and data-use notice</a> for the fields collected, storage, sharing, retention and revocation details.</p>
+
+    <h2>Support and access control</h2>
+    <p>Use the <a href="../feedback/">Hub feedback page</a> to contact the maintainers, or <a href="https://github.com/microsoft/Analytics-Hub/issues">open a repository issue</a> for a non-sensitive problem. Never post credentials or private channel information in a public issue.</p>
+    <p>A channel administrator can revoke the integration through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access stops future authorized collection; it does not automatically remove published reports or their copies.</p>
+  </main>
+  <footer>
+    <a href="privacy.html">Privacy and data use</a>
+    <a href="terms.html">Terms of use</a>
+    <a href="../feedback/">Contact the maintainers</a>
+    <span>Last updated December 1, 2026</span>
+  </footer>
+</body>
+</html>

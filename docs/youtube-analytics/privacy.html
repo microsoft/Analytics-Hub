@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy and data-use notice for the Analytics Hub YouTube Snapshot integration.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy and data use - Analytics Hub YouTube Snapshot</title>
+  <link rel="canonical" href="https://microsoft.github.io/Analytics-Hub/youtube-analytics/privacy.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="oauth.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="../">Analytics Hub</a>
+    <nav aria-label="YouTube Snapshot">
+      <a href="./">About</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+  <main id="content">
+    <h1>Privacy and data use</h1>
+    <p class="lead">This notice describes the Analytics Hub YouTube Snapshot collector for the MSFTAnalyticsHub channel. It is not a request for visitors to connect their own YouTube accounts.</p>
+
+    <h2>Access and information collected</h2>
+    <p>A channel administrator grants the collector the <code>yt-analytics.readonly</code> and <code>youtube.readonly</code> OAuth scopes. The collector reads channel performance reports and channel/video metadata from Google's YouTube Analytics API and YouTube Data API.</p>
+    <ul>
+      <li>Aggregate daily and per-video views, estimated minutes watched, average view duration and percentage, and subscriber gains and losses.</li>
+      <li>Channel identifier, title, URL, publication date, view count, subscriber count and video count.</li>
+      <li>Video identifiers, titles, URLs, thumbnails, publication dates and view counts, plus reporting dates and collection timestamps.</li>
+    </ul>
+    <p>The current workflow does not request the monetary-reporting scope and disables estimated revenue collection. The collector does not request Gmail, Drive or advertising permissions, and it does not retrieve individual viewer identities or subscriber lists.</p>
+    <p>Read-only channel access can expose metadata for non-public uploads to the authorized administrator. The collector does not provide a public/private-video approval workflow. Do not connect a channel unless the metadata and aggregates it returns are approved for public reporting.</p>
+
+    <h2>Purpose and public sharing</h2>
+    <p>The data is used to report the reach and engagement of Analytics Hub videos. The collector does not use Google user data for advertising, sell it, or use it to train AI models.</p>
+    <p><strong>The exported reporting data is public.</strong> Channel/video metadata and aggregate performance metrics are published on GitHub Pages and in the public <a href="https://github.com/microsoft/Analytics-Hub">Analytics-Hub repository</a>. This includes <code>docs/data/youtube-analytics.json</code>, <code>docs/data/youtube-analytics.sqlite</code>, and previous versions retained in Git history. Anyone can view, download or copy these outputs.</p>
+    <p>The integration uses Google to provide the APIs and authorization, and GitHub to run the collector, store reporting history and host the dashboard. Their own service and privacy terms apply. This integration's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+    <h2>Credentials and security</h2>
+    <p>The OAuth client secret and refresh token are stored as GitHub Actions secrets. Short-lived access tokens are used by the running collector to make authorized API requests. Credentials are not intentionally included in the exported reporting data. Access to the repository's secret configuration is restricted by GitHub repository permissions.</p>
+    <p>Never send a password, OAuth client secret, authorization code, access token or refresh token through a public repository issue or the reporting dashboard.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>The JSON export is replaced when a collection completes. The SQLite database retains reporting history, and Git retains previous committed versions. There is no automatic expiration or complete-history deletion schedule in the current collector.</p>
+    <p>For a data-removal request, contact the maintainers through the <a href="../feedback/">Hub feedback page</a>. The maintainers can assess removal from outputs they control. Removal from the current dashboard does not by itself remove Git history, caches, forks or copies already downloaded by others; complete removal of public copies cannot be guaranteed.</p>
+
+    <h2>Revoke access</h2>
+    <p>A channel administrator can remove this app's access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation prevents future API collection using that authorization. It does not automatically delete already published information. Contact the maintainers separately about removal.</p>
+
+    <h2>Visitors to these information pages</h2>
+    <p>These app-information, privacy and terms pages do not load a YouTube sign-in flow, Clarity tag, video embed or custom analytics collector. GitHub Pages still processes ordinary website requests under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Other Analytics Hub pages may have their own analytics and privacy controls.</p>
+  </main>
+  <footer>
+    <a href="./">About the integration</a>
+    <a href="terms.html">Terms of use</a>
+    <a href="../feedback/">Contact the maintainers</a>
+    <span>Last updated December 1, 2026</span>
+  </footer>
+</body>
+</html>
