@@ -21,7 +21,7 @@ A daily, deterministic feed of REAL changes to public Microsoft Copilot guidance
 - **`changes[]` — what actually moved.** Only pages/items that changed since the prior scan. This is the list to answer "what changed recently?" Each entry has `date, product, area, title, change, changeType, before, after, severity, url, kind, tags`.
 - **`catalog[]` — current state for grounding.** The current ms.date/status + url of every tracked page/item. Use this to answer "what is the current guidance/status/source for X?" Do NOT treat catalog rows as changes.
 
-Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, copilot-credits, licensing, admin-center, in-development, teams, copilot-studio, api, copilot-chat, analytics, adoption, openai, ga, insights, compliance, dashboard, preview, worldwide).
+Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, licensing, copilot-credits, admin-center, in-development, teams, api, copilot-studio, copilot-chat, ga, analytics, adoption, insights, openai, compliance, dashboard, worldwide, preview).
 
 ## Sources
 
@@ -31,16 +31,16 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - docs.github.com (GitHub Copilot docs)
 - FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec (FOCUS releases)
 
-## Most recent changes (sample — see the data endpoint for all 1847; catalog holds 1313 current-state rows)
+## Most recent changes (sample — see the data endpoint for all 1859; catalog holds 1315 current-state rows)
 
-- [2026-11-28] (silent-edit) Copilot Studio: Data loss prevention for Copilot Studio — 19257 chars → 19253 chars (-4) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention
-- [2026-11-28] (silent-edit) Copilot Studio: Copilot Studio billing and licensing — 8377 chars → 8373 chars (-4) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/billing-licensing
-- [2026-11-28] (silent-edit) Copilot in Teams: Copilot Studio requirements and quotas — 18999 chars → 18995 chars (-4) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-quotas
-- [2026-11-28] (silent-edit) Copilot Studio: Requirements Licensing Gcc — 17446 chars → 17442 chars (-4) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-gcc
-- [2026-11-28] (silent-edit) Copilot in Teams: Requirements Licensing Subscriptions — 7404 chars → 7400 chars (-4) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-licensing-subscriptions
-- [2026-11-27] (silent-edit) Copilot Studio: Admin Agent Inventory — 12152 chars → 12188 chars (+36) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-agent-inventory
-- [2026-11-27] (silent-edit) Copilot Studio: Analytics Agent Evaluation Create — 15359 chars → 15376 chars (+17) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create
-- [2026-11-27] (silent-edit) Copilot Studio: Analytics Agent Evaluation Edit — 7024 chars → 7041 chars (+17) — https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-edit
+- [2026-12-01] (silent-edit) Purview: Copilot In Purview Posture Agent Get Started — 13678 chars → 13856 chars (+178) — https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started
+- [2026-11-30] (item-added) Copilot in Teams: Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes —  → In development — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=582254
+- [2026-11-30] (item-added) Microsoft 365 Copilot (general): Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot —  → In development — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=581795
+- [2026-11-30] (item-added) Viva Insights: Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot —  → In development — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=581736
+- [2026-11-30] (revised) Viva Insights: Copilot Latest Usage — 2026-08-06T00:00:00Z → 2026-11-30T00:00:00Z — https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-latest-usage
+- [2026-11-30] (status-changed) Copilot in Excel: Microsoft 365 Copilot (Microsoft 365): Accounting skills — In development → Launched — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=578864
+- [2026-11-30] (status-changed) Models: Power Apps: Manage model-driven app AI features from consolidated settings — In development → Rolling out — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=574104
+- [2026-11-30] (status-changed) Copilot in Excel: Excel: Excel canvas — Rolling out → Launched — https://www.microsoft.com/en-us/microsoft-365/roadmap?featureid=569424
 
 ## Links
 
@@ -48,4 +48,4 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - Data endpoint: https://microsoft.github.io/Analytics-Hub/community/learning-feed/feed-data.json
 - Repository (MIT): https://github.com/microsoft/Analytics-Hub
 
-_Generated 2026-11-30T12:18:28.271Z. Confirm any change against its linked source before acting._
+_Generated 2026-12-01T12:19:13.339Z. Confirm any change against its linked source before acting._

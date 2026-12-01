@@ -1,7 +1,59 @@
 {
-  "runAt": "2026-11-30T12:17:54.407Z",
+  "runAt": "2026-12-01T12:18:42.387Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "582254",
+      "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
+      "status": "In development",
+      "description": "<p>Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting’s sensitivity, keeping confidential content protected end to end.</p>",
+      "created": "2026-11-30T23:56:15",
+      "modified": "2026-11-30T23:56:15",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD",
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Microsoft Teams",
+        "General Availability"
+      ],
+      "descHash": "3cbd483028f885cc"
+    },
+    {
+      "id": "581795",
+      "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
+      "status": "In development",
+      "description": "<h3>Customize how citations are copied</h3>\n<p>Choose whether citations are included when you copy a Copilot response.</p>\n<p>Keep <strong>Copy with sources</strong> turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that’s ready to paste and reuse without removing citations manually.</p>\n<p><strong>Copy citations is on by default</strong></p>",
+      "created": "2026-11-30T23:56:15",
+      "modified": "2026-11-30T23:56:15",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "82ff69478b24d518"
+    },
+    {
+      "id": "581736",
+      "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
+      "status": "In development",
+      "description": "<p>Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"</p>",
+      "created": "2026-11-30T23:56:15",
+      "modified": "2026-11-30T23:56:15",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "135dca10edc70dc2"
+    },
     {
       "id": "578862",
       "title": "Microsoft Viva: Access Management for Copilot Analytics",
@@ -441,10 +493,10 @@
     {
       "id": "578864",
       "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p><strong>Streamline corporate accounting work</strong></p>\n<p>New accounting capabilities in Excel and Cowork help accountants spend less time on repetitive, manual tasks in the places they already work, including:</p>\n<p>•\t<strong>Reconcile accounts with confidence:</strong> Compare balances and transactions, identify discrepancies, and prepare reconciling items for review.</p>\n<p>•\t<strong>Prepare journal entries faster:</strong> Draft accruals, reclassifications, allocations, reversals, and recurring entries, with checks for required inputs and balanced entries.</p>\n<p>•\t<strong>Turn results into clear reporting:</strong> Analyze financial performance against plan, identify key drivers, and prepare reporting that explains what changed and why.</p>\n<p>Additional capabilities span audit, tax, FP&amp;A, compliance, and training. Learn more about the full set of accounting capabilities here.</p>\n<p>Accountants are already putting these capabilities to work. In seven days of limited Insiders availability, more than 8,000 unique users invoked accounting skills over 44,000 times across more than 18,000 Copilot conversations.<br>\nAcross Excel and Cowork, finance professionals will also have the option to start an audit trail whenever they invoke an accounting capability. If selected, this will create a record in their chat history of what Copilot changed and why. This is available today in Excel and coming soon to Cowork.</p>",
       "created": "2026-11-05T23:59:28",
-      "modified": "2026-11-05T23:59:28",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -1709,10 +1761,10 @@
     {
       "id": "574104",
       "title": "Power Apps: Manage model-driven app AI features from consolidated settings",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Consolidated AI settings make it easier for makers and admins to find and manage AI capabilities for model-driven apps across two complementary surfaces.</p>\n<p>In Maker Studio, the <strong>Settings</strong> dialog in the model app form designer adds a new top-level <strong>Copilot and AI</strong> tab. Makers can see and adjust all available AI options for the app in one place instead of finding them scattered among all the other settings.</p>\n<p>In the Power Platform admin center, model-driven app AI settings are consolidated from <strong>Environment &gt; Settings</strong> into <strong>Copilot Hub &gt; Power Apps</strong>. This provides a central location for settings such as Generative pages, Copilot in apps, and the in-app AI skills. The in-app skill settings are organized into these groups:</p>\n<ul>\n<li><strong>Data entry:</strong> Form fill assistance.</li>\n<li><strong>Summary:</strong> Row summaries.</li>\n<li><strong>Data analysis:</strong> AI-generated charts and natural-language search and filtering.</li>\n</ul>\n<p>Labels and descriptions are aligned across Maker Studio and Copilot Hub so makers and admins can understand how the controls relate.</p>\n<p>As part of this consolidation, the old model-driven app AI switches under <strong>Environment &gt; Settings</strong> will also be retired and removed.</p>\n<h3>Availability</h3>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Release Channel</td>\n<td>Weekly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2610.3</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
       "created": "2026-10-13T23:01:05",
-      "modified": "2026-10-13T23:01:05",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -2642,10 +2694,10 @@
     {
       "id": "569424",
       "title": "Excel: Excel canvas",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>A Copilot-generated canvas that turns workbook data into a polished, interactive view of key visualizations, metrics, and insights. As workbook data changes, it automatically updates to reflect the latest information. Users can modify the canvas by chatting with Copilot.</p>",
       "created": "2026-09-01T22:59:38",
-      "modified": "2026-10-15T22:47:30",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -3120,7 +3172,7 @@
       "status": "In development",
       "description": "<p>Targeted Audience Surveys let change leaders launch a Copilot Pulse survey directly from the Copilot Dashboard to all licensed or active users. Audiences update automatically using Insights data and respect existing dashboard filters like organization and job function, with privacy protected through population-level reporting only. Pair adoption metrics with employee sentiment in just a few clicks.</p>",
       "created": "2026-07-29T23:07:26",
-      "modified": "2026-10-12T23:01:05",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -6724,7 +6776,7 @@
       "status": "In development",
       "description": "<p>This feature enables users to export fresher row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis at day level. #copilotcontrolsystem</p>",
       "created": "2026-01-14T00:00:47",
-      "modified": "2026-09-08T22:57:21",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -7538,10 +7590,10 @@
     {
       "id": "516575",
       "title": "Outlook: Triage your inbox on-the-go with Copilot voice for Outlook mobile",
-      "status": "Rolling out",
-      "description": "Stay on top of your inbox with the new Copilot voice experience in the Outlook mobile app. Ask Copilot to summarize your recent unread emails and then take action like flagging, pinning, archiving, or marking as read – all without the hassle of navigating your inbox by hand. You can interrupt or redirect Copilot at any point in the conversation.",
+      "status": "Launched",
+      "description": "<p>Stay on top of your inbox with the new Copilot voice experience in the Outlook mobile app. Ask Copilot to summarize your recent unread emails and then take action like flagging, pinning, archiving, or marking as read&nbsp;– all without the hassle of navigating your inbox by hand. You can interrupt or redirect Copilot at any point in the conversation.</p>",
       "created": "2025-11-18T17:15:10",
-      "modified": "2026-04-29T23:15:48",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -8064,10 +8116,10 @@
     {
       "id": "502540",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] ​​[DevX] Compliance sensitivity labels for custom connectors ",
-      "status": "In development",
-      "description": "Compliance sensitivity labels for custom connectors.",
+      "status": "Launched",
+      "description": "<p>Compliance sensitivity labels for custom connectors.</p>",
       "created": "2025-10-27T23:15:26",
-      "modified": "2025-10-27T23:15:26",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -9008,10 +9060,10 @@
     {
       "id": "502537",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Graph API enhancements for better Relevance & UX",
-      "status": "In development",
-      "description": "Graph API for custom connectors will provide the options to configure icons, visibility, connection metadata, property descriptions and more semantic labels for improved relevance and UX.",
+      "status": "Launched",
+      "description": "<p>Graph API for custom connectors will provide the options to configure icons, visibility, connection metadata, property descriptions and more semantic labels for improved relevance and UX.</p>",
       "created": "2025-10-01T23:01:01",
-      "modified": "2025-10-01T23:01:01",
+      "modified": "2026-11-30T23:56:15",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -11110,22 +11162,6 @@
         "Targeted Release"
       ],
       "descHash": "bf0af8b76ced0204"
-    },
-    {
-      "id": "483882",
-      "title": "PowerPoint: Designer is now part of Copilot, enhanced with new template and slide Suggestions.",
-      "status": "Launched",
-      "description": "Designer is now part of Copilot. Copilot Suggestions now brings you familiar Designer slide layout and presentation template suggestions in a vertical gallery, along with new capabilities.",
-      "created": "2025-03-04T23:15:18",
-      "modified": "2026-01-30T20:30:28",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Desktop",
-        "Microsoft Copilot (Microsoft 365)",
-        "PowerPoint",
-        "General Availability"
-      ],
-      "descHash": "32fffd7d19307d15"
     },
     {
       "id": "483356",
