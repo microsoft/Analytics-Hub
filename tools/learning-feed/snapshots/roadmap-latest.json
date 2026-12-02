@@ -1,16 +1,130 @@
 {
-  "runAt": "2026-12-01T12:18:42.387Z",
+  "runAt": "2026-12-02T12:17:01.278Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "582253",
+      "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
+      "status": "In development",
+      "description": "<p>Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365.</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Desktop",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "95b7a4c87944e611"
+    },
+    {
+      "id": "582069",
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
+      "status": "In development",
+      "description": "<p>In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization.</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft 365 app",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "c502b317e87b26f7"
+    },
+    {
+      "id": "582068",
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
+      "status": "In development",
+      "description": "<p>In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files.</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft 365 app",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "ce3d0836fbf3cebf"
+    },
+    {
+      "id": "582054",
+      "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
+      "status": "In development",
+      "description": "<p>We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp.</p>\n<p>Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content.</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Desktop",
+        "Mac",
+        "Microsoft Clipchamp",
+        "General Availability"
+      ],
+      "descHash": "20da9863f3961b2b"
+    },
+    {
+      "id": "581785",
+      "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
+      "status": "In development",
+      "description": "<p><strong>What's changing:</strong><br>\nMonitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day.</p>\n<p><strong>How this affects your organization:</strong></p>\n<p>Metrics and products supported in the Power Platform admin center:</p>\n<ol>\n<li>Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate</li>\n<li>Model-driven apps: app open success rate</li>\n<li>Cloud flows: success rate</li>\n<li>Copilot Studio agents: agent session success rate</li>\n</ol>\n<p>Metrics and products supported in the Microsoft 365 admin center:</p>\n<ol>\n<li>Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count</li>\n</ol>\n<p>Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit.</p>\n<p>These alert rules are not real time. Rules are checked hourly once data is available.</p>\n<p><strong>What you can do to prepare:</strong></p>\n<p>Pick the few resources where finding a problem the same day matters most.</p>\n<p>To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour.</p>\n<p>To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour.</p>\n<p>Learn more:<br>\nPower Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts</p>\n<p>Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Power Platform governance and administration",
+        "Microsoft 365 admin center",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "c2b12e86ce00864a"
+    },
+    {
+      "id": "581784",
+      "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
+      "status": "In development",
+      "description": "<p><strong>What's changing:</strong> Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to:</p>\n<ol>\n<li>Keep history beyond Monitor's 30-day window</li>\n<li>Share insights with operations colleagues who don't have access to Monitor</li>\n<li>Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk</li>\n</ol>\n<p><strong>How this affects your organization:</strong><br>\nSupported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps.<br>\nWhat each request covers: one environment, resource type, and 1–10 resource IDs. Dates must be at least one day old and within the last 30 days.<br>\nWhat isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included.<br>\nWho can export: Only tenant admins during the preview. Environment admins will be supported in a future release<br>\nWhat admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies.</p>\n<p><strong>What you can do to prepare:</strong></p>\n<ol>\n<li>Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available.</li>\n<li>Decide where exported data will be stored, who can access it and how long it's kept.</li>\n<li>List the resource IDs you want to export and set up a regular export schedule.</li>\n</ol>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Power Platform governance and administration",
+        "Microsoft 365 admin center",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "7e4981ca56183319"
+    },
+    {
+      "id": "580874",
+      "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
+      "status": "In development",
+      "description": "<p>Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player.</p>",
+      "created": "2026-12-01T23:59:32",
+      "modified": "2026-12-01T23:59:32",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Clipchamp",
+        "General Availability"
+      ],
+      "descHash": "014f911f9d39027a"
+    },
     {
       "id": "582254",
       "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
       "status": "In development",
       "description": "<p>Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting’s sensitivity, keeping confidential content protected end to end.</p>",
       "created": "2026-11-30T23:56:15",
-      "modified": "2026-11-30T23:56:15",
+      "modified": "2026-12-01T23:59:32",
       "tags": [
-        "Worldwide (Standard Multi-Tenant)",
         "GCC",
         "GCC High",
         "DoD",
@@ -18,6 +132,7 @@
         "Desktop",
         "iOS",
         "Mac",
+        "Web",
         "Microsoft Teams",
         "General Availability"
       ],
@@ -2416,10 +2531,10 @@
     {
       "id": "571299",
       "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.</p>",
       "created": "2026-09-15T23:00:36",
-      "modified": "2026-11-04T00:02:09",
+      "modified": "2026-12-01T23:59:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -2711,10 +2826,10 @@
     {
       "id": "569214",
       "title": "Microsoft Teams: Copilot Chat for chats, channels, calls, and meetings in GCC, GCC High, and DoD",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.</p>",
       "created": "2026-09-01T22:59:38",
-      "modified": "2026-10-27T23:05:02",
+      "modified": "2026-12-01T23:59:32",
       "tags": [
         "GCC",
         "GCC High",
@@ -11492,7 +11607,7 @@
       "status": "In development",
       "description": "<p>This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem</p>",
       "created": "2024-12-11T00:15:40",
-      "modified": "2026-10-13T23:01:05",
+      "modified": "2026-12-01T23:59:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
