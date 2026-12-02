@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const vm = require('node:vm');
+const SubAppAnalytics = require('../docs/pages-analytics/subapp-analytics.js');
 
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
@@ -13,10 +14,15 @@ const base = 'https://microsoft.github.io/Analytics-Hub/';
 
 function analyticsContext() {
   const tbody = { innerHTML: '' };
-  const context = { document: { getElementById: () => tbody } };
+  const context = {
+    URL, SubAppAnalytics,
+    document: { getElementById: id => id === 'subapp-tbody' ? tbody : null },
+  };
   vm.createContext(context);
   vm.runInContext(app.slice(0, app.indexOf('// Quick preview numbers')), context);
-  vm.runInContext(app.slice(app.indexOf('function renderSubAppRankings('),
+  vm.runInContext(app.slice(app.indexOf('function escapeHtml('),
+    app.indexOf('function isoTodayFromLastUpdated(')), context);
+  vm.runInContext(app.slice(app.indexOf('// ------------------------------------------------------------ sub-app rankings'),
     app.indexOf('// ------------------------------------------------------------ cowork billing tab')), context);
   vm.runInContext('function fmt(n) { return String(n); }', context);
   return { context, tbody };
@@ -36,9 +42,9 @@ test('both requested families render in sub-app rankings without changing existi
       ] },
     ] } },
   });
-  assert.match(tbody.innerHTML, /Cowork Super User<\/td>\s*<td class="num">8<\/td>/);
-  assert.match(tbody.innerHTML, /Cowork Credit Forecasting<\/td>\s*<td class="num">5<\/td>\s*<td class="num">7<\/td>/);
-  assert.match(tbody.innerHTML, /Copilot ROI Calculator<\/td>\s*<td class="num">3<\/td>/);
+  assert.match(tbody.innerHTML, /Cowork Super User<\/button><\/td>\s*<td class="num">8<\/td>/);
+  assert.match(tbody.innerHTML, /Cowork Credit Forecasting<\/button><\/td>\s*<td class="num">5<\/td>\s*<td class="num">7<\/td>/);
+  assert.match(tbody.innerHTML, /Copilot ROI Calculator<\/button><\/td>\s*<td class="num">3<\/td>/);
   assert.equal(context.coworkApp(base + 'tools/cowork-credit-forecasting/'), null,
     'forecast visits must not be reported as measured upload/demo runs');
 });
@@ -74,8 +80,8 @@ test('unobserved families are not presented as measured zero traffic', () => {
       ] },
     ] } },
   });
-  assert.match(tbody.innerHTML, /Cowork Super User<\/td>\s*<td class="num">0<\/td>/);
-  assert.match(tbody.innerHTML, /Cowork Credit Forecasting<\/td>\s*<td class="num">—<\/td>/);
+  assert.match(tbody.innerHTML, /Cowork Super User<\/button><\/td>\s*<td class="num">0<\/td>/);
+  assert.match(tbody.innerHTML, /Cowork Credit Forecasting<\/button><\/td>\s*<td class="num">—<\/td>/);
 });
 
 test('nightly collector includes the Super User repository once and does not invent a forecasting repo', () => {

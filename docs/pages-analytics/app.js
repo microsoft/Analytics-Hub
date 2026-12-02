@@ -214,7 +214,7 @@ function aggregateClarity(site, days) {
 const SUB_APP_FAMILIES = [
   { label: "Copilot ROI Calculator", needle: "tools/copilot-roi-calculator" },
   { label: "Cowork Super User",     needle: "cowork-super-user" },
-  { label: "Cowork Credit Forecasting", needle: "cowork-credit-forecasting" },
+  { label: "Cowork Credit Forecasting", needle: "/tools/cowork-credit-forecasting" },
   { label: "Cowork Chargeback",    needle: "cowork-chargeback" },
   { label: "Cowork Policy Helper", needle: "cowork-policy-helper" },
   { label: "Cowork Usage Tracker", needle: "cowork-usage-tracker" },
@@ -2074,62 +2074,112 @@ function preferredPathLabel(variants, repoNames, fallback) {
 
 // ------------------------------------------------------------ sub-app rankings
 
+let subAppWindowDays = 3;
+const subAppExpanded = new Set();
+
+function subAppUrlLabel(raw) {
+  const url = new URL(raw);
+  const mode = url.searchParams.get("report") === "1" ? " · report mode"
+    : url.searchParams.get("demo") === "1" ? " · demo mode" : "";
+  const guide = /^#[rd]=[a-z0-9,-]+$/i.test(url.hash) ? url.hash : "";
+  return url.pathname.replace(/^\/Analytics-Hub\//i, "/") + guide + mode;
+}
+
+function subAppDetails(family, previous, selection, priorSelection) {
+  const complete = selection.covered === selection.requested
+    && priorSelection.covered === selection.requested;
+  let comparison = "Unavailable: matching complete periods with recorded URLs are needed.";
+  if (complete && family.observed && previous?.observed) {
+    const delta = family.sessions - previous.sessions;
+    const percent = previous.sessions ? ` (${(delta / previous.sessions * 100).toFixed(1)}%)` : "";
+    comparison = `${delta >= 0 ? "+" : ""}${fmt(delta)} session counts${percent}; prior period ${fmt(previous.sessions)}.`;
+  }
+  const first = family.firstObserved || "Not recorded";
+  const scope = family.needle === "/tools/cowork-credit-forecasting"
+    ? "Forecasting app URLs only. Enablement guides and catalog visits are excluded. App tracking was added November 18, 2026; earlier usage cannot be recovered."
+    : "Grouped matching Hub URLs; this can include guides or landing pages as well as app screens.";
+  const groupedUrls = new Map();
+  for (const row of family.urls) {
+    const label = subAppUrlLabel(row.url);
+    groupedUrls.set(label, (groupedUrls.get(label) || 0) + row.sessions);
+  }
+  const urls = [...groupedUrls].sort((a, b) => b[1] - a[1])
+    .map(([label, sessions]) => `<tr><td><code>${escapeHtml(label)}</code></td><td class="num">${fmt(sessions)}</td></tr>`).join("");
+  const blocks = family.blocks.map(block => `<tr><td>${block.date}</td><td>${block.span}-day export</td><td class="num">${block.sessions == null ? "—" : fmt(block.sessions)}</td></tr>`).join("");
+  return `<div class="subapp-detail">
+    <h3>${escapeHtml(family.label)} · usage context</h3>
+    <p>${scope}</p>
+    ${selection.missing.length ? `<p>Capture-date gaps in this selection: ${selection.missing.join(", ")}. These days are not filled with zeros or estimated traffic.</p>` : ""}
+    <dl class="subapp-metrics">
+      <div><dt>Change vs preceding ${selection.requested}-day selection</dt><dd>${comparison}</dd></div>
+      <div><dt>First recorded snapshot</dt><dd>${first}</dd></div>
+      <div><dt>Average scroll depth</dt><dd>${family.scroll == null ? "Not provided" : Math.round(family.scroll) + "%"}</dd></div>
+      <div><dt>Active time per session</dt><dd>${family.activeTime == null ? "Not provided" : fmt(Math.round(family.activeTime)) + " seconds"}</dd></div>
+    </dl>
+    <div class="subapp-breakdowns">
+      <div><h4>URL-attributed session counts</h4>
+        <p>Query variants are grouped below. One session can appear on more than one URL.</p>
+        <table class="repo-table"><thead><tr><th>Page / mode</th><th class="num">Session counts</th></tr></thead><tbody>${urls || '<tr><td colspan="2">No matching URL records in this selection.</td></tr>'}</tbody></table>
+      </div>
+      <div><h4>Captured periods</h4>
+        <p>Dates are capture dates, not individual traffic days. A dash means no matching URL record.</p>
+        <table class="repo-table"><thead><tr><th>Capture</th><th>Coverage</th><th class="num">Session counts</th></tr></thead><tbody>${blocks || '<tr><td colspan="3">No captures available.</td></tr>'}</tbody></table>
+      </div>
+    </div>
+    <p class="subapp-caveat">Scroll and active time are session-weighted where supplied. Session counts are exported values, not unique people, completed forecasts, or repository clones. Page views are unavailable unless the Traffic export explicitly supplies them.</p>
+  </div>`;
+}
+
 function renderSubAppRankings(sites) {
   const tbody = document.getElementById("subapp-tbody");
   if (!tbody) return;
-  const ah = (sites && sites["analytics-hub"]) || null;
-  const byUrlSnaps = (ah && ah.snapshotsByUrl) || null;
-  if (!byUrlSnaps || !Object.keys(byUrlSnaps).length) {
+  const controls = document.getElementById("subapp-windows");
+  if (controls) controls.onclick = event => {
+    const button = event.target.closest("button[data-subapp-window]");
+    if (!button) return;
+    subAppWindowDays = Number(button.dataset.subappWindow);
+    controls.querySelectorAll("button").forEach(item =>
+      item.setAttribute("aria-pressed", String(item === button)));
+    renderSubAppRankings(sites);
+  };
+  const site = sites?.["analytics-hub"] || {};
+  const selection = SubAppAnalytics.selectWindow(site, subAppWindowDays);
+  const note = document.getElementById("subapp-window-note");
+  if (note) note.textContent = selection.latest
+    ? `${subAppWindowDays}-day selection · ${selection.covered} of ${subAppWindowDays} days represented · ${selection.blocks.length} capture${selection.blocks.length === 1 ? "" : "s"} · latest ${selection.latest}${selection.missing.length ? " · partial coverage" : ""}.`
+    : "No per-URL capture history is available.";
+  if (!selection.covered) {
     tbody.innerHTML =
-      '<tr><td colspan="4" class="empty">No per-URL data yet — the nightly snapshot needs to have run at least once with the URL dimension enabled.</td></tr>';
+      '<tr><td colspan="4" class="empty">No per-URL data in this selection. The nightly collector must capture URL metrics first.</td></tr>';
     return;
   }
-  const dates = Object.keys(byUrlSnaps).sort();
-  const latestDate = dates[dates.length - 1];
-  const snapshot = byUrlSnaps[latestDate] || [];
-
-  // Extract sessions and page views per URL. Each metric group repeats
-  // the same sessionsCount per URL, so we max across metric groups.
-  const byUrl = {};
-  for (const metricGroup of snapshot) {
-    for (const row of (metricGroup.information || [])) {
-      const url = row.Url || "";
-      if (!url) continue;
-      const b = byUrl[url] = byUrl[url] || { sessions: 0, pageViews: 0 };
-      const s  = parseInt(row.sessionsCount, 10);
-      const pv = parseInt(row.pagesViews,    10);
-      if (!isNaN(s))  b.sessions  = Math.max(b.sessions,  s);
-      if (!isNaN(pv)) b.pageViews = Math.max(b.pageViews, pv);
-    }
-  }
-
-  // Aggregate into families (first-match wins).
-  const families = SUB_APP_FAMILIES.map(fam => ({
-    ...fam, sessions: 0, pageViews: 0, urls: [],
-  }));
-  for (const [url, m] of Object.entries(byUrl)) {
-    const lower = url.toLowerCase();
-    for (const fam of families) {
-      if (lower.includes(fam.needle)) {
-        fam.sessions  += m.sessions;
-        fam.pageViews += m.pageViews;
-        fam.urls.push(url);
-        break;
-      }
-    }
-  }
-  families.sort((a, b) => (b.sessions - a.sessions) || (b.pageViews - a.pageViews));
-
-  const rows = families.map(fam => `
-    <tr>
-      <td>${fam.label}</td>
-      <td class="num">${fam.urls.length ? fmt(fam.sessions) : "—"}</td>
-      <td class="num">${fam.urls.length ? fmt(fam.pageViews) : "—"}</td>
-      <td class="num">${fam.urls.length}</td>
+  const priorSelection = SubAppAnalytics.selectWindow(site, subAppWindowDays,
+    SubAppAnalytics.shift(selection.latest, -subAppWindowDays));
+  const previous = SubAppAnalytics.aggregate(site, SUB_APP_FAMILIES, priorSelection);
+  const families = SubAppAnalytics.aggregate(site, SUB_APP_FAMILIES, selection);
+  tbody.innerHTML = families.map(family => {
+    const key = SUB_APP_FAMILIES.findIndex(item => item.needle === family.needle);
+    const expanded = subAppExpanded.has(key);
+    const detailId = `subapp-detail-${key}`;
+    return `<tr>
+      <td><button type="button" class="subapp-toggle" data-subapp="${key}" aria-expanded="${expanded}" aria-controls="${detailId}"><span aria-hidden="true">${expanded ? "−" : "+"}</span> ${escapeHtml(family.label)}</button></td>
+      <td class="num">${family.observed ? fmt(family.sessions) : "—"}</td>
+      <td class="num">${family.pageViews == null ? "—" : fmt(family.pageViews)}</td>
+      <td class="num">${family.urls.length}</td>
     </tr>
-  `).join("");
-  const footer = `<tr><td colspan="4" class="section-sub">Snapshot from ${latestDate} · 3-day rolling window</td></tr>`;
-  tbody.innerHTML = rows + footer;
+    <tr id="${detailId}" class="subapp-detail-row"${expanded ? "" : " hidden"}><td colspan="4">${subAppDetails(family, previous.find(item => item.needle === family.needle), selection, priorSelection)}</td></tr>`;
+  }).join("");
+  tbody.onclick = event => {
+    const button = event.target.closest("button[data-subapp]");
+    if (!button) return;
+    const key = Number(button.dataset.subapp);
+    if (subAppExpanded.has(key)) subAppExpanded.delete(key);
+    else subAppExpanded.add(key);
+    const expanded = subAppExpanded.has(key);
+    button.setAttribute("aria-expanded", String(expanded));
+    button.querySelector("span").textContent = expanded ? "−" : "+";
+    document.getElementById(button.getAttribute("aria-controls")).hidden = !expanded;
+  };
 }
 
 // ------------------------------------------------------------ cowork billing tab

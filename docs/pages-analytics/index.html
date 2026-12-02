@@ -36,7 +36,7 @@
 
   <!-- SEO:end -->
   <link rel="stylesheet" href="../styles.css?v=7a506cda" />
-  <link rel="stylesheet" href="styles.css?v=202610151925" />
+  <link rel="stylesheet" href="styles.css?v=20261202-app-windows" />
   <link rel="preconnect" href="https://github.com" />
   <!-- Microsoft Clarity (Analytics Hub project) -->
   <script type="text/javascript">
@@ -319,21 +319,34 @@
         </div>
       </div>
     </section>
-    <section class="subapp-rankings-section">
+    <section class="subapp-rankings-section" id="subapp-rankings" aria-labelledby="subapp-title">
       <div class="wrap">
-        <h2>Sub-app rankings · Clarity engagement</h2>
+        <h2 id="subapp-title">Sub-app rankings · Clarity engagement</h2>
         <p class="section-sub">
           Session and page-view counts for grouped app families on the Analytics Hub site.
-          Reads the latest per-URL Clarity snapshot (3-day rolling window). Sub-apps show
-          zero here until they accumulate traffic after being instrumented.
+          Expand an app for usage context, captured periods and URL details. A dash means not recorded or not supplied, not zero usage.
         </p>
+        <div class="subapp-toolbar">
+          <div class="clarity-win" id="subapp-windows" role="group" aria-label="App analytics time window">
+            <button type="button" data-subapp-window="3" aria-pressed="true">3 days</button>
+            <button type="button" data-subapp-window="7" aria-pressed="false">7 days</button>
+            <button type="button" data-subapp-window="14" aria-pressed="false">14 days</button>
+            <button type="button" data-subapp-window="30" aria-pressed="false">30 days</button>
+          </div>
+          <p class="section-sub" id="subapp-window-note" aria-live="polite">Loading capture coverage...</p>
+        </div>
+        <details class="subapp-method">
+          <summary>How to read these numbers</summary>
+          <p>These are URL-attributed session counts, not unique people or completed app runs. One session may visit several URLs or mode variants. Local and staging hosts are excluded. Forecasting counts only its app URLs, not guide visits.</p>
+          <p>One-, two- and three-day rolling exports are combined without reusing represented days. Exports cover the 24, 48 or 72 hours before collection, so this is not an exact calendar-day report. Missing days stay missing; historical daily URL data cannot be recovered from overlapping three-day totals. Daily URL collection builds finer coverage going forward. Comparisons appear only when both selections have full capture coverage and recorded URLs.</p>
+        </details>
         <div class="table-wrap">
           <table class="repo-table" id="subapp-table">
             <thead>
               <tr>
                 <th>App family</th>
-                <th class="num">Sessions</th>
-                <th class="num">Page views</th>
+                <th class="num" title="Sum of recorded sessions attributed to matching URLs; not unique visitors.">Session counts</th>
+                <th class="num" title="Shown only when supplied in the Traffic export; friction-event counts are not page views.">Page views</th>
                 <th class="num">URLs matched</th>
               </tr>
             </thead>
@@ -899,7 +912,8 @@
   </div>
 </footer>
 
-<script src="app.js?v=202611111030"></script>
+<script src="subapp-analytics.js?v=20261202"></script>
+<script src="app.js?v=20261202-app-windows"></script>
 
 <!-- Row chevron pulse, fires once per visitor. -->
 <script>

@@ -302,7 +302,7 @@ def fetch_clarity(
     status, data = _get_json(url, headers)
     if status == 200:
         return data
-    label = "by-url" if by_url else f"{num_days}-day"
+    label = f"{num_days}-day by-url" if by_url else f"{num_days}-day"
     print(f"  ! clarity ({label}): HTTP {status}", file=sys.stderr)
     return None
 
@@ -480,7 +480,7 @@ def main() -> int:
         # Single-day totals. These do NOT overlap, so consumers can sum any
         # number of them to get an exact 7-, 14- or 30-day figure - which the
         # 3-day series above can never give, because its windows overlap.
-        # Third and last Clarity call per project per day; the free tier
+        # Third Clarity call per project per day; the free tier
         # allows 10. Deliberately NOT covered by a health gate yet: until a
         # run or two proves it, a hiccup here must not turn the nightly red
         # and bury a real PAT expiry.
@@ -494,6 +494,18 @@ def main() -> int:
                     f"clarity[{label}].dailySnapshots[{today_key}]: {reason}")
             else:
                 site.setdefault("dailySnapshots", {})[today_key] = data_1d
+        # One- and two-day URL blocks fill the remainder of 7/14-day app
+        # windows without overlapping older 3-day blocks. Five calls/day total.
+        for span, series_key in [(1, "dailySnapshotsByUrl"), (2, "twoDaySnapshotsByUrl")]:
+            url_data = fetch_clarity(token, by_url=True, num_days=span)
+            if isinstance(url_data, list) and any(
+                group.get("metricName") == "Traffic"
+                and isinstance(group.get("information"), list)
+                for group in url_data if isinstance(group, dict)
+            ):
+                site.setdefault(series_key, {})[today_key] = url_data
+            else:
+                clarity_corrupt.append(f"clarity[{label}].{series_key}[{today_key}]: missing Traffic export")
 
     history["lastUpdated"] = now.isoformat().replace("+00:00", "Z")
 
