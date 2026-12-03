@@ -1,0 +1,174 @@
+# Copilot Admin Control & Governance Watch - 2026-12-03
+
+Run: 2026-12-03T12:17:14.185Z
+
+Discovery limitation: both Copilot documentation TOCs returned HTTP 404. Prior discovered URLs were retained for scanning; discovery of new pages in those trees was not verified today.
+
+**80 change(s) detected.** 58 pages verified, 19 updated within window (since 2026-07-01). ⚠ 1 page(s) could not be fetched today; their last known-good snapshot was carried forward (not re-verified).
+
+
+## CRITICAL
+
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Tuning environment contributors and users"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Govern agents and skills built on tuning environments in Agent 365"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review agents built on tuning environments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review skills built on tuning environments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Configure tenant-wide agent settings"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Govern tuning environment containers in the SharePoint admin center"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Find and review a container"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Understand persisted tuning environment content"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Apply container protection"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Archive or delete a container"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Apply Microsoft Purview controls"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review posture and investigate activity"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Protect sensitive information"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Retain content and respond to investigations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Assess tuning environment security and privacy"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Check data and tool permissions"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Preserve version and decision evidence"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review telemetry and improvement signals"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Plan for data removal and residency requirements"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Monitor usage, quality, and costs"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Contain and retire tuning environments and published assets"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Tuning availability settings"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Tuning availability scenarios and transitions"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Request access flow"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Open-source model tuning control"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Agent visibility and lifecycle management"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Eligibility requirements"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "How tuning access changes affect existing agents"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data commitments, privacy, and compliance"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data handling during tuning"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Snapshot behavior and retraining considerations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data residency"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data residency scope and limitations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "GDPR and data subject rights"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "GDPR, data subject rights, and DPIA considerations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data protection impact assessments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Microsoft access to customer data"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Tuning environment contributors and users"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Govern agents and skills built on tuning environments in Agent 365"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review agents built on tuning environments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review skills built on tuning environments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Configure tenant-wide agent settings"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Govern tuning environment containers in the SharePoint admin center"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Find and review a container"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Understand persisted tuning environment content"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Apply container protection"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Archive or delete a container"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Apply Microsoft Purview controls"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review posture and investigate activity"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Protect sensitive information"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Retain content and respond to investigations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Assess tuning environment security and privacy"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Check data and tool permissions"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Preserve version and decision evidence"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Review telemetry and improvement signals"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Plan for data removal and residency requirements"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Monitor usage, quality, and costs"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION ADDED: "Contain and retire tuning environments and published assets"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Tuning availability settings"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Tuning availability scenarios and transitions"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Request access flow"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Open-source model tuning control"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Agent visibility and lifecycle management"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Eligibility requirements"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "How tuning access changes affect existing agents"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data commitments, privacy, and compliance"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data handling during tuning"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Snapshot behavior and retraining considerations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data residency"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data residency scope and limitations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "GDPR and data subject rights"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "GDPR, data subject rights, and DPIA considerations"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Data protection impact assessments"
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - SECTION REMOVED: "Microsoft access to customer data"
+
+## MAJOR
+
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - ms.date changed: 2026-04-13T00:00:00Z -> 2026-12-02T00:00:00Z
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - git commit changed: 4d6f8e56 -> 253f02ab
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - Body changed (+4202 chars)
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - ms.date changed: 2026-04-13T00:00:00Z -> 2026-12-02T00:00:00Z
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - git commit changed: 4d6f8e56 -> 253f02ab
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - Body changed (+4202 chars)
