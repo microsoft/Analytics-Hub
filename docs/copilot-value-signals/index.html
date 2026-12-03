@@ -1,0 +1,1023 @@
+<!doctype html>
+<html lang="en-GB" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="light dark">
+<title>Copilot Value Signals - fictional demonstration | From activity to business outcomes</title>
+<style>
+:root{
+ --bg:#f5f6f8;--surface:#ffffff;--surface-2:#f9fafb;--line:#e3e6ea;--line-strong:#cfd4da;
+ --ink:#1b1f24;--ink-2:#454c55;--ink-3:#6b737d;
+ --accent:#0f5fb5;--accent-ink:#ffffff;--accent-soft:#e8f1fb;--accent-line:#b9d3f0;
+ --topbar-bg:#123a5a;--topbar-border:#305573;--topbar-ink:#f7fbff;--topbar-muted:#d4e0ea;--topbar-mark:rgba(255,255,255,.16);
+ --pos:#107c41;--pos-soft:#e7f4ec;--warn:#8a5a00;--warn-soft:#fdf3df;--neg:#b42318;--neg-soft:#fdecea;
+ --c1:#0f5fb5;--c2:#00635d;--c3:#7a5cc2;--c4:#aa303e;--c5:#977400;--c6:#b8456b;--c-muted:#a7adb5;
+ --radius:10px;--radius-sm:6px;--shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.06);
+ --font:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+ --mono:"Cascadia Mono",Consolas,ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+ --bg:#111418;--surface:#181c21;--surface-2:#1d2228;--line:#2b3138;--line-strong:#3a424b;
+ --ink:#eef1f4;--ink-2:#c3c9d0;--ink-3:#8f98a2;
+ --accent:#5aa2ef;--accent-ink:#0b1420;--accent-soft:#16263a;--accent-line:#284766;
+ --topbar-bg:#0d2740;--topbar-border:#203e5b;--topbar-ink:#f7fbff;--topbar-muted:#c4d2df;--topbar-mark:rgba(255,255,255,.14);
+ --pos:#5cc98a;--pos-soft:#13281c;--warn:#e7b45a;--warn-soft:#2d2413;--neg:#f08a80;--neg-soft:#311a18;
+ --c1:#5aa2ef;--c2:#72ded0;--c3:#a68be6;--c4:#f17b83;--c5:#e7c55a;--c6:#e27b9d;--c-muted:#59616b;
+ --shadow:none;
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.01em}
+h1{font-size:28px;line-height:1.2}
+h2{font-size:18px;line-height:1.3}
+h3{font-size:15px}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+/* top bar */
+.topbar{background:var(--topbar-bg);border-bottom:1px solid var(--topbar-border);position:sticky;top:0;z-index:20}
+.topbar .wrap{display:flex;align-items:center;gap:24px;min-height:56px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;white-space:nowrap;color:var(--topbar-ink)}
+.brand-mark{width:22px;height:22px;border-radius:5px;background:var(--topbar-mark);display:grid;place-items:center;color:var(--topbar-ink);font-size:12px;font-weight:700}
+.brand small{color:var(--topbar-muted);font-weight:400;margin-inline-start:4px}
+.tabs{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.tabs a{display:flex;align-items:center;gap:6px;padding:17px 12px 15px;color:var(--topbar-muted);text-decoration:none;border-bottom:2px solid transparent;white-space:nowrap;font-weight:500}
+.tabs a:hover{color:var(--topbar-ink)}
+.tabs a[aria-current="page"]{color:var(--topbar-ink);border-bottom-color:var(--topbar-ink)}
+.tabs .sep{width:1px;background:var(--topbar-border);margin:14px 6px}
+.tabs .minor{font-weight:400;color:var(--topbar-muted)}
+.tag{display:inline-block;font-size:11px;line-height:1;padding:4px 6px;border-radius:4px;background:var(--accent-soft);color:var(--accent);font-weight:600;letter-spacing:.02em}
+.tag.neutral{background:var(--surface-2);color:var(--ink-3);border:1px solid var(--line)}
+.tag.warn{background:var(--warn-soft);color:var(--warn)}
+.tag.pos{background:var(--pos-soft);color:var(--pos)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);background:var(--surface);border-radius:var(--radius-sm);padding:7px 12px;cursor:pointer;font-weight:500;text-decoration:none;color:var(--ink)}
+.btn:hover{background:var(--surface-2)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.ghost{border-color:transparent;background:transparent;color:var(--accent)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* context strip */
+.context{border-bottom:1px solid var(--line);background:var(--surface)}
+.context .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding-block:9px;color:var(--ink-3);font-size:12.5px}
+.context b{color:var(--ink-2);font-weight:600}
+.context .dot{width:6px;height:6px;border-radius:50%;background:var(--pos);display:inline-block;margin-inline-end:6px}
+main{padding-block:28px 60px}
+.page[hidden]{display:none}
+.page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:22px}
+.eyebrow{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.lede{color:var(--ink-2);font-size:15px;max-width:780px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.card + .card{margin-top:16px}
+.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:14px}
+.card-head p{color:var(--ink-3);margin-top:3px;font-size:13px}
+.muted{color:var(--ink-3)}
+.small{font-size:12.5px}
+.note{font-size:12.5px;color:var(--ink-3);margin-top:12px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.section{margin-top:28px}
+.section-title{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:12px;gap:16px}
+.section-title p{color:var(--ink-3);font-size:13px;margin-top:2px}
+/* KPI tiles */
+.kpi{padding:16px 18px}
+.kpi .label{font-size:12.5px;color:var(--ink-3);font-weight:500}
+.kpi .value{font-size:28px;font-weight:600;letter-spacing:-.02em;margin-top:4px;line-height:1.15}
+.kpi .sub{font-size:12.5px;color:var(--ink-2);margin-top:4px}
+/* hero */
+.hero h1{font-size:32px}
+.navcard{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;transition:border-color .15s}
+.navcard:hover{border-color:var(--accent-line)}
+.navcard .insight{font-size:13px;color:var(--ink-2);border-inline-start:3px solid var(--accent-line);padding-inline-start:10px;margin-top:2px}
+.navcard .go{margin-top:auto;color:var(--accent);font-weight:600;font-size:13px}
+.minor-links{display:flex;gap:10px;flex-wrap:wrap}
+.minor-links a{font-size:13px}
+.callout{border:1px solid var(--line);background:var(--surface-2);border-radius:var(--radius);padding:14px 16px;font-size:13px;color:var(--ink-2)}
+.callout strong{color:var(--ink)}
+.activity-gaps{margin-top:10px}
+.activity-gaps ul{margin:4px 0 0;padding-inline-start:18px}
+.repurpose-list{margin:8px 0 0;padding-inline-start:20px}
+.repurpose-list li+li{margin-top:4px}
+.callout.warn{background:var(--warn-soft);border-color:transparent;color:var(--ink)}
+.callout.accent{background:var(--accent-soft);border-color:var(--accent-line);color:var(--ink)}
+.compare-list{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.compare-list>div{padding:16px}
+.compare-list>div+div{border-inline-start:1px solid var(--line)}
+.compare-list ul{margin:8px 0 0;padding-inline-start:18px;color:var(--ink-2)}
+.compare-list li{margin:4px 0}
+/* tables */
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-weight:600;color:var(--ink-3);font-size:12px;text-align:start;padding:9px 10px;border-bottom:1px solid var(--line-strong);white-space:nowrap;background:var(--surface)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.num{text-align:end;font-variant-numeric:tabular-nums}
+td.num{white-space:nowrap}
+.cell-sub{display:block;font-size:11.5px;color:var(--ink-3)}
+.na{color:var(--ink-3)}
+/* bars */
+.bar{height:8px;border-radius:4px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;min-width:60px}
+.bar i{display:block;height:100%;background:var(--c1)}
+.hbar{display:grid;grid-template-columns:minmax(150px,220px) 1fr 90px;gap:12px;align-items:center;padding:7px 0}
+.hbar .track{height:14px;border-radius:3px;background:var(--surface-2);overflow:hidden}
+.hbar .fill{height:100%;border-radius:3px}
+.hbar .lab{font-size:13px}
+.hbar .val{text-align:end;font-variant-numeric:tabular-nums;font-size:13px}
+.task-mix .hbar{grid-template-columns:minmax(150px,220px) minmax(0,1fr) max-content}
+.task-mix .hbar .val{white-space:nowrap}
+@media (max-width:500px){.task-mix .hbar{grid-template-columns:minmax(0,1fr) max-content;gap:4px 10px}.task-mix .hbar .lab{grid-column:1}.task-mix .hbar .track{grid-column:1/-1;grid-row:2}.task-mix .hbar .val{grid-column:2;grid-row:1}}
+.reach-row{grid-template-columns:minmax(150px,220px) minmax(100px,1fr) 100px}
+.reach-track{height:14px;border:1px solid var(--line);border-radius:3px;background:var(--surface-2);overflow:hidden}
+.reach-track i{display:block;height:100%;border-radius:2px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:6px;vertical-align:-1px}
+/* stacked */
+.stack{display:flex;height:28px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.stack span{display:block;height:100%}
+/* controls */
+.seg{display:inline-flex;border:1px solid var(--line-strong);border-radius:var(--radius-sm);overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:6px 12px;cursor:pointer;font-size:13px;color:var(--ink-2)}
+.seg button+button{border-inline-start:1px solid var(--line-strong)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.field{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--ink-2);font-weight:500}
+.field input,.field select,.field textarea{border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:8px 10px;background:var(--surface);font-size:14px;font-weight:400;color:var(--ink);min-width:0;width:100%}
+.field textarea{resize:vertical;min-height:38px}
+.field .hint{font-weight:400;color:var(--ink-3);font-size:12px}
+.row{display:grid;gap:12px}
+.r2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.r3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.inline-unit{display:flex;align-items:center;gap:6px}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{border:1px solid var(--line-strong);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;color:var(--ink-2)}
+.pill[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.toolbar input[type=search],.toolbar select{border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:7px 10px;background:var(--surface)}
+.sort-button{border:0;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer;padding:0;text-align:inherit}
+.sort-button::after{content:"";display:inline-block;margin-inline-start:5px}
+.sort-button[aria-sort="ascending"]::after{content:"↑"}
+.sort-button[aria-sort="descending"]::after{content:"↓"}
+.section-disclosure{padding:0;overflow:hidden}
+.section-disclosure>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:18px 20px;cursor:pointer}
+.section-disclosure>summary::-webkit-details-marker{display:none}
+.section-disclosure>summary>div p{color:var(--ink-3);margin-top:3px;font-size:13px}
+.task-mix-footer{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:12.5px;color:var(--ink-3)}
+.task-mix-footer a{font-weight:600;white-space:nowrap}
+.section-disclosure>summary::after{content:"+";margin-inline-start:auto;color:var(--ink-3);font-size:20px;line-height:1}
+.section-disclosure[open]>summary{border-bottom:1px solid var(--line)}
+.section-disclosure[open]>summary::after{content:"-"}
+.section-disclosure .disclosure-body{padding:18px 20px}
+.section-disclosure .disclosure-body .callout{margin-top:14px}
+.section-disclosure>table{width:calc(100% - 40px);margin:0 20px 20px}
+/* KPI Builder */
+.mi-layout{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:20px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:16px}
+.step{padding:0;overflow:hidden}
+.step>summary{list-style:none;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;cursor:pointer}
+.step>summary::-webkit-details-marker{display:none}
+.step>summary::after{content:"+";margin-inline-start:auto;color:var(--ink-3);font-size:20px;line-height:1}
+.step[open]>summary{padding-bottom:0}
+.step[open]>summary::after{content:"-"}
+.step .no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:13px}
+.step summary p{color:var(--ink-3);font-size:13px;margin-top:2px}
+.step .body{padding:14px 20px 20px 62px}
+.step-next{display:flex;justify-content:flex-end;margin-top:16px}
+.step[aria-labelledby]{scroll-margin-top:120px}
+.layer{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 6px;border-radius:4px;margin-inline-start:8px;vertical-align:2px}
+.layer.l-out{background:color-mix(in srgb,var(--c3) 14%,transparent);color:var(--c3)}
+.layer.l-kpi{background:color-mix(in srgb,var(--c1) 14%,transparent);color:var(--c1)}
+.layer.l-act{background:color-mix(in srgb,var(--c2) 16%,transparent);color:var(--c2)}
+.choice{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.choice label{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:10px 12px;cursor:pointer;background:var(--surface)}
+.choice label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.choice input{margin-top:3px;accent-color:var(--accent)}
+.choice small{display:block;color:var(--ink-3);font-size:12px}
+.org-picker{border:1px solid var(--line);border-radius:var(--radius-sm);max-height:220px;overflow:auto;padding:6px 10px;margin-top:10px;columns:2;column-gap:20px}
+.org-picker label{display:flex;gap:8px;padding:4px 0;font-size:13px;break-inside:avoid}
+.org-picker small{color:var(--ink-3)}
+.sig-table td{padding:8px 8px}
+.signal-name{display:flex;align-items:stretch;gap:6px}
+.signal-strong-bar{display:inline-block;flex:none;width:4px;min-height:16px;border-radius:2px;background:var(--pos)}
+.signal-legend{display:flex;align-items:center;gap:6px;margin:0 0 8px;color:var(--ink-2);font-size:12px}
+.sig-table input[type=range]{width:110px;accent-color:var(--accent)}
+.sig-table tr.off td:not(:first-child){opacity:.45}
+.sig-table .w{display:flex;align-items:center;gap:8px}
+.sig-table .w output{min-width:36px;text-align:end;font-variant-numeric:tabular-nums;font-weight:600}
+.questions{display:grid;gap:10px}
+.q{display:grid;grid-template-columns:1fr 220px;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface-2)}
+.q p{font-size:13px}
+.q small{display:block;color:var(--ink-3);font-size:11.5px;margin-top:2px}
+.q input{border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:6px 8px;background:var(--surface);width:100%}
+.result{position:sticky;top:76px;display:flex;flex-direction:column;gap:12px}
+.result .card{padding:18px}
+.flow{display:flex;flex-direction:column;gap:0}
+.flow-item{position:relative;padding:12px 14px 12px 16px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface)}
+.flow-item+.flow-item{margin-top:18px}
+.flow-item+.flow-item::before{content:"";position:absolute;top:-18px;inset-inline-start:28px;height:18px;border-inline-start:2px dashed var(--line-strong)}
+.flow-item .k{font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.flow-item.f-act{border-inline-start:4px solid var(--c2)} .flow-item.f-act .k{color:var(--c2)}
+.flow-item.f-cap{border-inline-start:4px solid var(--c-muted)} .flow-item.f-cap .k{color:var(--ink-3)}
+.flow-item.f-kpi{border-inline-start:4px solid var(--c1)} .flow-item.f-kpi .k{color:var(--c1)}
+.flow-item.f-out{border-inline-start:4px solid var(--c3)} .flow-item.f-out .k{color:var(--c3)}
+.flow-item .big{font-size:22px;font-weight:600;letter-spacing:-.02em;margin-top:2px}
+.flow-item .d{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.meter{display:flex;gap:3px;margin-top:6px}
+.meter i{flex:1;height:6px;border-radius:2px;background:var(--line)}
+.meter i.on{background:var(--pos)}
+.meter.mid i.on{background:var(--warn)}
+.meter.low i.on{background:var(--neg)}
+.plan{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:13px}
+.plan li{display:grid;grid-template-columns:92px 1fr;gap:10px}
+.plan li b{color:var(--ink-3);font-weight:600;font-size:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+details.more{margin-top:12px}
+details.more summary{cursor:pointer;color:var(--accent);font-weight:500;font-size:13px}
+/* heat */
+.heat{display:inline-block;min-width:54px;padding:3px 6px;border-radius:4px;text-align:end;font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--c1) calc(var(--h,0)*1%),transparent)}
+.heat.na{background:transparent}
+.compare-table{min-width:720px}
+.compare-table thead th{background:var(--surface-2);padding-block:12px}
+.compare-table thead th.sticky{background:var(--surface-2)}
+.compare-table th:nth-child(2),.compare-table td:nth-child(2){border-inline-end:2px solid var(--line-strong)}
+.compare-table .heat{min-width:58px;padding:8px 10px;font-weight:600}
+.compare-header{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.compare-header>span{color:var(--ink);font-size:12px;font-weight:500}
+.compare-header small{font-weight:400;color:var(--ink-3);font-size:11px}
+.compare-scroll-tools{margin:0 0 8px;text-align:end;font-size:12.5px}
+.compare-scroll-link{font-weight:600}
+.task-cell{display:flex;align-items:center;gap:8px;font-weight:600}
+.compare-expander{display:inline-grid;place-items:center;width:18px;height:18px;padding:0;border:0;background:transparent;color:var(--ink-3);cursor:pointer;font:inherit}
+.compare-subtask{padding-inline-start:34px!important;color:var(--ink-2);font-weight:500}
+th.sticky,td.sticky{position:sticky;inset-inline-start:0;background:var(--surface);z-index:1}
+/* workflow */
+.wf{display:flex;gap:0;align-items:stretch;overflow-x:auto;padding-bottom:4px}
+.wf-step{flex:1;min-width:150px;border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px;background:var(--surface);position:relative}
+.wf-step+.wf-step{margin-inline-start:22px}
+.wf-step+.wf-step::before{content:"→";position:absolute;inset-inline-start:-18px;top:50%;transform:translateY(-50%);color:var(--ink-3)}
+.wf-step .n{font-size:11px;color:var(--ink-3);font-weight:600}
+.wf-step .t{font-weight:600;font-size:13px;margin-top:2px}
+.wf-step .s{font-size:12px;color:var(--ink-2);margin-top:6px}
+.wf-step.strong{border-color:color-mix(in srgb,var(--pos) 50%,var(--line));background:var(--pos-soft)}
+.wf-step.present{border-color:var(--accent-line)}
+.wf-step.light{border-style:dashed}
+.wf-step.unknown{border-style:dashed;background:var(--surface-2)}
+.role-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.role{display:flex;flex-direction:column;gap:8px}
+.role-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.role-card-head>:first-child{min-width:0}
+.role-share{flex:none;text-align:end;color:var(--ink-2)}
+.role-share strong{display:block;color:var(--ink);font-size:22px;line-height:1.15;font-weight:600}
+.role-share span{display:block;font-size:11px;line-height:1.3}
+.role-share .role-share-empty{color:var(--ink-3);font-size:12px}
+.role ul{margin:0;padding-inline-start:18px;font-size:12.5px;color:var(--ink-2)}
+.role .foot{margin-top:auto;display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.changes td:first-child{width:28%}
+footer.foot{border-top:1px solid var(--line);color:var(--ink-3);font-size:12px;padding-block:18px}
+footer.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;inset-inline-end:20px;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:var(--radius-sm);font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+@media (max-width:1100px){.mi-layout{grid-template-columns:1fr}.result{position:static}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.g2,.g3,.g4,.r2,.r3,.role-grid,.compare-list{grid-template-columns:1fr}.step .body{padding-inline-start:20px}.q{grid-template-columns:1fr}.wrap{padding:0 16px}}
+@media (max-width:760px){.reach-row{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.reach-row .lab{grid-column:1}.reach-row .reach-track{grid-column:1/-1;grid-row:2}.reach-row .val{grid-column:2;grid-row:1}}
+
+/* ---- v3: guided path, focus bar, provenance ---- */
+.tabs .stepno,.stepno{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line-strong);color:var(--ink-2);font-size:11px;font-weight:700;flex:none}
+.eyebrow .stepno{margin-inline-end:6px;vertical-align:middle}
+.tabs a[aria-current="page"] .stepno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tabs a.dest{color:var(--topbar-ink);font-weight:600}
+.tabs a.dest .stepno{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.focusbar{background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--radius)}
+.focusbar .focus-inner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:12px 16px;font-size:13px}
+.focusbar .fb-copy{flex:1 1 400px}
+.focusbar .fb-copy p{color:var(--ink-2);margin-top:4px}
+.focusbar .fb-sel{display:flex;flex-direction:column;gap:4px;min-width:220px;font-weight:600}
+.focusbar select{font:inherit;font-weight:400;padding:7px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.btn.ghost{background:transparent;border-color:transparent;color:var(--accent)}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:p}
+.path li{position:relative;display:flex}
+.path li>a{flex:1;display:flex;flex-direction:column}
+.path li:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:42%;color:var(--ink-3);font-weight:700}
+.path li.dest>a{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.path .passes{margin-top:auto;padding-top:10px;font-size:12.5px;color:var(--ink-2)}
+.path .passes span{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);font-weight:700}
+@media (max-width:900px){.path{grid-template-columns:1fr 1fr}.path li::after{display:none}}
+@media (max-width:560px){.path{grid-template-columns:1fr}}
+.stepnav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.stepnav p{margin:0;flex:1;min-width:200px;text-align:center}
+.is-focus{outline:2px solid var(--accent);outline-offset:-2px}
+tr.is-focus{outline:none;background:var(--accent-soft)}
+tr.is-focus td.sticky,tr.is-focus th.sticky{background:var(--accent-soft)}
+.src{display:inline-block;font-size:10.5px;line-height:1;padding:3px 5px;border-radius:4px;margin:4px 4px 0 0;background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line);font-weight:600}
+.src.s-focus,.src.s-role{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-line)}
+.src.s-added{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.src.lv-strong{background:var(--pos-soft);color:var(--pos);border-color:transparent}
+.src.lv-light,.src.lv-unknown{border-style:dashed;color:var(--ink-3)}
+.badges{display:block}
+.carry{margin-top:16px;padding:14px 16px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line)}
+.carry ul{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
+.carry li{display:grid;grid-template-columns:170px 1fr;gap:10px;font-size:13px}
+.carry li b{color:var(--ink)}
+.flow-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (max-width:800px){.flow-row{grid-template-columns:1fr 1fr}}
+@media print{
+ .focusbar,.stepnav{display:none!important}
+ .topbar,.context .btn,.actions,.toast{display:none!important}
+ .page[hidden]{display:block!important}
+ .page{break-before:page}
+ body{background:#fff}
+ .card{box-shadow:none}
+ .result{position:static}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+ <div class="brand"><span class="brand-mark" aria-hidden="true">CV</span>Copilot Value Signals - fictional demonstration<small>v3</small></div>
+ <nav class="tabs" id="tabs" aria-label="Report pages"></nav>
+ <button class="btn" id="print-btn" type="button">Print / PDF</button>
+</div></header>
+<div class="context"><div class="wrap" id="context"></div></div>
+<main class="wrap" id="main"></main>
+<footer class="foot"><div class="wrap"><span>Copilot Value Signals - fictional demonstration · Contains aggregate source data: share only under the source&#39;s restrictions</span><span>Copilot activity → team KPIs → business outcomes</span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const REPORT={"title": "Copilot Value Signals - fictional demonstration", "synthetic": true, "scopes": [{"id": "fictional-service-desk", "name": "Fabrikam Service Desk (fictional)", "period_start": "2026-01-01", "period_end": "2026-01-28", "captured_on": "2026-01-29", "source": "Synthetic example shaped like Copilot Dashboard \u203a Copilot Chat task insights; not a customer or benchmark", "filters": {"Product": "Example product", "Apps": "All"}, "group_size": 12, "population_basis": "Fictional same-period team population, confirmed for demonstration", "headline_prompts": 582, "notes": ["Fictional data. The headline is deliberately higher than the task breakdown to show the reconciliation notice.", "Data analysis is shown as suppressed (null) to demonstrate unavailable values."], "tasks": [{"task": "Help", "prompts": 136, "source_prompt_pct": 25.0, "active_users": null, "source_active_user_pct": null}, {"task": "Find information", "prompts": 84, "source_prompt_pct": 15.44, "active_users": null, "source_active_user_pct": null}, {"task": "Summarize content", "prompts": 30, "source_prompt_pct": 5.51, "active_users": null, "source_active_user_pct": null}, {"task": "Write and create content", "prompts": 77, "source_prompt_pct": 14.15, "active_users": null, "source_active_user_pct": null}, {"task": "Ask general questions", "prompts": 47, "source_prompt_pct": 8.64, "active_users": null, "source_active_user_pct": null}, {"task": "Automate tasks and workflows", "prompts": 11, "source_prompt_pct": 2.02, "active_users": null, "source_active_user_pct": null}, {"task": "Prepare or recap meetings", "prompts": 17, "source_prompt_pct": 3.12, "active_users": null, "source_active_user_pct": null}, {"task": "Other", "prompts": 120, "source_prompt_pct": 22.06, "active_users": null, "source_active_user_pct": null}, {"task": "Chitchat", "prompts": 22, "source_prompt_pct": 4.04, "active_users": null, "source_active_user_pct": null}, {"task": "Analyze content", "prompts": null, "source_prompt_pct": null, "active_users": null, "source_active_user_pct": null}], "subtasks": [{"task": "Help", "subtask": "Software help", "prompts": 64, "source_prompt_pct": 11.76, "active_users": 9, "source_active_user_pct": 75.0}, {"task": "Help", "subtask": "Troubleshooting", "prompts": 58, "source_prompt_pct": 10.66, "active_users": 8, "source_active_user_pct": 66.67}, {"task": "Help", "subtask": "Discover copilot capabilities", "prompts": 14, "source_prompt_pct": 2.57, "active_users": 5, "source_active_user_pct": 41.67}, {"task": "Find information", "subtask": "Content \u0026 File Search", "prompts": 47, "source_prompt_pct": 8.64, "active_users": 10, "source_active_user_pct": 83.33}, {"task": "Find information", "subtask": "Communication Search", "prompts": 25, "source_prompt_pct": 4.6, "active_users": 6, "source_active_user_pct": 50.0}, {"task": "Find information", "subtask": "Work Item Search", "prompts": 12, "source_prompt_pct": 2.21, "active_users": 3, "source_active_user_pct": 25.0}, {"task": "Summarize content", "subtask": "Summarize Provided Text", "prompts": 30, "source_prompt_pct": 5.51, "active_users": 7, "source_active_user_pct": 58.33}, {"task": "Write and create content", "subtask": "Draft Written Content", "prompts": 41, "source_prompt_pct": 7.54, "active_users": 8, "source_active_user_pct": 66.67}, {"task": "Write and create content", "subtask": "Edit, Critique, Revise Content", "prompts": 36, "source_prompt_pct": 6.62, "active_users": 9, "source_active_user_pct": 75.0}, {"task": "Ask general questions", "subtask": "General questions", "prompts": 28, "source_prompt_pct": 5.15, "active_users": 10, "source_active_user_pct": 83.33}, {"task": "Ask general questions", "subtask": "Explain Concepts", "prompts": 19, "source_prompt_pct": 3.49, "active_users": 6, "source_active_user_pct": 50.0}, {"task": "Automate tasks and workflows", "subtask": "Execute generic tasks", "prompts": 11, "source_prompt_pct": 2.02, "active_users": 4, "source_active_user_pct": 33.33}, {"task": "Prepare or recap meetings", "subtask": "Prepare or recapping meetings", "prompts": 17, "source_prompt_pct": 3.12, "active_users": 5, "source_active_user_pct": 41.67}, {"task": "Other", "subtask": "Other", "prompts": 120, "source_prompt_pct": 22.06, "active_users": 11, "source_active_user_pct": 91.67}, {"task": "Chitchat", "subtask": "Chitchat", "prompts": 22, "source_prompt_pct": 4.04, "active_users": 6, "source_active_user_pct": 50.0}, {"task": "Analyze content", "subtask": "Data analysis", "prompts": null, "source_prompt_pct": null, "active_users": null, "source_active_user_pct": null}]}], "comparison": {"source": "Fictional comparison grid for demonstration; not a customer or benchmark", "classification": "Fictional demonstration only", "period_start": "2026-01-01", "period_end": "2026-01-28", "captured_on": "2026-01-29", "notes": ["Fictional counts generated for the kit. Group names are invented.", "One deliberately blank cell (Northwind Legal) shows how unavailable values are excluded rather than treated as zero."], "total_all_groups": 89902, "groups": [{"id": "north-sales", "name": "Northwind Sales (fictional)", "total_prompts": 35253}, {"id": "north-finance", "name": "Northwind Finance (fictional)", "total_prompts": 9761}, {"id": "north-legal", "name": "Northwind Legal (fictional)", "total_prompts": 3337}, {"id": "north-people", "name": "Northwind People (fictional)", "total_prompts": 4188}, {"id": "north-marketing", "name": "Northwind Marketing (fictional)", "total_prompts": 5652}, {"id": "north-eng", "name": "Northwind Engineering (fictional)", "total_prompts": 31090}], "tasks": [{"task": "Analyze content", "counts": {"north-sales": 1293, "north-finance": 1191, "north-legal": 264, "north-people": 249, "north-marketing": 204, "north-eng": 1498}, "all_groups": 4780}, {"task": "Ask general questions", "counts": {"north-sales": 4690, "north-finance": 1734, "north-legal": 372, "north-people": 761, "north-marketing": 589, "north-eng": 2681}, "all_groups": 10953}, {"task": "Automate tasks and workflows", "counts": {"north-sales": 1757, "north-finance": 630, "north-legal": 218, "north-people": 291, "north-marketing": 430, "north-eng": 1606}, "all_groups": 5037}, {"task": "Catch up on recent or missed conversations", "counts": {"north-sales": 908, "north-finance": 247, "north-legal": 116, "north-people": 121, "north-marketing": 159, "north-eng": 840}, "all_groups": 2449}, {"task": "Chitchat", "counts": {"north-sales": 823, "north-finance": 474, "north-legal": 126, "north-people": 232, "north-marketing": 282, "north-eng": 1346}, "all_groups": 3288}, {"task": "Find information", "counts": {"north-sales": 2950, "north-finance": 725, "north-legal": 370, "north-people": 355, "north-marketing": 428, "north-eng": 3988}, "all_groups": 8963}, {"task": "Help", "counts": {"north-sales": 1998, "north-finance": 461, "north-legal": 205, "north-people": 306, "north-marketing": 368, "north-eng": 1653}, "all_groups": 5057}, {"task": "Learn new skills", "counts": {"north-sales": 275, "north-finance": 156, "north-legal": 31, "north-people": 152, "north-marketing": 65, "north-eng": 396}, "all_groups": 1113}, {"task": "Other", "counts": {"north-sales": 5599, "north-finance": 2010, "north-legal": 537, "north-people": 501, "north-marketing": 745, "north-eng": 4892}, "all_groups": 14308}, {"task": "Prepare or recap meetings", "counts": {"north-sales": 4017, "north-finance": 226, "north-legal": 94, "north-people": 124, "north-marketing": 182, "north-eng": 872}, "all_groups": 5525}, {"task": "Summarize content", "counts": {"north-sales": 3129, "north-finance": 684, "north-legal": 390, "north-people": 305, "north-marketing": 289, "north-eng": 1566}, "all_groups": 6426}, {"task": "Write and create content", "counts": {"north-sales": 5344, "north-finance": 649, "north-legal": 394, "north-people": 395, "north-marketing": 1493, "north-eng": 1534}, "all_groups": 9851}, {"task": "Write or debug code", "counts": {"north-sales": 2435, "north-finance": 568, "north-legal": 203, "north-people": 338, "north-marketing": 360, "north-eng": 8172}, "all_groups": 12127}], "subtasks": [{"task": "Analyze content", "subtask": "Compare Items", "counts": {"north-sales": 250, "north-finance": 175, "north-legal": 105, "north-people": 36, "north-marketing": 47, "north-eng": 189}, "all_groups": 810}, {"task": "Analyze content", "subtask": "Data analysis", "counts": {"north-sales": 246, "north-finance": 622, "north-legal": 34, "north-people": 40, "north-marketing": 52, "north-eng": 395}, "all_groups": 1400}, {"task": "Analyze content", "subtask": "Mathematical calculation", "counts": {"north-sales": 245, "north-finance": 207, "north-legal": 12, "north-people": 22, "north-marketing": 20, "north-eng": 185}, "all_groups": 715}, {"task": "Analyze content", "subtask": "Analyze an Image", "counts": {"north-sales": 552, "north-finance": 187, "north-legal": 113, "north-people": 151, "north-marketing": 85, "north-eng": 729}, "all_groups": 1855}, {"task": "Ask general questions", "subtask": "Explain Concepts", "counts": {"north-sales": 1092, "north-finance": 282, "north-legal": 84, "north-people": 408, "north-marketing": 108, "north-eng": 455}, "all_groups": 2460}, {"task": "Ask general questions", "subtask": "General questions", "counts": {"north-sales": 457, "north-finance": 169, "north-legal": 59, "north-people": 81, "north-marketing": 57, "north-eng": 310}, "all_groups": 1142}, {"task": "Ask general questions", "subtask": "Finance \u0026 Market Answers", "counts": {"north-sales": 1055, "north-finance": 880, "north-legal": 95, "north-people": 84, "north-marketing": 153, "north-eng": 578}, "all_groups": 2850}, {"task": "Ask general questions", "subtask": "Travel, Transit \u0026 Mobility Answers", "counts": {"north-sales": 389, "north-finance": 72, "north-legal": 20, "north-people": 40, "north-marketing": 40, "north-eng": 185}, "all_groups": 760}, {"task": "Ask general questions", "subtask": "Health \u0026 Wellness Answers", "counts": {"north-sales": 654, "north-finance": 94, "north-legal": 68, "north-people": 63, "north-marketing": 84, "north-eng": 390}, "all_groups": 1369}, {"task": "Ask general questions", "subtask": "Education Answers", "counts": {"north-sales": 249, "north-finance": 35, "north-legal": 19, "north-people": 24, "north-marketing": 43, "north-eng": 208}, "all_groups": 578}, {"task": "Ask general questions", "subtask": "News, Events \u0026 Civic Data Answers", "counts": {"north-sales": 522, "north-finance": 120, "north-legal": 27, "north-people": 31, "north-marketing": 68, "north-eng": 261}, "all_groups": 1053}, {"task": "Ask general questions", "subtask": "Media, Sports \u0026 Entertainment Answers", "counts": {"north-sales": 272, "north-finance": 82, "north-legal": null, "north-people": 30, "north-marketing": 36, "north-eng": 294}, "all_groups": 741}, {"task": "Automate tasks and workflows", "subtask": "Execute generic tasks", "counts": {"north-sales": 242, "north-finance": 105, "north-legal": 32, "north-people": 41, "north-marketing": 73, "north-eng": 174}, "all_groups": 703}, {"task": "Automate tasks and workflows", "subtask": "Automate workflow", "counts": {"north-sales": 586, "north-finance": 288, "north-legal": 91, "north-people": 117, "north-marketing": 160, "north-eng": 379}, "all_groups": 1655}, {"task": "Automate tasks and workflows", "subtask": "Download files", "counts": {"north-sales": 699, "north-finance": 158, "north-legal": 60, "north-people": 89, "north-marketing": 158, "north-eng": 751}, "all_groups": 1920}, {"task": "Automate tasks and workflows", "subtask": "Organize files", "counts": {"north-sales": 230, "north-finance": 79, "north-legal": 35, "north-people": 44, "north-marketing": 39, "north-eng": 302}, "all_groups": 759}, {"task": "Catch up on recent or missed conversations", "subtask": "Catch up on conversations", "counts": {"north-sales": 449, "north-finance": 105, "north-legal": 60, "north-people": 62, "north-marketing": 55, "north-eng": 232}, "all_groups": 1000}, {"task": "Catch up on recent or missed conversations", "subtask": "Project summaries", "counts": {"north-sales": 459, "north-finance": 142, "north-legal": 56, "north-people": 59, "north-marketing": 104, "north-eng": 608}, "all_groups": 1449}, {"task": "Chitchat", "subtask": "Chitchat", "counts": {"north-sales": 823, "north-finance": 474, "north-legal": 126, "north-people": 232, "north-marketing": 282, "north-eng": 1346}, "all_groups": 3288}, {"task": "Find information", "subtask": "Content \u0026 File Search", "counts": {"north-sales": 567, "north-finance": 208, "north-legal": 80, "north-people": 84, "north-marketing": 76, "north-eng": 662}, "all_groups": 1716}, {"task": "Find information", "subtask": "Communication Search", "counts": {"north-sales": 952, "north-finance": 125, "north-legal": 78, "north-people": 84, "north-marketing": 85, "north-eng": 448}, "all_groups": 1806}, {"task": "Find information", "subtask": "People \u0026 Organization Search", "counts": {"north-sales": 217, "north-finance": 38, "north-legal": 29, "north-people": 26, "north-marketing": 50, "north-eng": 110}, "all_groups": 493}, {"task": "Find information", "subtask": "Calendar \u0026 Meeting Search", "counts": {"north-sales": 723, "north-finance": 116, "north-legal": 94, "north-people": 86, "north-marketing": 111, "north-eng": 727}, "all_groups": 1884}, {"task": "Find information", "subtask": "Work Item Search", "counts": {"north-sales": 491, "north-finance": 238, "north-legal": 89, "north-people": 75, "north-marketing": 106, "north-eng": 2041}, "all_groups": 3064}, {"task": "Help", "subtask": "Troubleshooting", "counts": {"north-sales": 619, "north-finance": 134, "north-legal": 52, "north-people": 60, "north-marketing": 91, "north-eng": 209}, "all_groups": 1171}, {"task": "Help", "subtask": "Software help", "counts": {"north-sales": 788, "north-finance": 177, "north-legal": 74, "north-people": 105, "north-marketing": 185, "north-eng": 632}, "all_groups": 1996}, {"task": "Help", "subtask": "Discover copilot capabilities", "counts": {"north-sales": 591, "north-finance": 150, "north-legal": 79, "north-people": 141, "north-marketing": 92, "north-eng": 812}, "all_groups": 1890}, {"task": "Learn new skills", "subtask": "Learn new skills", "counts": {"north-sales": 275, "north-finance": 156, "north-legal": 31, "north-people": 152, "north-marketing": 65, "north-eng": 396}, "all_groups": 1113}, {"task": "Other", "subtask": "Other", "counts": {"north-sales": 5599, "north-finance": 2010, "north-legal": 537, "north-people": 501, "north-marketing": 745, "north-eng": 4892}, "all_groups": 14308}, {"task": "Prepare or recap meetings", "subtask": "Prepare or recapping meetings", "counts": {"north-sales": 4017, "north-finance": 226, "north-legal": 94, "north-people": 124, "north-marketing": 182, "north-eng": 872}, "all_groups": 5525}, {"task": "Summarize content", "subtask": "Summarize Provided Text", "counts": {"north-sales": 825, "north-finance": 250, "north-legal": 79, "north-people": 95, "north-marketing": 73, "north-eng": 467}, "all_groups": 1809}, {"task": "Summarize content", "subtask": "File Summaries", "counts": {"north-sales": 665, "north-finance": 117, "north-legal": 199, "north-people": 40, "north-marketing": 58, "north-eng": 410}, "all_groups": 1500}, {"task": "Summarize content", "subtask": "News, Market and External Briefings", "counts": {"north-sales": 456, "north-finance": 40, "north-legal": 29, "north-people": 38, "north-marketing": 25, "north-eng": 221}, "all_groups": 815}, {"task": "Summarize content", "subtask": "Calendar Summaries", "counts": {"north-sales": 1183, "north-finance": 277, "north-legal": 83, "north-people": 132, "north-marketing": 133, "north-eng": 468}, "all_groups": 2302}, {"task": "Write and create content", "subtask": "Edit, Critique, Revise Content", "counts": {"north-sales": 922, "north-finance": 164, "north-legal": 190, "north-people": 100, "north-marketing": 387, "north-eng": 322}, "all_groups": 2098}, {"task": "Write and create content", "subtask": "Draft Written Content", "counts": {"north-sales": 2893, "north-finance": 142, "north-legal": 52, "north-people": 139, "north-marketing": 501, "north-eng": 370}, "all_groups": 4125}, {"task": "Write and create content", "subtask": "Translate content", "counts": {"north-sales": 959, "north-finance": 242, "north-legal": 88, "north-people": 87, "north-marketing": 139, "north-eng": 408}, "all_groups": 1923}, {"task": "Write and create content", "subtask": "Create visual content", "counts": {"north-sales": 570, "north-finance": 101, "north-legal": 64, "north-people": 69, "north-marketing": 466, "north-eng": 434}, "all_groups": 1705}, {"task": "Write or debug code", "subtask": "Code analysis", "counts": {"north-sales": 866, "north-finance": 163, "north-legal": 72, "north-people": 109, "north-marketing": 88, "north-eng": 1827}, "all_groups": 3151}, {"task": "Write or debug code", "subtask": "Write code", "counts": {"north-sales": 725, "north-finance": 188, "north-legal": 44, "north-people": 93, "north-marketing": 134, "north-eng": 3114}, "all_groups": 4319}, {"task": "Write or debug code", "subtask": "Debug code", "counts": {"north-sales": 844, "north-finance": 217, "north-legal": 87, "north-people": 136, "north-marketing": 138, "north-eng": 3231}, "all_groups": 4657}]}, "time_estimates": {"source": "Fictional timing inputs for demonstration; not research benchmarks", "classification": "Fictional demonstration only", "basis": "one_prompt_one_task", "mappings": [{"task": "Analyze content", "subtask": "Compare Items", "source_task": "Example analyze task", "source_subtask": "Example band", "low": 3, "medium": 6, "high": 10, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Analyze content", "subtask": "Data analysis", "source_task": "Example analyze task", "source_subtask": "Example band", "low": 3, "medium": 11, "high": 21, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Analyze content", "subtask": "Mathematical calculation", "source_task": "Example analyze task", "source_subtask": "Example band", "low": 3, "medium": 6, "high": 12, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Analyze content", "subtask": "Analyze an Image", "source_task": "Example analyze task", "source_subtask": "Example band", "low": 4, "medium": 7, "high": 11, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Ask general questions", "subtask": "Explain Concepts", "source_task": "Example ask task", "source_subtask": "Example band", "low": 2, "medium": 6, "high": 12, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Ask general questions", "subtask": "General questions", "source_task": "Example ask task", "source_subtask": "Example band", "low": 6, "medium": 12, "high": 18, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Ask general questions", "subtask": "Finance \u0026 Market Answers", "source_task": "Example ask task", "source_subtask": "Example band", "low": 4, "medium": 12, "high": 22, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Ask general questions", "subtask": "Education Answers", "source_task": "Example ask task", "source_subtask": "Example band", "low": 5, "medium": 13, "high": 19, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Ask general questions", "subtask": "News, Events \u0026 Civic Data Answers", "source_task": "Example ask task", "source_subtask": "Example band", "low": 2, "medium": 6, "high": 16, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Automate tasks and workflows", "subtask": "Execute generic tasks", "source_task": "Example automate task", "source_subtask": "Example band", "low": 6, "medium": 10, "high": 20, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Automate tasks and workflows", "subtask": "Automate workflow", "source_task": "Example automate task", "source_subtask": "Example band", "low": 3, "medium": 6, "high": 10, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Automate tasks and workflows", "subtask": "Download files", "source_task": "Example automate task", "source_subtask": "Example band", "low": 6, "medium": 9, "high": 15, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Automate tasks and workflows", "subtask": "Organize files", "source_task": "Example automate task", "source_subtask": "Example band", "low": 4, "medium": 8, "high": 12, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Catch up on recent or missed conversations", "subtask": "Catch up on conversations", "source_task": "Example catch task", "source_subtask": "Example band", "low": 3, "medium": 6, "high": 16, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Catch up on recent or missed conversations", "subtask": "Project summaries", "source_task": "Example catch task", "source_subtask": "Example band", "low": 6, "medium": 10, "high": 14, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Find information", "subtask": "Content \u0026 File Search", "source_task": "Example find task", "source_subtask": "Example band", "low": 4, "medium": 8, "high": 18, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Find information", "subtask": "Communication Search", "source_task": "Example find task", "source_subtask": "Example band", "low": 5, "medium": 13, "high": 23, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Find information", "subtask": "People \u0026 Organization Search", "source_task": "Example find task", "source_subtask": "Example band", "low": 6, "medium": 10, "high": 16, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Find information", "subtask": "Calendar \u0026 Meeting Search", "source_task": "Example find task", "source_subtask": "Example band", "low": 4, "medium": 7, "high": 11, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Find information", "subtask": "Work Item Search", "source_task": "Example find task", "source_subtask": "Example band", "low": 5, "medium": 8, "high": 18, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Help", "subtask": "Troubleshooting", "source_task": "Example help task", "source_subtask": "Example band", "low": 4, "medium": 8, "high": 18, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Help", "subtask": "Software help", "source_task": "Example help task", "source_subtask": "Example band", "low": 6, "medium": 10, "high": 20, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Help", "subtask": "Discover copilot capabilities", "source_task": "Example help task", "source_subtask": "Example band", "low": 4, "medium": 8, "high": 14, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Learn new skills", "subtask": "Learn new skills", "source_task": "Example learn task", "source_subtask": "Example band", "low": 6, "medium": 14, "high": 20, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Prepare or recap meetings", "subtask": "Prepare or recapping meetings", "source_task": "Example prepare task", "source_subtask": "Example band", "low": 3, "medium": 6, "high": 10, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Summarize content", "subtask": "Summarize Provided Text", "source_task": "Example summarize task", "source_subtask": "Example band", "low": 5, "medium": 13, "high": 17, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Summarize content", "subtask": "File Summaries", "source_task": "Example summarize task", "source_subtask": "Example band", "low": 5, "medium": 11, "high": 15, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Summarize content", "subtask": "News, Market and External Briefings", "source_task": "Example summarize task", "source_subtask": "Example band", "low": 4, "medium": 7, "high": 13, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Summarize content", "subtask": "Calendar Summaries", "source_task": "Example summarize task", "source_subtask": "Example band", "low": 4, "medium": 7, "high": 13, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write and create content", "subtask": "Edit, Critique, Revise Content", "source_task": "Example write task", "source_subtask": "Example band", "low": 4, "medium": 12, "high": 22, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write and create content", "subtask": "Draft Written Content", "source_task": "Example write task", "source_subtask": "Example band", "low": 5, "medium": 9, "high": 13, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write and create content", "subtask": "Translate content", "source_task": "Example write task", "source_subtask": "Example band", "low": 5, "medium": 13, "high": 17, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write and create content", "subtask": "Create visual content", "source_task": "Example write task", "source_subtask": "Example band", "low": 5, "medium": 13, "high": 23, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write or debug code", "subtask": "Code analysis", "source_task": "Example write task", "source_subtask": "Example band", "low": 2, "medium": 6, "high": 16, "evidence": "Fictional \u00b7 high", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write or debug code", "subtask": "Write code", "source_task": "Example write task", "source_subtask": "Example band", "low": 6, "medium": 9, "high": 13, "evidence": "Fictional \u00b7 low confidence", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}, {"task": "Write or debug code", "subtask": "Debug code", "source_task": "Example write task", "source_subtask": "Example band", "low": 6, "medium": 12, "high": 16, "evidence": "Fictional \u00b7 medium", "rationale": "Fictional band demonstrating an explicit mapping; not a research estimate.", "sources": "No real study or customer data."}]}, "org_populations": {"basis": "Fictional placeholder sizes for demonstration", "confirmed": false, "sizes": {"north-sales": 900, "north-finance": 250, "north-legal": 80, "north-people": 120, "north-marketing": 150, "north-eng": 700}}, "function_orgs": {"sales": "north-sales", "finance": "north-finance", "legal": "north-legal", "hr": "north-people", "marketing": "north-marketing", "engineering": "north-eng"}, "scope_index": 0, "analysis": {"notices": ["Task prompt counts are incomplete; chart total and calculated prompt shares are unavailable.", "Some source metrics are unavailable. Missing or suppressed values are not zeros.", "Source active-user percentages retain the dashboard's unverified denominator; they are not interpreted as group adoption.", "Source All groups total 89,902 minus visible task sum: +25 prompts. Cause unresolved; within-group shares retain source totals.", "Source group total minus visible task sum (unresolved): Northwind Sales (fictional): +35; Northwind Finance (fictional): +6; Northwind Legal (fictional): +17; Northwind People (fictional): +58; Northwind Marketing (fictional): +58; Northwind Engineering (fictional): +46.", "Some comparison cells are blank/unavailable; they are excluded from ranking, not treated as zero.", "Source All groups differs from displayed group sums for: Analyze content, Ask general questions, Automate tasks and workflows, Catch up on recent or missed conversations, Chitchat, Find information, Help, Learn new skills, Other, Prepare or recap meetings, Summarize content, Write and create content, Write or debug code, Compare Items, Data analysis, Mathematical calculation, Analyze an Image, Explain Concepts, General questions, Finance \u0026 Market Answers, Travel, Transit \u0026 Mobility Answers, Health \u0026 Wellness Answers, News, Events \u0026 Civic Data Answers, Execute generic tasks, Automate workflow, Download files, Organize files, Catch up on conversations, Project summaries, Chitchat, Content \u0026 File Search, Communication Search, People \u0026 Organization Search, Calendar \u0026 Meeting Search, Work Item Search, Troubleshooting, Software help, Discover copilot capabilities, Learn new skills, Other, Prepare or recapping meetings, Summarize Provided Text, File Summaries, News, Market and External Briefings, Calendar Summaries, Edit, Critique, Revise Content, Draft Written Content, Create visual content, Code analysis, Write code, Debug code. Overlap/coverage unverified; do not force reconciliation.", "No group population or unique active-user counts supplied: per-person rates, adoption and individual top users cannot be calculated.", "Organisation sizes are illustrative placeholders; organisation-based KPI Builder results are flagged as illustrative."], "total": null}};
+"use strict";
+/* ---------- Source data (injected by build_report.py as REPORT) ---------- */
+const SCOPE=REPORT.scopes[REPORT.scope_index||0];
+const DAY_MS=864e5;
+const DAYS=Math.round((Date.parse(SCOPE.period_end)-Date.parse(SCOPE.period_start))/DAY_MS)+1;
+const fmtDay=s=>new Date(s+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+const TEAM={name:SCOPE.name,size:SCOPE.group_size,headline:SCOPE.headline_prompts,
+ periodLabel:fmtDay(SCOPE.period_start)+" – "+fmtDay(SCOPE.period_end),days:DAYS,weeks:DAYS/7,
+ source:SCOPE.source,filters:SCOPE.filters,populationBasis:SCOPE.population_basis,
+ subtasks:SCOPE.subtasks.filter(r=>r.prompts!==null&&r.active_users!==null).map(r=>({task:r.task,subtask:r.subtask,prompts:r.prompts,active:r.active_users})),
+ excluded:SCOPE.subtasks.filter(r=>r.prompts===null||r.active_users===null).map(r=>r.subtask)};
+const HAS_CMP=!!REPORT.comparison;
+const CMP=REPORT.comparison||{source:"",classification:"",groups:[],tasks:[],subtasks:[],total_all_groups:null,notes:[]};
+const HAS_TIMES=!!(REPORT.time_estimates&&REPORT.time_estimates.mappings.length);
+const TIMES=REPORT.time_estimates||{source:"",classification:"",mappings:[]};
+const ORGPOP=REPORT.org_populations||{basis:"",confirmed:false,sizes:{}};
+/* Organisation sizes: only groups with a supplied size can be a KPI Builder population */
+const ORG_SIZE=ORGPOP.sizes||{};
+const ORG_SIZE_CONFIRMED=!!ORGPOP.confirmed;
+const CONTEXT_TASKS=["Other","Chitchat"];
+const TIME=new Map(TIMES.mappings.map(m=>[m.subtask,m]));
+const K=(t,s)=>t+"||"+s;
+const CATALOG=(()=>{const seen=new Set(),out=[];[...CMP.subtasks,...SCOPE.subtasks].forEach(r=>{if(!seen.has(r.subtask)){seen.add(r.subtask);out.push({task:r.task,subtask:r.subtask});}});return out;})();
+const TASK_OF=new Map(CATALOG.map(r=>[r.subtask,r.task]));
+const SUB_COUNTS=new Map(CMP.subtasks.map(r=>[r.subtask,r.counts||{}]));
+const ALL_SUB=new Map(CMP.subtasks.map(r=>[r.subtask,r.all_groups]));
+const TEAM_SUB=new Map(TEAM.subtasks.map(r=>[r.subtask,r]));
+
+/* ---------- Business functions: outcome → KPI → Copilot signals ---------- */
+const FUNCTIONS={
+ sales:{label:"Sales",org:null,
+  outcomes:[{name:"Revenue growth",unit:"revenue",hint:"e.g. average revenue won per proposal = win rate × average deal size"},{name:"Higher win rate",unit:"won deals",hint:"e.g. deals won per extra proposal"},{name:"Shorter sales cycle",unit:"days",hint:"e.g. value of closing a deal a day sooner"}],
+  kpis:[{name:"Proposals sent",unit:"proposals / month",baseline:40,dir:"up"},{name:"Customer-facing hours",unit:"hours / week per seller",baseline:12,dir:"up"},{name:"Opportunities progressed",unit:"opportunities / week",baseline:60,dir:"up"}],
+  signals:[["Prepare or recapping meetings",80],["Draft Written Content",70],["Edit, Critique, Revise Content",60],["News, Market and External Briefings",70],["Communication Search",50],["Catch up on conversations",40],["Content & File Search",30]],
+  workflow:{name:"Prepare and send a customer proposal",steps:["Communication Search","News, Market and External Briefings","Prepare or recapping meetings","Draft Written Content","Edit, Critique, Revise Content"]}},
+ service:{label:"Customer service & support",org:null,
+  outcomes:[{name:"Customer satisfaction & retention",unit:"retained customers",hint:"e.g. value of one more case resolved first time"},{name:"Lower cost to serve",unit:"cost",hint:"e.g. cost per case handled today"},{name:"Faster resolution",unit:"hours",hint:"e.g. value of resolving a case an hour sooner"}],
+  kpis:[{name:"Cases handled",unit:"cases / week",baseline:2000,dir:"up"},{name:"Average time to resolve a case",unit:"hours",baseline:20,dir:"down"},{name:"First-contact resolution",unit:"% of cases",baseline:70,dir:"up"}],
+  signals:[["Troubleshooting",70],["Software help",70],["Content & File Search",20],["Communication Search",30],["Draft Written Content",50],["Summarize Provided Text",40],["Discover copilot capabilities",20]],
+  workflow:{name:"Resolve a customer case",steps:["Content & File Search","Troubleshooting","Software help","Summarize Provided Text","Draft Written Content"]}},
+ finance:{label:"Finance",org:null,
+  outcomes:[{name:"Faster, better-informed decisions",unit:"decisions",hint:"e.g. value of reporting a day earlier"},{name:"Lower cost of the finance function",unit:"cost",hint:"e.g. external or overtime cost per close day"},{name:"Improved forecast accuracy",unit:"% points",hint:"e.g. working-capital value of one point of accuracy"}],
+  kpis:[{name:"Days to close the books",unit:"days",baseline:8,dir:"down"},{name:"Invoices processed",unit:"invoices / week",baseline:1500,dir:"up"},{name:"Variance analyses completed",unit:"analyses / month",baseline:30,dir:"up"}],
+  signals:[["Data analysis",70],["Mathematical calculation",60],["Compare Items",50],["Finance & Market Answers",40],["File Summaries",40],["Automate workflow",50]],
+  workflow:{name:"Month-end variance analysis",steps:["Content & File Search","Data analysis","Mathematical calculation","Compare Items","Summarize Provided Text"]}},
+ legal:{label:"Legal",org:null,
+  outcomes:[{name:"Faster deal velocity",unit:"deals",hint:"e.g. value of turning a contract a day sooner"},{name:"Lower outside-counsel spend",unit:"cost",hint:"e.g. average outside-counsel cost per contract"},{name:"Reduced contractual risk",unit:"issues",hint:"e.g. cost avoided per issue caught in review"}],
+  kpis:[{name:"Contracts reviewed",unit:"contracts / week",baseline:120,dir:"up"},{name:"Contract turnaround time",unit:"days",baseline:6,dir:"down"},{name:"Matters handled in-house",unit:"% of matters",baseline:60,dir:"up"}],
+  signals:[["Compare Items",80],["Summarize Provided Text",70],["File Summaries",70],["Edit, Critique, Revise Content",60],["Draft Written Content",60],["Content & File Search",40]],
+  workflow:{name:"Review and turn a contract",steps:["Content & File Search","File Summaries","Compare Items","Edit, Critique, Revise Content","Draft Written Content"]}},
+ hr:{label:"HR / people",org:null,
+  outcomes:[{name:"Retention",unit:"employees retained",hint:"e.g. replacement cost of one leaver"},{name:"Faster time to productivity",unit:"days",hint:"e.g. value of a new hire productive a day sooner"},{name:"Better employee experience",unit:"score points",hint:"e.g. engagement survey uplift"}],
+  kpis:[{name:"Employee queries resolved",unit:"queries / week",baseline:250,dir:"up"},{name:"Time to hire",unit:"days",baseline:45,dir:"down"}],
+  signals:[["People & Organization Search",60],["Explain Concepts",50],["Draft Written Content",60],["Edit, Critique, Revise Content",50],["Learn new skills",40],["Prepare or recapping meetings",40]],
+  workflow:{name:"Answer an employee policy query",steps:["People & Organization Search","Content & File Search","Explain Concepts","Draft Written Content"]}},
+ marketing:{label:"Marketing",org:null,
+  outcomes:[{name:"Pipeline generated",unit:"pipeline",hint:"e.g. average pipeline per campaign asset"},{name:"Faster time to market",unit:"days",hint:"e.g. value of launching a day sooner"},{name:"Greater reach in more markets",unit:"markets",hint:"e.g. value of one more localised market"}],
+  kpis:[{name:"Campaign assets delivered",unit:"assets / month",baseline:80,dir:"up"},{name:"Time to launch a campaign",unit:"days",baseline:21,dir:"down"}],
+  signals:[["Create visual content",70],["Draft Written Content",70],["Edit, Critique, Revise Content",60],["Translate content",60],["News, Market and External Briefings",50],["Data analysis",40]],
+  workflow:{name:"Launch campaign content",steps:["News, Market and External Briefings","Draft Written Content","Create visual content","Translate content","Edit, Critique, Revise Content"]}},
+ engineering:{label:"Engineering / R&D",org:null,
+  outcomes:[{name:"Faster time to market",unit:"releases",hint:"e.g. value of shipping a feature a sprint sooner"},{name:"Higher service reliability",unit:"incident hours",hint:"e.g. cost of one hour of incident impact"}],
+  kpis:[{name:"Features shipped",unit:"features / month",baseline:30,dir:"up"},{name:"Mean time to resolve incidents",unit:"hours",baseline:6,dir:"down"}],
+  signals:[["Write code",70],["Debug code",70],["Code analysis",60],["Troubleshooting",50],["Work Item Search",40],["Software help",30]],
+  workflow:{name:"Fix a production issue",steps:["Work Item Search","Code analysis","Debug code","Write code","Summarize Provided Text"]}},
+ operations:{label:"Operations",org:null,
+  outcomes:[{name:"Cost efficiency",unit:"cost",hint:"e.g. cost per request processed"},{name:"Service reliability",unit:"SLA points",hint:"e.g. penalty avoided per SLA point"}],
+  kpis:[{name:"Requests completed",unit:"requests / week",baseline:300,dir:"up"},{name:"Process cycle time",unit:"days",baseline:5,dir:"down"}],
+  signals:[["Automate workflow",70],["Execute generic tasks",50],["Work Item Search",40],["Data analysis",40],["Troubleshooting",40]],
+  workflow:{name:"Process a service request",steps:["Work Item Search","Execute generic tasks","Automate workflow","Data analysis"]}},
+ custom:{label:"My own function",org:null,outcomes:[{name:"",unit:"",hint:"Value of one extra unit of the KPI"}],kpis:[{name:"",unit:"",baseline:0,dir:"up"}],signals:[],workflow:null}
+};
+Object.entries(REPORT.function_orgs||{}).forEach(([k,v])=>{if(FUNCTIONS[k])FUNCTIONS[k].org=v;});
+const ROLES=[
+ {name:"IT Support Specialist",fn:"service",d:"Guides users through software questions, product discovery and issue triage.",signals:["Software help","Troubleshooting","Discover copilot capabilities","Content & File Search"]},
+ {name:"Learning & Development Specialist",fn:"hr",d:"Supports skill-building through explanations, learning prompts and capability discovery.",signals:["Learn new skills","Explain Concepts","Discover copilot capabilities"]},
+ {name:"Instructional Designer",fn:"hr",d:"Explains concepts and prepares learning materials.",signals:["Explain Concepts","Draft Written Content","Summarize Provided Text","Create visual content"]},
+ {name:"Technical Analyst",fn:"operations",d:"Combines diagnostic and quantitative work.",signals:["Troubleshooting","Mathematical calculation"]},
+ {name:"Data Analyst",fn:"finance",d:"Quantitative analysis, calculation and comparison.",signals:["Data analysis","Mathematical calculation","Compare Items"]},
+ {name:"Knowledge Management Specialist",fn:"operations",d:"Finds and synthesises information across files, conversations, people and work items.",signals:["Content & File Search","Communication Search","People & Organization Search","Work Item Search","Summarize Provided Text"]},
+ {name:"Content & Communications Specialist",fn:"marketing",d:"Drafting, revising, summarising and turning ideas into visual content.",signals:["Edit, Critique, Revise Content","Draft Written Content","Summarize Provided Text","Create visual content"]},
+ {name:"Software Developer",fn:"engineering",d:"Code understanding, implementation and debugging.",signals:["Code analysis","Write code","Debug code"]},
+ {name:"Account Executive / Seller",fn:"sales",d:"Meeting preparation, account research, proposal drafting and follow-up.",signals:["Prepare or recapping meetings","News, Market and External Briefings","Draft Written Content","Communication Search"]},
+ {name:"Executive Assistant",fn:"operations",d:"Meeting preparation and catch-up through calendar search, summaries and drafting.",signals:["Prepare or recapping meetings","Catch up on conversations","Calendar & Meeting Search","Calendar Summaries","Draft Written Content"]}
+];
+
+/* ---------- Helpers ---------- */
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=(v,d=0)=>v===null||v===undefined||!Number.isFinite(v)?"—":Number(v).toLocaleString("en-GB",{maximumFractionDigits:d,minimumFractionDigits:0});
+const fmtFixed=(v,d=1)=>!Number.isFinite(v)?"—":Number(v).toLocaleString("en-GB",{maximumFractionDigits:d,minimumFractionDigits:d});
+const pct=(v,d=0)=>!Number.isFinite(v)?"—":fmtFixed(v*100,d)+"%";
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const orgName=id=>(CMP.groups.find(g=>g.id===id)||{}).name||id;
+const shortTask={"Write and create content":"Write & create","Ask general questions":"General questions","Automate tasks and workflows":"Automate tasks","Catch up on recent or missed conversations":"Catch up","Prepare or recap meetings":"Meetings"};
+const minutes=(sub,scn)=>{const m=TIME.get(sub);return m?m[scn]:null;};
+
+/* Population: my team or one or more organisations */
+function population(spec){
+ if(!spec||spec.mode==="team"){
+  return {key:"team",label:"My team · "+TEAM.name,shortLabel:"My team",size:TEAM.size,illustrative:false,total:TEAM.subtasks.reduce((s,r)=>s+r.prompts,0),
+   prompts:sub=>TEAM_SUB.has(sub)?TEAM_SUB.get(sub).prompts:null,
+   active:sub=>TEAM_SUB.has(sub)?TEAM_SUB.get(sub).active:null,
+   taskPrompts:task=>{const rows=TEAM.subtasks.filter(r=>r.task===task);return rows.length?rows.reduce((s,r)=>s+r.prompts,0):null;}};
+ }
+ const ids=spec.ids.filter(id=>CMP.groups.some(g=>g.id===id));
+ const groups=CMP.groups.filter(g=>ids.includes(g.id));
+ const sized=ids.length>0&&ids.every(id=>ORG_SIZE[id]>0);
+ const sumOf=counts=>{let any=false,s=0;ids.forEach(id=>{const v=counts[id];if(Number.isFinite(v)){any=true;s+=v;}});return any?s:null;};
+ return {key:"orgs:"+ids.join(","),label:groups.length===1?groups[0].name+" organisation":groups.length+" organisations",shortLabel:groups.length===1?groups[0].name:groups.length+" orgs",
+  size:sized?ids.reduce((s,id)=>s+ORG_SIZE[id],0):0,illustrative:!ORG_SIZE_CONFIRMED,total:groups.reduce((s,g)=>s+(g.total_prompts||0),0),
+  prompts:sub=>SUB_COUNTS.has(sub)?sumOf(SUB_COUNTS.get(sub)):null,active:()=>null,
+  taskPrompts:task=>{const t=CMP.tasks.find(r=>r.task===task);return t?sumOf(t.counts||{}):null;}};
+}
+const ALL_TOTAL=CMP.total_all_groups;
+const teamTotal=TEAM.subtasks.reduce((s,r)=>s+r.prompts,0);
+const teamTasks=()=>{const m=new Map();TEAM.subtasks.forEach(r=>m.set(r.task,(m.get(r.task)||0)+r.prompts));return [...m.entries()].map(([task,prompts])=>({task,prompts})).sort((a,b)=>Number(CONTEXT_TASKS.includes(a.task))-Number(CONTEXT_TASKS.includes(b.task))||b.prompts-a.prompts);};
+const PALETTE=["var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)","var(--c6)"];
+const taskColour=(()=>{const m=new Map();let i=0;return task=>{if(CONTEXT_TASKS.includes(task))return "var(--c-muted)";if(!m.has(task))m.set(task,PALETTE[i++%PALETTE.length]);return m.get(task);};})();
+teamTasks().forEach(t=>taskColour(t.task));
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("show"),2200);}
+
+/* ---------- KPI Builder engine (pure) ---------- */
+function computeModel(st){
+ const pop=population(st.pop);
+ const weeks=TEAM.weeks;
+ const people=Math.max(1,st.people||1);
+ const rows=st.rows.map(r=>{
+  const p=pop.prompts(r.subtask);
+  const m=minutes(r.subtask,st.scenario);
+  const perPersonWeek=p!==null&&pop.size?p/pop.size/weeks:null;
+  const hrsPP=perPersonWeek!==null&&m!==null?perPersonWeek*m/60:null;
+  const weighted=hrsPP!==null?hrsPP*r.weight/100:null;
+  const act=pop.active(r.subtask);
+  const totalCapacity=weighted!==null?weighted*people:null;
+  return {...r,task:TASK_OF.get(r.subtask)||"",prompts:p,perPersonWeek,minutes:m,hrsPP,weighted,totalCapacity,reach:act!==null&&pop.size?act/pop.size:null,evidence:(TIME.get(r.subtask)||{}).evidence||"No estimate"};
+ });
+ const linked=rows.filter(r=>r.on);
+ const withData=linked.filter(r=>r.weighted!==null&&r.prompts>0);
+ const weightedPP=withData.reduce((s,r)=>s+r.weighted,0);
+ const promptsPP=withData.reduce((s,r)=>s+r.perPersonWeek,0);
+ const freed=weightedPP*people;
+ const reinvested=freed*st.reinvest/100;
+ const capacity=people*st.hours*st.share/100;
+ const lift=capacity>0?reinvested/capacity:0;
+ let projected=null,change=null;
+ if(Number.isFinite(st.baseline)&&st.baseline>0){
+  projected=st.dir==="down"?st.baseline/(1+lift):st.baseline*(1+lift);
+  change=projected-st.baseline;
+ }
+ const unitsGained=change!==null?Math.abs(change):null;
+ const outcomeValue=unitsGained!==null&&Number.isFinite(st.valuePer)&&st.valuePer>0?unitsGained*st.valuePer:null;
+ let targetProgress=null;
+ if(Number.isFinite(st.target)&&st.target>0&&projected!==null&&st.baseline>0&&st.target!==st.baseline){
+  targetProgress=Math.max(0,(projected-st.baseline)/(st.target-st.baseline));
+ }
+ /* confidence: data coverage, duration evidence, population basis, weights reviewed */
+ const coverage=linked.length?withData.length/linked.length:0;
+ const strongEvidence=withData.filter(r=>/high|medium/i.test(r.evidence)&&!/provisional|low confidence/i.test(r.evidence)).length;
+ const evidenceShare=withData.length?strongEvidence/withData.length:0;
+ let score=0;score+=coverage>=.8?2:coverage>=.5?1:0;score+=evidenceShare>=.6?1:0;score+=pop.illustrative?0:1;score+=st.weightsReviewed?1:0;
+ const confidence=score>=4?"Moderate":score>=2?"Low":"Very low";
+ return {pop,rows,linked,withData,weightedPP,promptsPP,freed,reinvested,capacity,lift,projected,change,unitsGained,outcomeValue,targetProgress,coverage,evidenceShare,score,confidence};
+}
+if(typeof module!=="undefined"){module.exports={computeModel,population,FUNCTIONS,TEAM,ROLES,teamTasks,CATALOG};}
+
+/* ---------- Pages & navigation ---------- */
+const PAGES=[
+ {id:"overview",label:"Overview"},
+ {id:"usage",label:"How Copilot is used",step:1},
+ {id:"roles",label:"Roles & skills",step:2},
+ {id:"model-impact",label:"KPI Builder",step:3,dest:true},
+ {sep:true},
+ {id:"method",label:"Method & glossary",minor:true}
+];
+const STEPS=PAGES.filter(p=>p.step).map(p=>p.id);
+const pageLabel=id=>(PAGES.find(p=>p.id===id)||{}).label||id;
+const main=$("#main");
+PAGES.filter(p=>p.id).forEach(p=>{const s=document.createElement("section");s.className="page";s.id="page-"+p.id;s.hidden=true;s.setAttribute("aria-label",p.label);main.append(s);});
+$("#tabs").innerHTML=PAGES.map(p=>p.sep?'<span class="sep" aria-hidden="true"></span>':`<a href="#${p.id}" data-go="${p.id}" class="${p.minor?"minor":""}${p.dest?" dest":""}">${p.step?`<span class="stepno" aria-hidden="true">${p.step}</span>`:""}${esc(p.label)}</a>`).join("");
+$("#context").innerHTML=`<span><span class="dot" aria-hidden="true"></span>Source: <b>${esc(TEAM.source)}</b></span><span>Scope: <b>${esc(TEAM.name)}</b> · ${TEAM.size} people</span><span>Period: <b>${TEAM.periodLabel}</b> (${TEAM.days} days)</span>${Object.entries(TEAM.filters).map(([k,v])=>`<span>${esc(k)}: <b>${esc(v)}</b></span>`).join("")}${REPORT.synthetic?'<span class="tag warn">Fictional data</span>':""}`;
+function go(id,focusTop=true){
+ if(id==="time")id="method";
+ if(id==="workflows")id="model-impact";
+ let peerSection=null;
+ if(id==="peers"){id="usage";peerSection=$("#usage-peer-comparison");if(peerSection)peerSection.open=true;}
+ if(!PAGES.some(p=>p.id===id))id="overview";
+ $$(".page").forEach(s=>s.hidden=s.id!=="page-"+id);
+ $$("#tabs a").forEach(a=>a.toggleAttribute("aria-current",false));
+ const a=$(`#tabs a[data-go="${id}"]`);if(a){a.setAttribute("aria-current","page");a.scrollIntoView({block:"nearest",inline:"nearest"});}
+ if(focusTop){if(peerSection)peerSection.scrollIntoView({block:"start",behavior:"smooth"});else window.scrollTo({top:0,behavior:"instant"});}
+ renderFocusBar();
+}
+document.addEventListener("click",e=>{
+ const r=e.target.closest("[data-role]");
+ if(r){const role=ROLES.find(x=>x.name===r.dataset.role);if(role)setFocus({fn:role.fn,role:role.name,roleSignals:role.signals.slice(),auto:false},"Focus set: "+role.name+" → "+FUNCTIONS[role.fn].label);}
+ const g=e.target.closest("[data-go]");
+ if(g){e.preventDefault();const fn=g.dataset.fn;if(fn&&!r)focusFunction(fn);history.replaceState(null,"","#"+g.dataset.go);go(g.dataset.go);}
+});
+window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
+$("#print-btn").addEventListener("click",()=>window.print());
+
+/* ---------- Shared computed insights ---------- */
+const tasksT=teamTasks();
+const named=tasksT.filter(t=>!CONTEXT_TASKS.includes(t.task));
+const otherShare=TEAM.subtasks.filter(r=>r.task==="Other").reduce((s,r)=>s+r.prompts,0)/teamTotal;
+const widest=TEAM.subtasks.filter(r=>!CONTEXT_TASKS.includes(r.task)).slice().sort((a,b)=>b.active-a.active||b.prompts-a.prompts)[0];
+function workflowCoverage(fnId,pop){
+ const wf=FUNCTIONS[fnId].workflow;if(!wf)return null;
+ const steps=wf.steps.map(sub=>{
+  const p=pop.prompts(sub);
+  const share=p!==null&&pop.total?p/pop.total:null;
+  const base=HAS_CMP&&ALL_TOTAL&&Number.isFinite(ALL_SUB.get(sub))?ALL_SUB.get(sub)/ALL_TOTAL:null;
+  const index=share!==null&&base?share/base:null;
+  const level=p===null?"unknown":p===0?"light":index===null?"present":index>=1.2?"strong":index>=0.5?"present":"light";
+  return {sub,task:TASK_OF.get(sub),p,share,index,level,reach:pop.active(sub)};
+ });
+ return {wf,steps,active:steps.filter(s=>s.p>0).length};
+}
+function roleShare(role,pop){
+ const vals=role.signals.map(s=>pop.prompts(s));const known=vals.filter(v=>v!==null);
+ if(!known.length||!pop.total)return {share:null,known:0,total:vals.length,count:null};
+ const c=known.reduce((a,b)=>a+b,0);return {share:c/pop.total,known:known.length,total:vals.length,count:c};
+}
+const TEAMPOP=population({mode:"team"});
+
+/* ---------- Shared focus: carried from page to page ---------- */
+/* fn = business function; role = chosen role profile; roleSignals = its subtasks */
+const FOCUS={fn:"custom",role:null,roleSignals:[],auto:false,subs:[]};
+function onFocus(fn){FOCUS.subs.push(fn);}
+function setFocus(patch,msg){Object.assign(FOCUS,patch);FOCUS.subs.forEach(f=>f());renderFocusBar();if(msg)toast(msg);}
+function focusFunction(fn,msg){if(!FUNCTIONS[fn])return;setFocus(fn===FOCUS.fn?{}:{fn,role:null,roleSignals:[],auto:false},msg===undefined?(fn===FOCUS.fn?"":"Focus set: "+FUNCTIONS[fn].label):msg);}
+function focusSubtasks(){const f=FUNCTIONS[FOCUS.fn];return new Set([...f.signals.map(x=>x[0]),...FOCUS.roleSignals,...(f.workflow?f.workflow.steps:[])]);}
+const focusLabel=()=>(FOCUS.role?FOCUS.role+" → ":"")+FUNCTIONS[FOCUS.fn].label;
+const gapsOf=c=>c?c.steps.filter(x=>x.level==="light"||x.level==="unknown").map(x=>x.sub):[];
+function renderFocusBar(){
+ const el=$("#focus-inner");if(!el)return;
+ el.innerHTML=`<div class="fb-copy"><h2>Focus on a function</h2><p>You can choose a function to highlight related subtasks below. Changing it also updates your focus in KPI Builder.</p>
+  <p class="fb-v">Current focus: <strong>${esc(focusLabel())}</strong></p></div>
+  <label class="fb-sel"><span>Function</span><select id="focus-fn">${Object.entries(FUNCTIONS).map(([k,f])=>`<option value="${k}" ${k===FOCUS.fn?"selected":""}>${esc(f.label)}</option>`).join("")}</select></label>`;
+}
+document.addEventListener("change",e=>{if(e.target.id==="focus-fn")focusFunction(e.target.value);});
+function stepNav(id){
+ const i=STEPS.indexOf(id),prev=i>0?STEPS[i-1]:"overview",next=STEPS[i+1];
+ const carry={usage:`Focus: <strong>${esc(focusLabel())}</strong>. Related subtasks are highlighted.`,
+  roles:`Focus: <strong>${esc(focusLabel())}</strong>. Its signals are pre-linked in KPI Builder.`}[id]||"";
+ return `<nav class="stepnav" aria-label="Step navigation"><a class="btn ghost" href="#${prev}" data-go="${prev}">← ${i>0?(i)+" · ":""}${esc(pageLabel(prev))}</a><p class="small"><span class="muted">Carried forward:</span> ${carry}</p>${next?`<a class="btn primary" href="#${next}" data-go="${next}">${i+2} · ${esc(pageLabel(next))} →</a>`:""}</nav>`;
+}
+function refreshStepNavs(){STEPS.forEach(id=>{const n=$(`#page-${id} [data-stepnav]`);if(n)n.innerHTML=stepNav(id);});}
+
+/* ---------- OVERVIEW ---------- */
+let LAST_STORY=null;
+function renderOverview(){
+ const topRole=ROLES.map(r=>({r,...roleShare(r,TEAMPOP)})).filter(x=>x.share!==null).sort((a,b)=>b.share-a.share)[0];
+ const help=named[0];
+ const linked=MI.linkedCount?MI.linkedCount():0;
+ const s=LAST_STORY;
+ $("#page-overview").innerHTML=`
+ <div class="hero">
+   <div class="eyebrow">Overview</div>
+   <h1>Turn Copilot activity into a business value story.</h1>
+   <p class="lede">Customers can already see <em>how much</em> Copilot is used. This report helps a business owner connect <strong>what</strong> it is used for to the KPIs their team owns, and from there to the business outcomes leadership cares about. Follow the three steps below.</p>
+ </div>
+
+ ${s?`<div class="section"><div class="card story"><div class="card-head"><div><div class="eyebrow" style="margin:0">Your latest saved value story · ${esc(s.focus)}</div><h2>${esc(s.outcome)}</h2></div><a class="btn" href="#model-impact" data-go="model-impact">Open in KPI Builder →</a></div>
+  <div class="flow flow-row"><div class="flow-item f-act"><div class="k">Copilot activity</div><div class="big">${s.signals} signals</div><div class="d">${esc(s.lead)}</div></div><div class="flow-item f-cap"><div class="k">Capacity reinvested</div><div class="big">${fmt(s.reinvested,1)} hrs / week</div><div class="d">+${pct(s.lift,1)} on the KPI</div></div><div class="flow-item f-kpi"><div class="k">${esc(s.kpi)}</div><div class="big">${fmt(s.baseline,1)} → ${fmt(s.projected,1)}</div><div class="d">${esc(s.unit)}</div></div><div class="flow-item f-out"><div class="k">Business outcome</div><div class="big">${s.value!==null?esc((s.currency||"")+fmt(s.value)):"Not sized"}</div><div class="d">Confidence: ${esc(s.confidence)}</div></div></div></div></div>`:""}
+
+ <div class="section">
+  <div class="section-title"><div><h2>Your path to a value story</h2><p>Each page passes something to the next, so KPI Builder arrives ready to use. Choose a focus on How Copilot is used; it carries across pages.</p></div></div>
+  <ol class="path">
+   <li><a class="card navcard" href="#usage" data-go="usage"><div class="eyebrow"><span class="stepno">1</span>How Copilot is used</div><h3>What does the team do?</h3><p class="insight">${esc(help.task)} leads named work (${fmt(help.prompts)} prompts)${named[1]?`, followed by ${esc(named[1].task)}`:""}. ${esc(widest.subtask)} reaches ${widest.active} of ${TEAM.size} people.</p><p class="passes"><span>Passes on</span>Your function focus</p><span class="go">Start here →</span></a></li>
+   <li><a class="card navcard" href="#roles" data-go="roles"><div class="eyebrow"><span class="stepno">2</span>Roles &amp; skills</div><h3>Who is it supporting?</h3><p class="insight">${topRole?`<strong>${esc(topRole.r.name)}</strong> is the largest role profile (${pct(topRole.share,1)} of prompts), which points to ${esc(FUNCTIONS[topRole.r.fn].label)}.`:"Role profiles group subtasks into personas."}</p><p class="passes"><span>Passes on</span>The focus: role → function → functional lead</p><span class="go">Choose a role →</span></a></li>
+   <li class="dest"><a class="card navcard" href="#model-impact" data-go="model-impact"><div class="eyebrow"><span class="stepno">3</span>KPI Builder</div><h3>So what for the business?</h3><p class="insight">Set up for <strong>${esc(focusLabel())}</strong> with ${linked} signals linked. Add the KPI, its value and the weights.</p><p class="passes"><span>Produces</span>A value story and a 90-day measurement plan</p><span class="go">Build the model →</span></a></li>
+  </ol>
+ </div>
+
+ <div class="section">
+  <div class="section-title"><div><h2>Snapshot</h2><p>Activity and reach only. These are signals to investigate, not measures of time saved, quality or return.</p></div></div>
+  <div class="grid g4">
+   <div class="card kpi"><div class="label">Prompts in the task breakdown</div><div class="value">${fmt(teamTotal)}</div><div class="sub">${TEAM.headline===null?"No dashboard headline recorded":`${fmt(TEAM.headline)} in the dashboard headline · ${fmt(TEAM.headline-teamTotal)} not itemised`}</div></div>
+   <div class="card kpi"><div class="label">Widest reach</div><div class="value">${widest.active} of ${TEAM.size}</div><div class="sub">people used <strong>${esc(widest.subtask)}</strong>: a team habit, not one person</div></div>
+   <div class="card kpi"><div class="label">Largest named task</div><div class="value">${esc(help.task)}</div><div class="sub">${fmt(help.prompts)} prompts · ${pct(help.prompts/teamTotal)} of the breakdown</div></div>
+   <div class="card kpi"><div class="label">Not yet classified</div><div class="value">${pct(otherShare)}</div><div class="sub">of prompts sit in “Other”. Worth understanding, not a sign of low value.</div></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="section-title"><div><h2>Where this report fits</h2><p>It builds on the same Copilot Dashboard data as the Business Leader app rather than introducing a separate data source.</p></div></div>
+  <div class="compare-list">
+   <div><h3>Business Leader app &amp; Copilot Dashboard</h3><ul><li>Standard view of Copilot Chat (and Cowork) use cases by task, subtask and business function</li><li>The system of record for usage and adoption</li><li>Same task taxonomy used here</li></ul></div>
+   <div><h3>This report adds</h3><ul><li>A guided path from <strong>usage → role → KPI → outcome</strong></li><li>Contribution weights: how much of each task really feeds the KPI</li><li>A customer-led KPI value input and 90-day measurement plan</li></ul></div>
+  </div>
+ </div>
+
+ <div class="section">
+  <div class="callout"><strong>Read this first.</strong> Prompts show activity and reach shows breadth. Neither measures time saved, quality or financial return. KPI Builder is a planning tool. It projects what <em>could</em> happen when freed capacity is deliberately redeployed, and it needs the customer's own KPI and outcome data to become evidence. Supporting pages: <span class="minor-links"><a href="#usage" data-go="usage">Usage and peer comparison</a><a href="#method" data-go="method">Method &amp; glossary</a></span></div>
+ </div>`;
+}
+
+/* ---------- KPI BUILDER ---------- */
+const MI={};
+(function(){
+ const st={fn:"service",popMode:"team",orgIds:[],outcome:0,outcomeName:"",valuePer:NaN,currency:"$",kpi:0,kpiName:"",unit:"",baseline:NaN,target:NaN,dir:"up",people:9,hours:40,share:60,reinvest:50,scenario:"medium",rows:[],weightsReviewed:false,showAll:false};
+ const saved=[],manualSignals=new Set();
+ const page=$("#page-model-impact");
+ const fnCards=Object.entries(FUNCTIONS).map(([id,f])=>`<label><input type="radio" name="mi-fn" value="${id}"><span>${esc(f.label)}</span></label>`).join("");
+ const SIZE_TAG=ORG_SIZE_CONFIRMED?"":" (illustrative)";
+ const orgList=CMP.groups.filter(g=>ORG_SIZE[g.id]>0).map(g=>`<label><input type="checkbox" data-org="${g.id}"><span>${esc(g.name)} <small>~${fmt(ORG_SIZE[g.id])} people${SIZE_TAG}</small></span></label>`).join("");
+ page.innerHTML=`
+ <div class="page-head"><div><div class="eyebrow">Step 3 of 3 · KPI Builder · the destination</div><h1>From Copilot activity to a business outcome</h1><p class="lede">Choose the population, then the function; name the outcome leadership measures, set its KPI, size the team capacity available, and link the Copilot task signals that feed that KPI.</p></div></div>
+ <div class="mi-layout">
+  <div class="steps">
+   <details class="card step" aria-labelledby="mi-s1"><summary><span class="no">1</span><div><h2 id="mi-s1">Choose the population and business function</h2><p>Start with the people whose recorded Copilot use will inform this model.</p></div></summary>
+    <div class="body"><h3>Population for the Copilot signals</h3>
+     <div class="choice" role="radiogroup" aria-label="Population">
+      <label><input type="radio" name="mi-pop" value="team"><span>My team<small>${esc(TEAM.name)} · ${TEAM.size} people</small></span></label>
+      ${orgList?`<label><input type="radio" name="mi-pop" value="choose"><span>Choose organisations<small>Combine one or more</small></span></label>`:""}
+     </div>
+     <div class="org-picker" id="mi-orgs" hidden>${orgList}</div>
+     <p class="note" id="mi-pop-note"></p>
+     <h3 style="margin:18px 0 8px">Business function</h3><p class="small muted" style="margin:0 0 8px">Changing the function updates the focus across the report and pre-loads its outcomes, KPIs, signals and workflow.</p>
+     <div class="choice" id="mi-fns" role="radiogroup" aria-label="Business function">${fnCards}</div>
+     <div class="step-next"><button class="btn primary" type="button" data-next-step="2">Next: Business outcome →</button></div>
+    </div></details>
+
+   <details class="card step" aria-labelledby="mi-s2"><summary><span class="no">2</span><div><h2 id="mi-s2">Name the business outcome <span class="layer l-out">Outcome</span></h2><p>The result leadership funds. Time saved is not the story; what the team achieves with it is.</p></div></summary>
+    <div class="body"><div class="choice" id="mi-outcomes" role="radiogroup" aria-label="Business outcome"></div>
+     <label class="field" style="margin-top:12px">Outcome in your words<input id="mi-outcome-name" type="text" maxlength="90"></label>
+     <div class="step-next"><button class="btn primary" type="button" data-next-step="3">Next: KPI →</button></div>
+    </div></details>
+
+   <details class="card step" aria-labelledby="mi-s3"><summary><span class="no">3</span><div><h2 id="mi-s3">Set the KPI that drives it <span class="layer l-kpi">KPI</span></h2><p>One leading measure the team owns and can report on monthly.</p></div></summary>
+    <div class="body">
+     <div class="row r2"><label class="field">KPI<select id="mi-kpi"></select></label><label class="field">KPI name<input id="mi-kpi-name" type="text" maxlength="80"></label></div>
+     <div class="row r3" style="margin-top:12px"><label class="field">Current KPI value (baseline)<input id="mi-baseline" type="number" min="0" step="any"></label><label class="field">Target (optional)<input id="mi-target" type="number" min="0" step="any"></label><label class="field">Unit<input id="mi-unit" type="text" maxlength="40"></label></div>
+     <div class="row r3" style="margin-top:12px"><label class="field">Better when it goes<select id="mi-dir"><option value="up">Up</option><option value="down">Down</option></select></label></div>
+     <label class="field" style="margin-top:12px">Value of one extra KPI unit to the outcome above <span class="inline-unit"><select id="mi-currency" aria-label="Currency" style="width:auto"><option>$</option><option>£</option><option>€</option><option value="">units</option></select><input id="mi-value" type="number" min="0" step="any" placeholder="Optional"></span><span class="hint" id="mi-value-hint"></span></label>
+     <p class="note">Example values are shown. Replace them with the team's own figures.</p>
+     <div class="step-next"><button class="btn primary" type="button" data-next-step="4">Next: Team capacity →</button></div>
+    </div></details>
+
+   <details class="card step" aria-labelledby="mi-s4"><summary><span class="no">4</span><div><h2 id="mi-s4">Size the team and decide how freed time is used</h2><p>Capacity only moves a KPI when it is deliberately put back into that work.</p></div></summary>
+    <div class="body">
+     <div class="row r3"><label class="field">People doing this work<input id="mi-people" type="number" min="1" step="1"></label><label class="field">Average work hours per person per week<input id="mi-hours" type="number" min="1" max="80" step="0.5"></label><label class="field">Share of their time on this KPI (%)<input id="mi-share" type="number" min="1" max="100" step="1"></label></div>
+     <label class="field" style="margin-top:14px">Share of freed time put back into this KPI: <strong id="mi-reinvest-out"></strong><input id="mi-reinvest" type="range" min="0" max="100" step="5" style="accent-color:var(--accent)"><span class="hint">25–50% is a realistic start. Use 100% only if the time will be redeployed on purpose.</span></label>
+     <div class="callout" style="margin-top:14px"><strong>Freed time can be repurposed in a number of ways, including:</strong><ul class="repurpose-list"><li>Route freed time to KPI work, such as more customer meetings or cases.</li><li>Raise the team's KPI target in line with the extra capacity.</li><li>Remove or shorten a manual step Copilot now covers.</li><li>Coach people not yet using the linked tasks.</li></ul></div>
+     <div class="step-next"><button class="btn primary" type="button" data-next-step="5">Next: Copilot signals →</button></div>
+    </div></details>
+
+   <details class="card step" aria-labelledby="mi-s5"><summary><span class="no">5</span><div><h2 id="mi-s5">Link the Copilot signals and weight their contribution <span class="layer l-act">Activity</span></h2><p>Signals for the chosen function are pre-linked from the population's recorded use. Set how much of each task genuinely feeds this KPI.</p></div></summary>
+    <div class="body">
+     <div class="toolbar"><span class="small muted">Task-duration scenario</span><div class="seg" id="mi-scn" role="group" aria-label="Task-duration scenario"><button type="button" data-scn="low">Low</button><button type="button" data-scn="medium">Typical</button><button type="button" data-scn="high">High</button></div></div>
+     <p class="signal-legend"><span class="signal-strong-bar" aria-hidden="true"></span>A green bar marks a subtask whose prompt share is at least 20% higher than across all organisations.</p>
+     <div class="scroll"><table class="sig-table"><thead><tr><th scope="col">Link</th><th scope="col">Copilot subtask</th><th scope="col" class="num">Prompts<span class="cell-sub">${TEAM.days} days</span></th><th scope="col" class="num">Per person<span class="cell-sub">per week</span></th><th scope="col" class="num">Reach</th><th scope="col">Contribution to KPI</th><th scope="col" class="num">Total Capacity<span class="cell-sub">hrs / week</span></th></tr></thead><tbody id="mi-rows"></tbody></table></div>
+     <details class="more" id="mi-more"><summary>Add other subtasks with recorded use</summary><div class="scroll" style="margin-top:8px"><table class="sig-table"><tbody id="mi-rows-more"></tbody></table></div></details>
+     <p class="note">Total capacity per week = prompts per person per week × selected task duration × contribution weight × people doing this work. This is before the share of freed time reinvested. Durations are one supporting input, not the value claim.</p>
+     <div class="step-next"><button class="btn primary" type="button" data-next-step="review">Review value story →</button></div>
+    </div></details>
+
+   <section class="card" aria-labelledby="mi-saved-h"><div class="card-head"><div><h2 id="mi-saved-h">Saved scenarios</h2><p>Compare functions or assumptions side by side. Scenarios stay in this browser session; download to keep them.</p></div><button class="btn" id="mi-download" type="button">Download CSV</button></div><div class="scroll"><table><thead><tr><th>Focus</th><th>Outcome</th><th>KPI</th><th class="num">Baseline</th><th class="num">Potential</th><th class="num">Outcome value</th><th>Confidence</th></tr></thead><tbody id="mi-saved"><tr><td colspan="7" class="muted">No scenarios saved yet.</td></tr></tbody></table></div></section>
+  </div>
+  <aside class="result" aria-label="Model result" id="mi-result"></aside>
+ </div>`;
+
+ const fnObj=()=>FUNCTIONS[st.fn];
+ const popSpec=()=>st.popMode==="choose"&&st.orgIds.length?{mode:"orgs",ids:st.orgIds}:{mode:"team"};
+ const S=()=>({...st,pop:popSpec()});
+
+ function setFunction(id,fromElsewhere){
+  st.fn=id;const f=fnObj();
+  st.outcome=0;st.outcomeName=f.outcomes[0].name;st.valuePer=NaN;
+  st.kpi=0;applyKpi();
+  st.rows=[];buildRows();
+  st.weightsReviewed=false;
+  syncInputs();renderSignals();renderResult();
+ }
+ /* Signals come from the function, role, workflow and manual additions. */
+ function buildRows(){
+  const f=fnObj(),prev=new Map(st.rows.map(r=>[r.subtask,r])),src=new Map();
+  const add=(s,w,tag)=>{if(!src.has(s))src.set(s,{w,tags:[]});const v=src.get(s);if(!v.tags.includes(tag))v.tags.push(tag);};
+  f.signals.forEach(([s,w])=>add(s,w,"Function"));
+  if(FOCUS.fn===st.fn)FOCUS.roleSignals.forEach(s=>add(s,40,"Role"));
+  (f.workflow?f.workflow.steps:[]).forEach(s=>add(s,30,"Workflow"));
+  manualSignals.forEach(s=>add(s,40,"Added"));
+  st.rows=[...src].map(([s,v])=>{const p=prev.get(s);return {subtask:s,weight:p?p.weight:v.w,on:p?p.on:true,tags:v.tags};});
+ }
+ const cov=()=>fnObj().workflow?workflowCoverage(st.fn,population(popSpec())):null;
+ MI.linkedCount=()=>st.rows.filter(r=>r.on).length;
+ function applyFocus(){
+  if(st.fn!==FOCUS.fn){setFunction(FOCUS.fn);return;}
+  buildRows();renderSignals();renderResult();
+ }
+ function applyKpi(){
+  const k=fnObj().kpis[st.kpi]||{name:"",unit:"",baseline:0,dir:"up"};
+  st.kpiName=k.name;st.unit=k.unit;st.baseline=k.baseline||NaN;st.target=NaN;st.dir=k.dir;
+ }
+ function populationCap(){return Math.max(1,population(popSpec()).size||TEAM.size);}
+ function defaultPeople(){const p=population(popSpec());return Math.min(populationCap(),p.illustrative?50:TEAM.size);}
+ function syncInputs(){
+  const f=fnObj();
+  $$('input[name="mi-fn"]',page).forEach(i=>i.checked=i.value===st.fn);
+  $$('input[name="mi-pop"]',page).forEach(i=>i.checked=i.value===st.popMode);
+  $("#mi-orgs").hidden=st.popMode!=="choose";
+  $$("#mi-orgs input").forEach(i=>i.checked=st.orgIds.includes(i.dataset.org));
+  $("#mi-outcomes").innerHTML=f.outcomes.map((o,i)=>`<label><input type="radio" name="mi-out" value="${i}" ${i===st.outcome?"checked":""}><span>${esc(o.name||"Write my own")}</span></label>`).join("")+(st.fn!=="custom"?`<label><input type="radio" name="mi-out" value="-1" ${st.outcome===-1?"checked":""}><span>Write my own</span></label>`:"");
+  $("#mi-outcome-name").value=st.outcomeName;
+  const o=f.outcomes[st.outcome]||{hint:"Value of one extra KPI unit to the outcome"};
+  $("#mi-value-hint").textContent=o.hint;
+  $("#mi-value").value=Number.isFinite(st.valuePer)?st.valuePer:"";
+  $("#mi-kpi").innerHTML=f.kpis.map((k,i)=>`<option value="${i}">${esc(k.name||"Custom KPI")}</option>`).join("")+(st.fn!=="custom"?'<option value="-1">Custom KPI</option>':"");
+  $("#mi-kpi").value=String(st.kpi);
+  $("#mi-kpi-name").value=st.kpiName;$("#mi-unit").value=st.unit;
+  $("#mi-baseline").value=Number.isFinite(st.baseline)?st.baseline:"";$("#mi-target").value=Number.isFinite(st.target)?st.target:"";$("#mi-dir").value=st.dir;
+  st.people=defaultPeople();$("#mi-people").max=String(populationCap());$("#mi-people").value=st.people;$("#mi-hours").value=st.hours;$("#mi-share").value=st.share;
+  $("#mi-reinvest").value=st.reinvest;$("#mi-reinvest-out").textContent=st.reinvest+"%";
+  $$("#mi-scn button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.scn===st.scenario)));
+  popNote();
+ }
+ function popNote(){
+  if(st.popMode==="choose"&&!st.orgIds.length){$("#mi-pop-note").innerHTML='<span class="tag warn">Choose at least one organisation to continue.</span>';return;}
+  const p=population(popSpec());
+  $("#mi-pop-note").innerHTML=p.key!=="team"&&!p.illustrative?`Signals come from <strong>${esc(p.label)}</strong> (${fmt(p.total)} prompts), using a confirmed organisation size of ~${fmt(p.size)}${ORGPOP.basis?` (${esc(ORGPOP.basis)})`:""}.`:p.illustrative?`<span class="tag warn">Illustrative size</span> Signals come from <strong>${esc(p.label)}</strong> (${fmt(p.total)} prompts). Per-person rates use an illustrative organisation size of ~${fmt(p.size)}${ORGPOP.basis?` (${esc(ORGPOP.basis)})`:""}. Replace it with the real population before sharing.`:`Signals come from <strong>${esc(TEAM.name)}</strong>: ${fmt(teamTotal)} prompts from ${TEAM.size} people in ${TEAM.periodLabel}. Subtasks with no value in the team snapshot show as “not in snapshot”, not zero.`;
+ }
+ function rowHtml(r,inMore){
+  const w=`<div class="w"><input type="range" min="0" max="100" step="5" value="${r.weight}" data-w="${esc(r.subtask)}" aria-label="Contribution of ${esc(r.subtask)} to the KPI"><output data-wo="${esc(r.subtask)}">${r.weight}%</output></div>`;
+  const lv=LEVELS&&LEVELS.get(r.subtask);
+  const badges=(r.tags||[]).filter(t=>t!=="Workflow").map(t=>`<span class="src s-${t.toLowerCase()}">${t==="Role"?"Role · step 2":t}</span>`).join("")+(lv&&lv!=="strong"?`<span class="src lv-${lv}" title="Workflow coverage in this population">${lv==="unknown"?"not in snapshot":lv}</span>`:"");
+  const strong=lv==="strong"?'<span class="signal-strong-bar" aria-hidden="true"></span><span class="sr">Prompt share at least 20% higher than all organisations. </span>':"";
+  return `<tr class="${r.on?"":"off"}" data-row="${esc(r.subtask)}"><td><input type="checkbox" data-on="${esc(r.subtask)}" ${r.on?"checked":""} aria-label="Link ${esc(r.subtask)}"></td><td><div class="signal-name">${strong}<strong>${esc(r.subtask)}</strong></div><span class="cell-sub">${esc(r.task)} · ${r.minutes!==null?`${fmt(r.minutes,1)} min`:"no duration estimate"}</span><span class="badges">${badges}</span></td><td class="num">${r.prompts===null?'<span class="na">not in snapshot</span>':fmt(r.prompts)}</td><td class="num">${r.perPersonWeek===null?"—":fmtFixed(r.perPersonWeek,r.perPersonWeek<1?2:1)}</td><td class="num">${r.reach===null?'<span class="na">—</span>':pct(r.reach)}</td><td>${w}</td><td class="num" data-cap="${esc(r.subtask)}">${r.totalCapacity===null?"—":fmtFixed(r.totalCapacity,2)}</td></tr>`;
+ }
+ let LEVELS=null;
+ function renderSignals(){
+  const c=cov();LEVELS=c?new Map(c.steps.map(x=>[x.sub,x.level])):null;
+  const m=computeModel(S());
+  $("#mi-rows").innerHTML=m.rows.map(r=>rowHtml(r)).join("")||'<tr><td colspan="7" class="muted">No signals linked yet. Add subtasks below.</td></tr>';
+  const pop=m.pop,inRows=new Set(st.rows.map(r=>r.subtask));
+  const extra=CATALOG.filter(c=>!CONTEXT_TASKS.includes(c.task)&&!inRows.has(c.subtask)&&pop.prompts(c.subtask)>0).sort((a,b)=>pop.prompts(b.subtask)-pop.prompts(a.subtask));
+  $("#mi-rows-more").innerHTML=extra.length?extra.map(c=>`<tr><td><button class="btn" type="button" data-add="${esc(c.subtask)}">Add</button></td><td><strong>${esc(c.subtask)}</strong><span class="cell-sub">${esc(c.task)}</span></td><td class="num">${fmt(pop.prompts(c.subtask))} prompts</td></tr>`).join(""):'<tr><td class="muted">No other subtasks with recorded use in this population.</td></tr>';
+  $("#mi-more summary").textContent=`Add other subtasks with recorded use (${extra.length})`;
+ }
+ function updateCaps(){
+  const m=computeModel(S());
+  m.rows.forEach(r=>{const c=page.querySelector(`[data-cap="${CSS.escape(r.subtask)}"]`);if(c)c.textContent=r.totalCapacity===null?"—":fmtFixed(r.totalCapacity,2);});
+ }
+ function money(v){return st.currency?st.currency+fmt(v,0):fmt(v,0)+" units";}
+ function renderResult(){
+  const m=computeModel(S());const f=fnObj();
+  const unit=st.unit?" "+esc(st.unit):"";
+  const outcomeLabel=st.outcomeName||"your business outcome";
+  const dirWord=st.dir==="down"?"lower":"higher";
+  const kpiBlock=m.projected===null?`<div class="d">Enter a baseline to project the KPI.</div>`:`<div class="big">${fmt(st.baseline,1)} → ${fmt(m.projected,1)}</div><div class="d">${esc(st.kpiName||"KPI")}${unit}: ${m.change>=0?"+":"−"}${fmt(Math.abs(m.change),1)} (${pct(Math.abs(m.change)/st.baseline,1)} ${dirWord})${m.targetProgress!==null?` · ${pct(Math.min(m.targetProgress,9.99))} of the way to target`:""}</div>`;
+  const outBlock=m.outcomeValue!==null?`<div class="big">${money(m.outcomeValue)}</div><div class="d">per KPI period toward <strong>${esc(outcomeLabel)}</strong>, at ${money(st.valuePer)} per extra KPI unit. This is a hypothesis to test, not a forecast.</div>`:`<div class="d">Add the value of one extra KPI unit (step 3) to size the effect on <strong>${esc(outcomeLabel)}</strong>. Without it, the story stops at the KPI, which is still a valid result.</div>`;
+  const today=new Date(),review=new Date(today.getTime()+90*864e5),d=x=>x.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+  const topSignals=m.withData.slice().sort((a,b)=>b.weighted-a.weighted).slice(0,3).map(r=>r.subtask);
+  const noUsage=m.rows.filter(r=>r.prompts===0),unknownUsage=m.rows.filter(r=>r.prompts===null);
+  const missingList=(label,rows)=>rows.length?`<div class="d activity-gaps"><strong>${label}</strong><ul>${rows.map(r=>`<li>${esc(r.subtask)}${r.on?"":" (not linked)"}</li>`).join("")}</ul></div>`:"";
+  $("#mi-result").innerHTML=`
+  <div class="card">
+   <div class="card-head" style="margin-bottom:10px"><div><div class="eyebrow" style="margin:0">${esc(f.label)} · ${esc(m.pop.shortLabel)}</div><h2>Your value story</h2></div></div>
+   ${HAS_TIMES?"":'<div class="callout warn" style="margin-bottom:10px">No approved time estimates were supplied, so capacity and KPI potential cannot be calculated. Signals, KPIs and the measurement plan still apply.</div>'}
+   <div class="flow">
+    <div class="flow-item f-act"><div class="k">Copilot activity</div><div class="big">${m.withData.length} of ${m.linked.length} signals active</div><div class="d">${fmtFixed(m.promptsPP,1)} linked prompts per person per week${topSignals.length?` · led by ${topSignals.map(esc).join(", ")}`:""}</div>${missingList("No recorded prompts",noUsage)}${missingList("No current usage",unknownUsage)}</div>
+    <div class="flow-item f-cap"><div class="k">Capacity created</div><div class="big">${fmt(m.reinvested,1)} hrs / week</div><div class="d">put back into the KPI work (${st.reinvest}% of ${fmt(m.freed,1)} weighted hours across ${fmt(st.people)} people). That is <strong>+${pct(m.lift,1)}</strong> capacity on this KPI.</div></div>
+    <div class="flow-item f-kpi"><div class="k">KPI potential</div>${kpiBlock}</div>
+    <div class="flow-item f-out"><div class="k">Business outcome</div>${outBlock}</div>
+   </div>
+  </div>
+  <div class="card">
+   <h3 style="margin-bottom:10px">Measurement plan</h3>
+   <ul class="plan">
+    <li><b>Baseline</b><span>${esc(st.kpiName||"KPI")} = ${Number.isFinite(st.baseline)?fmt(st.baseline,1):"[enter]"}${unit} on ${d(today)}</span></li>
+    <li><b>Lead signal</b><span>Prompts per person per week on ${topSignals.length?topSignals.map(esc).join(", "):"linked subtasks"}. Re-pull from the Copilot Dashboard every 28 days</span></li>
+    <li><b>KPI check</b><span>Compare ${esc(st.kpiName||"the KPI")} with the projection of ${m.projected!==null?fmt(m.projected,1):"—"}${unit}</span></li>
+    ${gapsOf(cov()).length?`<li><b>Close gaps</b><span>Coach on ${gapsOf(cov()).map(esc).join(", ")}: workflow steps with light or no use</span></li>`:""}
+    <li><b>Outcome</b><span>Evidence movement in ${esc(outcomeLabel)} from the business's own system of record</span></li>
+    <li><b>Review</b><span>${d(review)} (90 days)</span></li>
+   </ul>
+   <div class="actions" style="margin-top:14px"><button class="btn primary" type="button" id="mi-save">Save scenario</button><button class="btn" type="button" id="mi-copy">Copy summary</button></div>
+  </div>
+  <p class="small muted">Formula: capacity = Σ(prompts ÷ people ÷ weeks in period × task minutes ÷ 60 × weight) × people × share reinvested. KPI lift = that capacity ÷ (people × hours × share of time on the KPI).</p>`;
+  $("#mi-save").addEventListener("click",()=>{saved.push({focus:(FOCUS.role&&FOCUS.fn===st.fn?FOCUS.role+" → ":"")+f.label,signals:m.withData.length,lead:topSignals.length?"Led by "+topSignals.join(", "):"",reinvested:m.reinvested,lift:m.lift,fn:f.label,role:FOCUS.role&&FOCUS.fn===st.fn?FOCUS.role:"",pop:m.pop.shortLabel,outcome:outcomeLabel,kpi:st.kpiName,unit:st.unit,baseline:st.baseline,projected:m.projected,value:m.outcomeValue,currency:st.currency,confidence:m.confidence,weights:m.linked.map(r=>r.subtask+" "+r.weight+"%").join("; ")});renderSaved();LAST_STORY=saved[saved.length-1];renderOverview();toast("Scenario saved · shown on the Overview");});
+  $("#mi-copy").addEventListener("click",()=>{const text=summaryText(m);(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>toast("Summary copied"),()=>toast("Copy not available in this view"));});
+ }
+ function summaryText(m){
+  const f=fnObj();
+  return [`Copilot value story: ${f.label} (${m.pop.label})`,`Outcome: ${st.outcomeName||"-"}`,`KPI: ${st.kpiName} ${Number.isFinite(st.baseline)?st.baseline:"-"} → ${m.projected!==null?m.projected.toFixed(1):"-"} ${st.unit}`,
+   `Copilot signals (weight): ${m.linked.map(r=>r.subtask+" "+r.weight+"%").join("; ")}`,`Capacity reinvested: ${m.reinvested.toFixed(1)} hrs/week (+${(m.lift*100).toFixed(1)}% on the KPI)`,
+   m.outcomeValue!==null?`Outcome hypothesis: ${money(m.outcomeValue)} per KPI period`:"Outcome value: not sized",`Confidence: ${m.confidence}`].join("\n");
+ }
+ function renderSaved(){
+  $("#mi-saved").innerHTML=saved.length?saved.map(s=>`<tr><td>${esc(s.focus)}<span class="cell-sub">${esc(s.pop)}</span></td><td>${esc(s.outcome)}</td><td>${esc(s.kpi)}<span class="cell-sub">${esc(s.unit)}</span></td><td class="num">${fmt(s.baseline,1)}</td><td class="num">${fmt(s.projected,1)}</td><td class="num">${s.value!==null?esc((s.currency||"")+fmt(s.value)):"—"}</td><td>${esc(s.confidence)}</td></tr>`).join(""):'<tr><td colspan="7" class="muted">No scenarios saved yet.</td></tr>';
+ }
+ $("#mi-download").addEventListener("click",()=>{
+  if(!saved.length){toast("Save a scenario first");return;}
+  const cols=["fn","role","pop","outcome","kpi","unit","baseline","projected","value","currency","confidence","weights"];
+  const csv=[cols.join(","),...saved.map(s=>cols.map(c=>'"'+String(s[c]??"").replace(/"/g,'""')+'"').join(","))].join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="copilot-impact-scenarios.csv";document.body.append(a);a.click();a.remove();
+ });
+ /* events */
+ page.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.name==="mi-fn"){focusFunction(t.value);return;}
+  if(t.name==="mi-pop"){st.popMode=t.value;syncPop();return;}
+  if(t.dataset.org){st.orgIds=$$("#mi-orgs input").filter(i=>i.checked).map(i=>i.dataset.org);syncPop();return;}
+  if(t.name==="mi-out"){st.outcome=Number(t.value);const o=fnObj().outcomes[st.outcome];st.outcomeName=o?o.name:"";$("#mi-outcome-name").value=st.outcomeName;$("#mi-value-hint").textContent=o?o.hint:"Value of one extra KPI unit to your outcome";renderResult();return;}
+  if(t.id==="mi-kpi"){st.kpi=Number(t.value);applyKpi();$("#mi-kpi-name").value=st.kpiName;$("#mi-unit").value=st.unit;$("#mi-baseline").value=Number.isFinite(st.baseline)?st.baseline:"";$("#mi-target").value="";$("#mi-dir").value=st.dir;renderResult();return;}
+  if(t.id==="mi-dir"){st.dir=t.value;renderResult();return;}
+  if(t.id==="mi-currency"){st.currency=t.value;renderResult();return;}
+  if(t.dataset.on){const r=st.rows.find(x=>x.subtask===t.dataset.on);r.on=t.checked;t.closest("tr").classList.toggle("off",!t.checked);renderResult();return;}
+ });
+ page.addEventListener("input",e=>{
+  const t=e.target,n=v=>v===""?NaN:Number(v);
+  if(t.dataset.w){const r=st.rows.find(x=>x.subtask===t.dataset.w);r.weight=Number(t.value);st.weightsReviewed=true;page.querySelector(`[data-wo="${CSS.escape(r.subtask)}"]`).textContent=r.weight+"%";updateCaps();renderResult();return;}
+  const map={"mi-outcome-name":v=>st.outcomeName=v,"mi-value":v=>st.valuePer=n(v),"mi-kpi-name":v=>st.kpiName=v,"mi-unit":v=>st.unit=v,"mi-baseline":v=>st.baseline=n(v),"mi-target":v=>st.target=n(v),"mi-people":v=>st.people=Math.min(populationCap(),Math.max(1,n(v)||1)),"mi-hours":v=>st.hours=Math.max(1,n(v)||1),"mi-share":v=>st.share=Math.min(100,Math.max(1,n(v)||1)),"mi-reinvest":v=>{st.reinvest=Number(v);$("#mi-reinvest-out").textContent=v+"%";}};
+  if(map[t.id]){map[t.id](t.value);if(t.id==="mi-people"){t.value=st.people;updateCaps();}renderResult();}
+ });
+ page.addEventListener("click",e=>{
+  const next=e.target.closest("[data-next-step]");
+  if(next){
+   if(st.popMode==="choose"&&!st.orgIds.length){toast("Choose at least one organisation or select My team");$("#mi-orgs").hidden=false;return;}
+   if(next.dataset.nextStep==="review"){const result=$("#mi-result");result.scrollIntoView({block:"start",behavior:"smooth"});return;}
+   const target=page.querySelector(`[aria-labelledby="mi-s${next.dataset.nextStep}"]`);
+   if(target){target.open=true;const topbar=$(".topbar");const offset=(topbar?.offsetHeight||0)+12;window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-offset,behavior:"smooth"});}
+   return;
+  }
+  const b=e.target.closest("[data-scn]");if(b){st.scenario=b.dataset.scn;$$("#mi-scn button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderSignals();renderResult();return;}
+  const a=e.target.closest("[data-add]");if(a){manualSignals.add(a.dataset.add);buildRows();renderSignals();renderResult();toast(a.dataset.add+" linked at 40%");}
+ });
+ function syncPop(){
+  $("#mi-orgs").hidden=st.popMode!=="choose";$$("#mi-orgs input").forEach(i=>i.checked=st.orgIds.includes(i.dataset.org));
+  st.people=defaultPeople();$("#mi-people").max=String(populationCap());$("#mi-people").value=st.people;popNote();renderSignals();renderResult();
+ }
+ setFunction(FOCUS.fn);onFocus(applyFocus);
+})();
+
+/* ---------- HOW COPILOT IS USED ---------- */
+function renderUsage(){
+ const maxT=Math.max(...tasksT.map(t=>t.prompts));
+ const rows=TEAM.subtasks.map(r=>({...r,share:r.prompts/teamTotal,reach:r.active/TEAM.size,ppu:r.prompts/r.active}));
+ $("#page-usage").innerHTML=`
+ <div class="page-head"><div><div class="eyebrow">Step 1 of 3 · How Copilot is used</div><h1>What does the team use Copilot Chat for?</h1><p class="lede">Task and subtask signals from the Copilot Dashboard. These are the building blocks for role profiles (step 2) and KPI Builder (step 3). High reach suggests a team habit; high prompts per person suggests depth (or iteration).</p></div><a class="btn" href="#roles" data-go="roles">Next: 2 · Roles &amp; skills →</a></div>
+ <div class="grid g3">
+  <div class="card kpi"><div class="label">Prompts in the task breakdown</div><div class="value">${fmt(teamTotal)}</div><div class="sub">${TEAM.periodLabel}</div></div>
+  <div class="card kpi"><div class="label">Prompts per person</div><div class="value">${fmtFixed(teamTotal/TEAM.size/TEAM.weeks,1)}</div><div class="sub">per week, across ${TEAM.size} people</div></div>
+  <div class="card kpi"><div class="label">Subtasks in use</div><div class="value">${TEAM.subtasks.filter(r=>!CONTEXT_TASKS.includes(r.task)).length} of ${CATALOG.filter(c=>!CONTEXT_TASKS.includes(c.task)).length}</div><div class="sub">named subtasks with recorded use</div></div>
+ </div>
+ <div class="card section task-mix"><div class="card-head"><div><h2>Task mix</h2><p>Prompt count and share by task.</p></div></div>
+  ${tasksT.map(t=>`<div class="hbar"><span class="lab">${esc(t.task)}</span><div class="track"><div class="fill" style="width:${t.prompts/maxT*100}%;background:${taskColour(t.task)}"></div></div><span class="val">${fmt(t.prompts)} prompts · ${pct(t.prompts/teamTotal)}</span></div>`).join("")}
+  <p class="task-mix-footer">Want to compare this mix with other teams? <a href="#peers" data-go="peers">View team comparisons →</a></p>
+ </div>
+ <div class="focusbar section" aria-label="Report focus"><div class="focus-inner" id="focus-inner" aria-live="polite"></div></div>
+ <div class="card section"><div class="card-head"><div><h2>Every recorded subtask</h2><p>Sort by selecting any column heading. <span class="src s-focus">In focus</span> marks subtasks related to the current focus.</p></div><div class="toolbar" style="margin:0"><label class="small"><input type="checkbox" id="us-ctx" checked> Include Other &amp; Chitchat</label></div></div>
+  <div class="scroll"><table><thead><tr><th scope="col"><button class="sort-button" data-sort="subtask" type="button" aria-sort="none">Subtask</button></th><th scope="col"><button class="sort-button" data-sort="task" type="button" aria-sort="none">Task</button></th><th scope="col" class="num"><button class="sort-button" data-sort="prompts" type="button" aria-sort="descending">Prompts</button></th><th scope="col" class="num"><button class="sort-button" data-sort="share" type="button" aria-sort="none">Share</button></th><th scope="col" class="num"><button class="sort-button" data-sort="active" type="button" aria-sort="none">Active people</button></th><th scope="col" class="num"><button class="sort-button" data-sort="reach" type="button" aria-sort="none">Reach</button></th><th scope="col" class="num"><button class="sort-button" data-sort="ppu" type="button" aria-sort="none">Prompts / active person</button></th></tr></thead><tbody id="us-rows"></tbody></table></div>
+  <p class="note">Prompts per active person measures intensity, not productivity: more prompts can also mean iteration or difficulty.</p>
+ </div>
+ <details class="card section section-disclosure" id="usage-peer-comparison" open><summary><div><h2>Compare task mix across teams</h2><p>Share of prompts by task across comparison populations</p></div></summary><div id="usage-peer-content" class="disclosure-body"></div></details>
+ <div data-stepnav></div>`;
+ let sort={key:"prompts",direction:"desc"};
+ const draw=()=>{const ctx=$("#us-ctx").checked,fs=focusSubtasks();
+  const sorted=rows.filter(r=>ctx||!CONTEXT_TASKS.includes(r.task)).slice().sort((a,b)=>{
+   const av=a[sort.key],bv=b[sort.key];
+   const cmp=typeof av==="string"?av.localeCompare(bv,undefined,{sensitivity:"base"}):av-bv;
+   return cmp*(sort.direction==="asc"?1:-1)||a.subtask.localeCompare(b.subtask);
+  });
+  $$("#page-usage [data-sort]").forEach(b=>b.setAttribute("aria-sort",b.dataset.sort===sort.key?(sort.direction==="asc"?"ascending":"descending"):"none"));
+  $("#us-rows").innerHTML=sorted.map(r=>`<tr class="${fs.has(r.subtask)?"is-focus":""}"><td><strong>${esc(r.subtask)}</strong>${fs.has(r.subtask)?' <span class="src s-focus">In focus</span>':""}</td><td class="muted">${esc(r.task)}</td><td class="num">${fmt(r.prompts)}</td><td class="num">${pct(r.share,1)}</td><td class="num">${r.active}</td><td class="num"><span class="heat" style="--h:${r.reach*40}">${pct(r.reach)}</span></td><td class="num">${fmtFixed(r.ppu,1)}</td></tr>`).join("");};
+ $$("#page-usage [data-sort]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.sort;const firstDirection=key==="subtask"||key==="task"?"asc":"desc";sort={key,direction:sort.key===key?(sort.direction==="desc"?"asc":"desc"):firstDirection};draw();}));
+ $("#us-ctx").addEventListener("change",draw);draw();
+ onFocus(draw);
+}
+
+/* ---------- ROLES & SKILLS ---------- */
+function renderRoles(){
+ const page=$("#page-roles");
+ const cols=[{id:"team",name:"My team",pop:TEAMPOP},...CMP.groups.map(g=>({id:g.id,name:g.name,pop:population({mode:"orgs",ids:[g.id]})}))];
+ const grid=ROLES.map(r=>({r,cells:cols.map(c=>roleShare(r,c.pop))}));
+ const maxShare=Math.max(...grid.flatMap(g=>g.cells.map(c=>c.share||0)));
+ const teamRank=grid.map(g=>({r:g.r,...g.cells[0]})).filter(x=>x.share!==null).sort((a,b)=>b.share-a.share);
+ const isF=r=>FOCUS.role===r.name;
+ const shareCard=share=>share===null?'<div class="role-share"><span class="role-share-empty">No team signal</span></div>':`<div class="role-share"><strong>${pct(share,1)}</strong><span>of team prompts</span></div>`;
+ page.innerHTML=`
+ <div class="page-head"><div><div class="eyebrow">Step 2 of 3 · Roles &amp; skills</div><h1>Who is Copilot supporting?</h1><p class="lede">Role profiles group the subtasks from step 1 into recognisable personas. Choose the profile that best describes the people you want to model: it sets the business function, pre-links its signals in KPI Builder and tells you which functional lead to agree the KPIs with. Profiles are interpretive, not job titles or evidence of individual performance.</p></div></div>
+ <div class="callout" style="margin-bottom:16px"><strong>Current focus: ${esc(focusLabel())}</strong>${FOCUS.auto?" · suggested because it is the largest role profile in this team's data":""}. Roles inform <em>which</em> KPIs to discuss; the KPI values themselves come from the functional lead in KPI Builder.</div>
+ <div class="grid g3">${teamRank.slice(0,3).map((x,i)=>`<div class="card kpi ${isF(x.r)?"is-focus":""}"><div class="role-card-head"><div class="label">${["Top role profile","Second","Third"][i]} in my team</div>${shareCard(x.share)}</div><div class="value" style="font-size:20px">${esc(x.r.name)}</div><div class="sub">${x.known} of ${x.total} signals in snapshot · ${esc(FUNCTIONS[x.r.fn].label)}</div><div style="margin-top:10px">${isF(x.r)?'<span class="tag pos">In focus</span>':`<button class="btn" type="button" data-role="${esc(x.r.name)}">Set as focus</button>`}</div></div>`).join("")}</div>
+ <div class="section"><div class="section-title"><div><h2>Profiles and the signals behind them</h2><p>Pick one to carry into the model.</p></div></div>
+  <div class="role-grid">${ROLES.map(r=>{const s=roleShare(r,TEAMPOP);return `<article class="card role ${isF(r)?"is-focus":""}"><div class="role-card-head"><div class="eyebrow" style="margin:0">${esc(FUNCTIONS[r.fn].label)}${isF(r)?' · <span class="tag pos">In focus</span>':""}</div>${shareCard(s.share)}</div><h3>${esc(r.name)}</h3><p class="small muted">${esc(r.d)}</p><ul>${r.signals.map(x=>`<li>${esc(x)}${TEAMPOP.prompts(x)>0?"":' <span class="na">· not in team snapshot</span>'}</li>`).join("")}</ul><p class="small" style="margin:6px 0 0"><strong>Agree KPIs with:</strong> the ${esc(FUNCTIONS[r.fn].label)} lead</p><div class="foot"><a class="btn ${isF(r)?"":"primary"}" href="#model-impact" data-go="model-impact" data-role="${esc(r.name)}">${isF(r)?"Continue →":"Use this role →"}</a></div></article>`;}).join("")}</div>
+ </div>
+ <div class="card section"><div class="card-head"><div><h2>Role profile mix across organisations</h2><p>Share of each population's prompts represented by the role's subtasks. Darker = larger share. Compare your team with organisations doing similar work.</p></div></div>
+  <div class="scroll"><table><thead><tr><th class="sticky">Role profile</th>${cols.map(c=>`<th class="num">${esc(c.name)}</th>`).join("")}</tr></thead><tbody>
+  ${grid.map(g=>`<tr class="${isF(g.r)?"is-focus":""}"><td class="sticky"><strong>${esc(g.r.name)}</strong></td>${g.cells.map(c=>`<td class="num">${c.share===null?'<span class="heat na">—</span>':`<span class="heat" style="--h:${c.share/maxShare*45}" title="${c.known} of ${c.total} signals available">${pct(c.share,1)}</span>`}</td>`).join("")}</tr>`).join("")}
+  </tbody></table></div>
+  <p class="note">“—” means none of the role's subtasks are in that population's snapshot. Shares can overlap because some subtasks belong to several profiles, so don't add them across roles.</p>
+ </div>
+ <div data-stepnav></div>`;
+ refreshStepNavs();
+}
+
+/* ---------- PEER COMPARISON ---------- */
+function renderPeers(){
+ const content=$("#usage-peer-content");
+ if(!HAS_CMP){content.innerHTML=`<div class="callout">No authorised comparison data was supplied, so peer comparison is unavailable. Add a <code>comparison</code> object to the input to enable this section, department populations in KPI Builder and the organisation columns in Roles &amp; skills.</div>`;return;}
+ const tasks=CMP.tasks.filter(t=>!CONTEXT_TASKS.includes(t.task));
+ const cols=[
+  {name:"My team",total:teamTotal,getTask:t=>{const r=tasksT.find(x=>x.task===t.task);return r? r.prompts/teamTotal:null;},getSub:r=>{const x=TEAM.subtasks.find(s=>s.task===r.task&&s.subtask===r.subtask);return x&&Number.isFinite(x.prompts)?x.prompts/teamTotal:null;}},
+  {name:"All organisations",total:ALL_TOTAL,getTask:t=>Number.isFinite(t.all_groups)&&ALL_TOTAL?t.all_groups/ALL_TOTAL:null,getSub:r=>Number.isFinite(r.all_groups)&&ALL_TOTAL?r.all_groups/ALL_TOTAL:null},
+  ...CMP.groups.map(g=>({name:g.name,total:g.total_prompts,getTask:t=>{const v=t.counts&&t.counts[g.id];return Number.isFinite(v)&&g.total_prompts?v/g.total_prompts:null;},getSub:r=>{const v=r.counts&&r.counts[g.id];return Number.isFinite(v)&&g.total_prompts?v/g.total_prompts:null;}}))
+ ];
+ const rows=tasks.map((task,index)=>({task,index,subtasks:CMP.subtasks.filter(r=>r.task===task.task&&!CONTEXT_TASKS.includes(r.task))}));
+ const values=rows.flatMap(row=>[...cols.map(c=>c.getTask(row.task)),...row.subtasks.flatMap(sub=>cols.map(c=>c.getSub(sub)))]).filter(Number.isFinite);
+ const max=Math.max(0,...values)||1;
+ const cell=v=>`<td class="num">${v===null||!Number.isFinite(v)?'<span class="heat na">—</span>':`<span class="heat" style="--h:${v/max*45}">${pct(v,1)}</span>`}</td>`;
+ content.innerHTML=`
+ <p class="small muted">Share of each population's prompts by task. Expand a task to compare its subtasks; those related to the current focus are highlighted.</p>
+ <p class="compare-scroll-tools"><a href="#usage-peer-comparison" class="compare-scroll-link" data-scroll-right hidden>Scroll right to see more teams →</a></p>
+ <div class="scroll compare-scroll"><table class="compare-table"><thead><tr><th class="sticky">Task / subtask</th>${cols.map(c=>`<th class="num"><div class="compare-header"><span>${esc(c.name)}</span><small>n = ${Number.isFinite(c.total)?fmt(c.total):"—"} prompts</small></div></th>`).join("")}</tr></thead><tbody>${rows.map(row=>{
+  const taskLabel=esc(row.task.task);
+  const button=row.subtasks.length?`<button class="compare-expander" type="button" data-expand-task="${row.index}" aria-expanded="false" aria-label="Show subtasks for ${taskLabel}"><span aria-hidden="true">▸</span></button>`:"";
+  const subRows=row.subtasks.map(sub=>`<tr class="compare-subtask-row" data-parent-task="${row.index}" data-subtask="${esc(sub.subtask)}" hidden><th scope="row" class="sticky compare-subtask">${esc(sub.subtask)} <span class="src s-focus" hidden>In focus</span></th>${cols.map(c=>cell(c.getSub(sub))).join("")}</tr>`).join("");
+  return `<tr class="compare-task-row"><th scope="row" class="sticky"><div class="task-cell">${button}<strong>${taskLabel}</strong></div></th>${cols.map(c=>cell(c.getTask(row.task))).join("")}</tr>${subRows}`;
+ }).join("")}</tbody></table></div>
+ <p class="note">Source: ${esc(CMP.source)}, ${fmtDay(CMP.period_start)} – ${fmtDay(CMP.period_end)}${CMP.period_start!==SCOPE.period_start||CMP.period_end!==SCOPE.period_end?" (different dates from the team snapshot: interpret with care)":""}. Classification: ${esc(CMP.classification)}. My team may sit within one of these organisations; populations are not pooled. Blank cells are unavailable, not zero.</p>`;
+ const updateFocus=()=>{const focused=focusSubtasks();content.querySelectorAll(".compare-subtask-row").forEach(row=>{const active=focused.has(row.dataset.subtask);row.classList.toggle("is-focus",active);row.querySelector(".s-focus").hidden=!active;});};
+ updateFocus();onFocus(updateFocus);
+ const scroller=content.querySelector(".compare-scroll"),scrollLink=content.querySelector("[data-scroll-right]");
+ const updateScrollLink=()=>{scrollLink.hidden=scroller.scrollWidth<=scroller.clientWidth+1;};
+ updateScrollLink();$("#usage-peer-comparison").addEventListener("toggle",updateScrollLink);window.addEventListener("resize",updateScrollLink,{passive:true});
+ content.addEventListener("click",e=>{
+  const link=e.target.closest("[data-scroll-right]");
+  if(link){e.preventDefault();scroller.scrollTo({left:scroller.scrollWidth,behavior:"smooth"});return;}
+  const button=e.target.closest("[data-expand-task]");if(!button)return;
+  const expanded=button.getAttribute("aria-expanded")!=="true",index=button.dataset.expandTask;
+  button.setAttribute("aria-expanded",String(expanded));button.setAttribute("aria-label",`${expanded?"Hide":"Show"} subtasks for ${button.parentElement.querySelector("strong").textContent}`);
+  button.querySelector("span").textContent=expanded?"▾":"▸";
+  content.querySelectorAll(`.compare-subtask-row[data-parent-task="${index}"]`).forEach(row=>row.hidden=!expanded);
+ });
+}
+
+/* ---------- TIME ESTIMATES (inside Method & glossary) ---------- */
+function renderTime(){
+ const page=$("#method-time-estimates");let scn="medium";
+ if(!HAS_TIMES){page.innerHTML=`<details class="card section section-disclosure"><summary><strong>Time estimates</strong><span>Task durations feed capacity in KPI Builder</span></summary><div class="disclosure-body"><p class="muted">Research-based task durations are a supporting input to capacity, not the value claim.</p><div class="callout">No approved time estimates were supplied. KPI Builder can still link signals and KPIs, but capacity and KPI potential stay unavailable until a <code>time_estimates</code> object is added to the input.</div></div></details>`;return;}
+ page.innerHTML=`
+ <details class="card section section-disclosure"><summary><strong>Time estimates</strong><span>Task durations feed capacity in KPI Builder</span></summary><div class="disclosure-body"><div class="card-head"><div><p>Task durations are a supporting input to capacity, not the value claim.</p></div><div class="seg" id="tm-scn" role="group" aria-label="Task duration scenario">${[["low","Low"],["medium","Typical"],["high","High"]].map(([k,l])=>`<button type="button" data-t="${k}">${l}</button>`).join("")}</div></div>
+ <div class="callout warn" style="margin-bottom:16px"><strong>Credibility note.</strong> Prompt counts are real; hours are modelled (prompts × published task durations). Present them as a range, and lead customer conversations with the KPI and outcome view in KPI Builder.</div>
+ <div class="grid g3" id="tm-kpis"></div>
+ <div class="scroll"><table><thead><tr><th>Subtask</th><th class="num">Prompts</th><th class="num">Minutes per task (low–high)</th><th class="num">Implied task-hours</th><th>Evidence</th></tr></thead><tbody id="tm-rows"></tbody></table></div><p class="note">Source: ${esc(TIMES.source)}. Classification: ${esc(TIMES.classification)}. One prompt is treated as one task. “Other” and “Chitchat” are excluded.</p></div></details>`;
+ const draw=()=>{
+  $$("#tm-scn button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.t===scn)));
+  const rows=TEAM.subtasks.filter(r=>!CONTEXT_TASKS.includes(r.task)).map(r=>{const m=TIME.get(r.subtask);return {...r,m,h:m?r.prompts*m[scn]/60:null};}).sort((a,b)=>(b.h||0)-(a.h||0));
+  const tot=rows.reduce((s,r)=>s+(r.h||0),0);
+  $("#tm-kpis").innerHTML=`<div class="card kpi"><div class="label">Implied task-hours (${TEAM.days} days)</div><div class="value">${fmt(tot,0)}</div><div class="sub">${scn==="medium"?"typical":scn} scenario</div></div><div class="card kpi"><div class="label">Per person per week</div><div class="value">${fmtFixed(tot/TEAM.size/TEAM.weeks,1)} h</div><div class="sub">before any recapture or redeployment</div></div><div class="card kpi"><div class="label">Subtasks with an estimate</div><div class="value">${rows.filter(r=>r.m).length} of ${rows.length}</div><div class="sub">named subtasks in the snapshot</div></div>`;
+  $("#tm-rows").innerHTML=rows.map(r=>`<tr><td><strong>${esc(r.subtask)}</strong><span class="cell-sub">${esc(r.task)}</span></td><td class="num">${fmt(r.prompts)}</td><td class="num">${r.m?r.m.low+"–"+r.m.high:"—"}</td><td class="num">${fmt(r.h,1)}</td><td class="small muted">${r.m?esc(r.m.evidence):"—"}</td></tr>`).join("");
+ };
+ page.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b){scn=b.dataset.t;draw();}});draw();
+}
+
+/* ---------- METHOD & GLOSSARY ---------- */
+function renderMethod(){
+ const gloss=[["Prompt","One request sent to Copilot Chat, counted by the Copilot Dashboard."],["Task / subtask","Copilot Dashboard categories describing what a prompt was for (e.g. Help › Troubleshooting)."],["Reach","People with any recorded use of a subtask ÷ team size ("+TEAM.size+")."],["Contribution weight","Your estimate of how much of a subtask's activity genuinely feeds the chosen KPI."],["Capacity per person","Hours per person per week estimated from prompts × selected task duration × contribution weight."],["Total freed hours","Capacity per person × the number of people doing this work."],["Share reinvested","The part of freed capacity deliberately put back into the KPI work."],["KPI potential","The KPI if the reinvested capacity converts at the team's current productivity."],["Outcome value","Extra KPI units × the value of one KPI unit to the outcome. A hypothesis to test."],["Business outcome","The result leadership funds, e.g. revenue, retention or cost to serve."]];
+ $("#page-method").innerHTML=`
+ <div class="page-head"><div><div class="eyebrow">Supporting · Method &amp; glossary</div><h1>How to read this report</h1></div></div>
+ <div id="method-time-estimates"></div>
+ <details class="card section section-disclosure"><summary><strong>Glossary</strong></summary><table><tbody>${gloss.map(([t,d])=>`<tr><td style="width:24%"><strong>${esc(t)}</strong></td><td>${esc(d)}</td></tr>`).join("")}</tbody></table></details>
+ `;
+}
+
+renderUsage();renderRoles();renderPeers();renderMethod();renderTime();renderOverview();
+onFocus(renderRoles);onFocus(renderOverview);onFocus(refreshStepNavs);refreshStepNavs();
+go(location.hash.slice(1)||"overview",false);
+
+</script>
+</body>
+</html>
