@@ -1,7 +1,142 @@
 {
-  "runAt": "2026-12-04T12:17:52.563Z",
+  "runAt": "2026-12-07T15:03:17.546Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "570156",
+      "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
+      "status": "In development",
+      "description": "<p>We are introducing the tools backing Copilot in SharePoint to Work IQ so that developers can incorporate the extensive capabilities and bespoke agentic actions within their applications.</p>",
+      "created": "2026-12-04T23:55:00",
+      "modified": "2026-12-04T23:55:00",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "31ade5cd82a85b2e"
+    },
+    {
+      "id": "581898",
+      "title": "Dynamics 365 Human Resources: Copilot in Dynamics 365 - agentic case management ",
+      "status": "In development",
+      "description": "<p>Enable employees to create, manage, and track HR-related cases using Copilot and agentic capabilities. Employees can submit HR inquiries, report issues, and request assistance for scenarios related to leave and absence, benefits, and personnel management. The capabilities provide a more centralized experience for employees to raise HR cases, monitor their progress, and receive updates throughout the resolution process.</p>\n<p><strong>Key capabilities include:</strong> Case creation: Enable employees to submit HR-related inquiries and requests. Case categorization: Organize cases based on the nature of the employee's request. Case tracking: Allow employees to view the status and progress of their submitted cases. Case notifications: Keep employees informed about case updates and resolution. Integrated HR case management: Enable HR teams to investigate, manage, and resolve employee requests through structured case management workflows. Business value This capability empowers employees to independently manage HR inquiries while helping organizations streamline HR service delivery.</p>\n<p><strong>Organizations can:</strong> Improve employee experience: Provide a convenient, centralized experience for submitting and tracking HR requests. Increase HR operational efficiency: Reduce manual communication and administrative effort associated with employee inquiries. Enhance transparency: Give employees greater visibility into the progress and resolution of their HR cases. Streamline HR service delivery: Standardize case submission, tracking, and resolution processes. Improve accountability: Enable structured case ownership and tracking across HR teams.</p>",
+      "created": "2026-12-04T23:19:49",
+      "modified": "2026-12-04T23:19:49",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Dynamics 365 Human Resources",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "c33f505addea6c65"
+    },
+    {
+      "id": "581864",
+      "title": "Microsoft Copilot (Microsoft 365): Richer, more visual responses with generative UI",
+      "status": "In development",
+      "description": "<p>Experience richer, more visual and interactive responses with generative UI designed to help you explore information, make informed decisions, and take action with ease.</p>",
+      "created": "2026-12-04T23:19:37",
+      "modified": "2026-12-04T23:19:37",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Desktop",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "6e68fcf5c124581c"
+    },
+    {
+      "id": "571190",
+      "title": "Microsoft 365: Introducing Ink Canvas for capturing and developing ideas with pen and touch",
+      "status": "In development",
+      "description": "<p>Introducing Ink Canvas for capturing and developing ideas with pen, touch, and Copilot.</p>",
+      "created": "2026-12-04T23:15:54",
+      "modified": "2026-12-04T23:15:54",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Desktop",
+        "Web",
+        "Microsoft 365",
+        "General Availability"
+      ],
+      "descHash": "054bd3a30f80fc48"
+    },
+    {
+      "id": "582104",
+      "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
+      "status": "In development",
+      "description": "<p>Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control.</p>",
+      "created": "2026-12-04T23:10:39",
+      "modified": "2026-12-04T23:10:39",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "c3bc061d4af136bc"
+    },
+    {
+      "id": "582697",
+      "title": "Microsoft Purview: DLP for Copilot Studio agents",
+      "status": "In development",
+      "description": "<p>Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explorer so admins can investigate activity.</p>",
+      "created": "2026-12-04T23:10:09",
+      "modified": "2026-12-04T23:10:09",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Purview",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "c7d9e8172497bc4e"
+    },
+    {
+      "id": "582700",
+      "title": "Microsoft Teams: Explicit Consent now covers Copilot for phone participants (PSTN)",
+      "status": "In development",
+      "description": "<p>People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren't asked again if another one starts later in the same meeting or call. When prompted, phone participants press 1 to consent and speak, or press 2 to decline and stay muted.</p>",
+      "created": "2026-12-04T23:09:31",
+      "modified": "2026-12-04T23:09:31",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC High",
+        "DoD",
+        "Android",
+        "iOS",
+        "Microsoft Teams",
+        "General Availability"
+      ],
+      "descHash": "d83623c0918e714c"
+    },
+    {
+      "id": "582706",
+      "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
+      "status": "In development",
+      "description": "<p>Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD).</p>",
+      "created": "2026-12-04T23:09:16",
+      "modified": "2026-12-04T23:09:16",
+      "tags": [
+        "GCC",
+        "GCC High",
+        "DoD",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "9c71db4129665474"
+    },
     {
       "id": "582703",
       "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
@@ -540,10 +675,10 @@
     {
       "id": "577548",
       "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
       "created": "2026-11-17T18:36:41",
-      "modified": "2026-11-17T18:36:41",
+      "modified": "2026-12-04T23:18:04",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "GCC",
@@ -881,7 +1016,7 @@
       "status": "In development",
       "description": "<p>Microsoft Viva Insights and Copilot Analytics are coming to the Microsoft 365 Department of Defense (DoD) environment, providing eligible organizations with privacy-protected, role-based analytics experiences to help them understand Microsoft 365 Copilot adoption, usage, and impact. Viva Insights also provides data-driven behavioral insights into how employees collaborate, helping organizations improve productivity and wellbeing within the DoD environment.</p>",
       "created": "2026-10-27T23:05:02",
-      "modified": "2026-10-27T23:05:02",
+      "modified": "2026-12-04T23:16:48",
       "tags": [
         "DoD",
         "Web",
@@ -1058,10 +1193,10 @@
     {
       "id": "577814",
       "title": "Dynamics 365 Customer Insights - Data: Agents and Copilot - Increase AI accuracy by grounding agents in customer insights",
-      "status": "In development",
-      "description": "<p>The Customer Insights MCP server allows AI agents and chat experiences to access and understand insights generated by Customer Insights - Data.<br>\nThe Customer Insights MCP server uses the industry-standard MCP architecture to securely share unified profiles and insights with AI agents and chat experiences, providing the data context so AI agents can do their best work.</p>\n<p>AI tools can use the Customer Insights MCP server to:</p>\n<ul>\n<li>Resolve Dataverse contacts and leads to their unified customer profile.</li>\n<li>Access extended customer information unified by Customer Insights - Data from external sources not available to Dataverse.</li>\n<li>Understand calculated measures for a customer such as their purchase totals over the last 4 months, or the date of their most recent engagement.</li>\n<li>Quickly discover what segments the customer is a member of.</li>\n<li>See if a customer has multiple redundant contacts in your system, and which is considered authoritative for that customer.</li>\n<li>Get predictive insights for the customer such as Customer Lifetime Value (CLV) and Churn risk, giving you greater insights into the customer's current relationships with your company.</li>\n</ul>\n<p><strong>Scenario</strong><br>\nSally is a seller who is evaluating a lead named Joe who recently attended a product launch webinar. Sally asks her AI embedded on their Contact and Lead forms if there are any insights about this lead and is delighted to find that the lead Joe is matched to a VIP customer Joseph who has existing paid licenses for several products. Because Customer Insights - Data unifies her company's external Purchase and Rewards data with Dataverse contact and lead  data, the agent informs Sally that Joe is a valued Rewards and Loyalty points member, and it is able to provide other AI-generated insights such as the Customer Lifetime Value score, Churn Risk, and the segments Joe is a member of. Armed with a wealth of customer data, Sally is able to engage Joe and upsell Joe on their new product.</p>\n<p>Business Value:</p>\n<p>Agents give your marketing, sales, and service teams essential insights and can automate many business processes. But agents are only as good as the data they work with. When you give them access to customer insights that unify your customer data sources, you can get more valuable and actionable insights that enable organizational efficiencies that you couldn't achieve before.</p>\n<p>Now, more insights generated by Customer Insights - Data can be leveraged from within Microsoft Copilot Studio, allowing you to turn insights into a powerful business asset. Copilot Studio, and even your own custom copilots created in Microsoft Copilot Studio, can now simply and easily get access to more insights, allowing agents to understand, share, analyze, and act on these insights. Every team member gets tailored information and tools to reach their goals efficiently.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>",
+      "status": "Cancelled",
+      "description": "<p>The Customer Insights MCP server allows AI agents and chat experiences to access and understand insights generated by Customer Insights - Data.<br>\nThe Customer Insights MCP server uses the industry-standard MCP architecture to securely share unified profiles and insights with AI agents and chat experiences, providing the data context so AI agents can do their best work.</p>\n<p>AI tools can use the Customer Insights MCP server to:</p>\n<ul>\n<li>Resolve Dataverse contacts and leads to their unified customer profile.</li>\n<li>Access extended customer information unified by Customer Insights - Data from external sources not available to Dataverse.</li>\n<li>Understand calculated measures for a customer such as their purchase totals over the last 4 months, or the date of their most recent engagement.</li>\n<li>Quickly discover what segments the customer is a member of.</li>\n<li>See if a customer has multiple redundant contacts in your system, and which is considered authoritative for that customer.</li>\n<li>Get predictive insights for the customer such as Customer Lifetime Value (CLV) and Churn risk, giving you greater insights into the customer's current relationships with your company.</li>\n</ul>\n<p><strong>Scenario</strong><br>\nSally is a seller who is evaluating a lead named Joe who recently attended a product launch webinar. Sally asks her AI embedded on their Contact and Lead forms if there are any insights about this lead and is delighted to find that the lead Joe is matched to a VIP customer Joseph who has existing paid licenses for several products. Because Customer Insights - Data unifies her company's external Purchase and Rewards data with Dataverse contact and lead  data, the agent informs Sally that Joe is a valued Rewards and Loyalty points member, and it is able to provide other AI-generated insights such as the Customer Lifetime Value score, Churn Risk, and the segments Joe is a member of. Armed with a wealth of customer data, Sally is able to engage Joe and upsell Joe on their new product.</p>\n<p>Business Value:</p>\n<p>Agents give your marketing, sales, and service teams essential insights and can automate many business processes. But agents are only as good as the data they work with. When you give them access to customer insights that unify your customer data sources, you can get more valuable and actionable insights that enable organizational efficiencies that you couldn't achieve before.</p>\n<p>Now, more insights generated by Customer Insights - Data can be leveraged from within Microsoft Copilot Studio, allowing you to turn insights into a powerful business asset. Copilot Studio, and even your own custom copilots created in Microsoft Copilot Studio, can now simply and easily get access to more insights, allowing agents to understand, share, analyze, and act on these insights. Every team member gets tailored information and tools to reach their goals efficiently.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>\n<p>Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "created": "2026-10-22T23:45:47",
-      "modified": "2026-10-22T23:45:47",
+      "modified": "2026-12-04T23:18:53",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -1070,7 +1205,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "6279fddbb579fcc1"
+      "descHash": "7a984b4d0d61abb0"
     },
     {
       "id": "577819",
@@ -1776,10 +1911,10 @@
     {
       "id": "576754",
       "title": "Dynamics 365 Supply Chain Management: Copilot and AI innovation - Understand forecast accuracy with AI explanations",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>By combining forecast results with contextual insights, planners can gain a detailed understanding of the key factors influencing each forecast rather than simply viewing the numbers. This increased transparency builds confidence and supports more informed planning decisions.</p>\n<p>Key benefits include:</p>\n<ul>\n<li>See symmetric mean absolute percentage error (SMAPE) values.</li>\n<li>View historical data and forecast results in one place.</li>\n<li>Understand forecast drivers through AI-generated explanations.</li>\n<li>Gain greater confidence in planning outcomes.</li>\n<li>Make faster and more informed business decisions.</li>\n</ul>\n<p>These capabilities help planners spend less time analyzing forecast changes and more time acting.</p>\n<p>Business Value:</p>\n<p>Get a clear view of historical data alongside a calculated forecast supported by AI-generated explanations. This feature enhances planners' understanding of each forecast, builds confidence in the results, and enables better planning decisions.</p>\n<p>Enabled for:</p>\n<p>Enabled for end users automatically</p>",
       "created": "2026-10-16T19:08:38",
-      "modified": "2026-10-16T19:08:38",
+      "modified": "2026-12-04T23:17:31",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -1874,10 +2009,10 @@
     {
       "id": "573168",
       "title": "Planner: Planner Agent in Copilot V2 Improvements",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>Planner Agent brings Planner’s intelligent work management directly into Copilot Chat, enabling users to create, update, and manage personal tasks and shared basic plans without switching context. Integrated across Microsoft 365, it provides insights into priorities, deadlines, and at-risk work, along with interactive task cards to help users stay organized and keep work moving.</p>\n<p>Building on the initial launch, planned improvements include:</p>\n<ul>\n<li>Improved context handling and support for larger plans.</li>\n<li>Higher-quality responses through model upgrades, refined prompts, and better grounding.</li>\n<li>Greater reliability and reduced latency for more consistent, responsive interactions.</li>\n<li>Expanded task management capabilities, including broader task assignment support.</li>\n<li>User experience enhancements to make managing tasks and plans in Copilot Chat more intuitive.</li>\n<li>New capabilities, including scheduled task catch-ups.</li>\n</ul>",
       "created": "2026-10-14T23:01:02",
-      "modified": "2026-10-14T23:01:02",
+      "modified": "2026-12-04T23:16:25",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -3098,10 +3233,10 @@
     {
       "id": "569364",
       "title": "Microsoft Purview: eDiscovery- Select user-owned SharePoint embedded container as a data source",
-      "status": "In development",
-      "description": "eDiscovery users will be able to view and select SharePoint Embedded content containers owned or created by a selected person. These containers store content from apps such as Microsoft Loop, Copilot Pages, and Copilot Notebooks.\n",
+      "status": "Cancelled",
+      "description": "<p>eDiscovery users will be able to view and select SharePoint Embedded content containers owned or created by a selected person. These containers store content from apps such as Microsoft Loop, Copilot Pages, and Copilot Notebooks. Updated December 4, 2026: We are removing this item at this time. We apologize for any inconvenience.</p>",
       "created": "2026-08-17T22:52:47",
-      "modified": "2026-08-17T22:52:47",
+      "modified": "2026-12-04T23:15:24",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3109,7 +3244,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "6860b2d1a5814d5c"
+      "descHash": "373f934252f788c8"
     },
     {
       "id": "569215",
@@ -3371,9 +3506,9 @@
       "id": "515145",
       "title": "Microsoft Copilot (Microsoft 365): Workforce Insights Agent",
       "status": "In development",
-      "description": "<p>Workforce Insights (WFI) Agent in Microsoft 365 Copilot is an agent designed to help leaders, managers, and their delegates quickly understand their organization by turning complex workforce data into clear, actionable insights. With WFI Agent, leaders can quickly explore their organization’s structure, team composition, skills inventories, and flexible work patterns to move from insight to action in a single, unified experience directly in Copilot or Teams.</p>",
+      "description": "<p>Workforce Insights Agent in Microsoft 365 Copilot is designed to enable organizations to get grounded and contextually relevant responses in Copilot from their organizational data. The agent provides administrators with a dedicated workspace to configure organizational definitions, data descriptions and business context, and to validate how AI reason over those contexts in people and organizational queries.</p>\n<p>As the changes rolling out, configurations applied in Workforce Insights Agent will start to apply across some Copilot experiences, with the plan to extend availability across all Copilot experiences in the future.</p>",
       "created": "2026-07-28T22:43:45",
-      "modified": "2026-10-07T23:01:35",
+      "modified": "2026-12-04T23:12:05",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -3386,7 +3521,7 @@
         "General Availability",
         "Targeted Release"
       ],
-      "descHash": "0650b435753d992f"
+      "descHash": "674e45beabf132d1"
     },
     {
       "id": "567007",
@@ -3677,6 +3812,25 @@
         "Preview"
       ],
       "descHash": "3b329ae3c4be87e7"
+    },
+    {
+      "id": "567315",
+      "title": "Planner Capabilities in Microsoft Copilot Cowork",
+      "status": "Launched",
+      "description": "<p>Microsoft Planner is now available in Microsoft Copilot Cowork through the Planner plugin. In Copilot Cowork, you can view, create, and update your plans, buckets, goals, and tasks without switching apps. Copilot Cowork goes a step further by helping you execute your Planner tasks across Microsoft 365, such as drafting and sending emails, scheduling meetings, posting updates to Teams, and working with files. It can then write progress back to Planner with your approval. You can move from planning your work to getting it done in one place. The Planner plugin is also available in Copilot Chat, Autopilot, and Copilot Code.</p>",
+      "created": "2026-07-07T23:01:01",
+      "modified": "2026-12-04T23:15:08",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Desktop",
+        "Teams and Surface Devices",
+        "Web",
+        "Planner",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "cadafec6c8dfbb54"
     },
     {
       "id": "566859",
@@ -5615,10 +5769,10 @@
     {
       "id": "557980",
       "title": "Microsoft Viva: Viva Pulse - Capture targeted Copilot sentiment from power and novice users",
-      "status": "In development",
-      "description": "Enable change leaders to quickly identify and auto-populate Microsoft 365 Copilot power users and novice users based on organizational attributes and aggregated Copilot usage data. Automatic audience targeting in Viva Pulse will empower change leaders to capture sentiment on Copilot use cases, verbatims, and learnings with insights into whether specific audiences need more training or whether certain pockets of the organization would benefit from receiving upgraded Copilot licenses.",
+      "status": "Cancelled",
+      "description": "<p>Enable change leaders to quickly identify and auto-populate Microsoft 365 Copilot power users and novice users based on organizational attributes and aggregated Copilot usage data. Automatic audience targeting in Viva Pulse will empower change leaders to capture sentiment on Copilot use cases, verbatims, and learnings with insights into whether specific audiences need more training or whether certain pockets of the organization would benefit from receiving upgraded Copilot licenses. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "created": "2026-02-26T23:45:10",
-      "modified": "2026-02-26T23:45:10",
+      "modified": "2026-12-04T23:13:42",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Teams and Surface Devices",
@@ -5627,7 +5781,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "2982b6b91a431825"
+      "descHash": "a5acaf3a5dbc0bce"
     },
     {
       "id": "557979",
@@ -8429,10 +8583,10 @@
     {
       "id": "515176",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Trello to organize boards and cards with Copilot Connector",
-      "status": "In development",
-      "description": "Customers can connect M365 Copilot with Trello to organize boards and cards with Copilot Connector.",
+      "status": "Launched",
+      "description": "<p>Customers can connect M365 Copilot with Trello to organize boards and cards with Copilot Connector.</p>",
       "created": "2025-10-23T23:00:40",
-      "modified": "2025-10-23T23:00:40",
+      "modified": "2026-12-04T23:12:27",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -8519,10 +8673,10 @@
     {
       "id": "515157",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector",
-      "status": "In development",
-      "description": "Customers can connect M365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector.",
+      "status": "Launched",
+      "description": "<p>Customers can connect M365 Copilot with Zendesk Tickets to triage and resolve customer issues with Copilot Connector.</p>",
       "created": "2025-10-23T23:00:40",
-      "modified": "2025-10-23T23:00:40",
+      "modified": "2026-12-04T23:12:17",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -8561,21 +8715,6 @@
         "General Availability"
       ],
       "descHash": "15d5e837ced7c586"
-    },
-    {
-      "id": "518290",
-      "title": "Microsoft Copilot (Microsoft 365): Preview and chat with Word, Excel, and PowerPoint files in the Microsoft 365 Copilot app on Android",
-      "status": "Launched",
-      "description": "When opening a Microsoft Word, Excel, or PowerPoint file in the Microsoft 365 Copilot app on Android, users will see a preview experience where they can use M365 Copilot Chat to command and ask questions about the file. If users wish to edit the document, they will transition to the standalone Word, Excel, or PowerPoint app. PDF scenarios are not affected. The feature will begin a phased rollout in December.",
-      "created": "2025-10-22T23:15:17",
-      "modified": "2026-02-06T23:15:31",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Android",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "12b2b32d6f642954"
     },
     {
       "id": "518222",
@@ -8981,21 +9120,6 @@
         "General Availability"
       ],
       "descHash": "effc20ae982dbb66"
-    },
-    {
-      "id": "513282",
-      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Dropbox to access and manage cloud files with Copilot Connector",
-      "status": "Launched",
-      "description": "Customers can connect M365 Copilot with Dropbox to access and manage cloud files with Copilot Connector.",
-      "created": "2025-10-13T23:00:30",
-      "modified": "2026-02-05T00:15:27",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "9e30707a5f46bc3e"
     },
     {
       "id": "513279",
@@ -10045,9 +10169,9 @@
       "id": "498910",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Full refresh of custom connectors datasource",
       "status": "In development",
-      "description": "Admins and developers can do a full refresh or sync of their datasource for Custom Connectors using Graph APIs. This also ensures that any items deleted in the source are automatically deleted during this full sync and admins do not have to use separate delete APIs to do this. ",
+      "description": "<p>Admins and developers can do a full refresh or sync of their datasource for Custom Connectors using Graph APIs. This also ensures that any items deleted in the source are automatically deleted during this full sync and admins do not have to use separate delete APIs to do this.</p>",
       "created": "2025-07-25T22:15:54",
-      "modified": "2025-07-25T22:15:54",
+      "modified": "2026-12-04T23:11:53",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Developer",
@@ -10507,23 +10631,6 @@
         "General Availability"
       ],
       "descHash": "12fe7028ac8611cc"
-    },
-    {
-      "id": "495464",
-      "title": "Microsoft Viva: Copilot Dashboard - Benchmarks",
-      "status": "Launched",
-      "description": "Compare Copilot active usage with benchmarks in Copilot Dashboard. External benchmarks will provide a reference for how usage compares to other companies. Internal benchmarks will enable users to compare similar groups, within your company. #copilotcontrolsystem",
-      "created": "2025-05-29T23:00:52",
-      "modified": "2026-02-06T23:15:31",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Targeted Release"
-      ],
-      "descHash": "64fed5c7beb47317"
     },
     {
       "id": "495463",
@@ -11659,22 +11766,6 @@
       "descHash": "c3d67ec204731472"
     },
     {
-      "id": "469503",
-      "title": "OneDrive: Agents in OneDrive",
-      "status": "Launched",
-      "description": "Find yourself referencing the same files using Copilot in OneDrive? We are bringing the power of agents to OneDrive, allowing you to build, use, and share your own agents using files and content stored in your OneDrive. This feature requires a Microsoft Copilot for Microsoft 365 license and will be available to customers on OneDrive Web.",
-      "created": "2024-11-27T00:00:04",
-      "modified": "2026-02-05T00:15:27",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "OneDrive",
-        "General Availability"
-      ],
-      "descHash": "cbdc8c4348136b80"
-    },
-    {
       "id": "469502",
       "title": "OneDrive: Convert Copilot response into a Word file",
       "status": "In development",
@@ -11724,10 +11815,10 @@
     {
       "id": "396287",
       "title": "Microsoft Viva: Copilot assisted goal authoring with Context IQ grounding",
-      "status": "In development",
-      "description": "When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.",
+      "status": "Cancelled",
+      "description": "<p>When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.</p>",
       "created": "2024-05-08T23:45:39",
-      "modified": "2024-07-29T23:15:01",
+      "modified": "2026-12-04T23:11:46",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",

@@ -1,0 +1,133 @@
+# GitHub Copilot Billing & Premium-Request Watch - 2026-12-07
+
+Run: 2026-12-07T15:01:57.758Z
+
+**62 change(s) detected.** 35 pages verified, 0 updated within window (since 2026-07-01).
+
+
+## CRITICAL
+
+- **Ai Adoption Phases** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases))
+  - NEW PAGE discovered in the documentation tree — triage into the curated watch list.
+- **Metrics Api Fields** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields))
+  - NEW PAGE discovered in the documentation tree — triage into the curated watch list.
+- **Repository insights metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics))
+  - Body changed (+68 chars) ** DATE UNCHANGED **
+- **About premium requests** ([link](https://docs.github.com/en/copilot/managing-copilot/monitoring-usage-and-entitlements/about-premium-requests))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Plans for GitHub Copilot** ([link](https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Monitoring your Copilot usage and entitlements** ([link](https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/monitoring-your-copilot-usage-and-entitlements))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Industry comparisons for Copilot usage metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/industry-comparisons))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Coverage and requirements for Copilot usage metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage))
+  - Body changed (+68 chars) ** DATE UNCHANGED **
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - Body changed (-64 chars) ** DATE UNCHANGED **
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION ADDED: "Copilot AI adoption phases"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION ADDED: "Copilot dashboard metrics"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION ADDED: "Copilot usage metrics API and export fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION REMOVED: "Data available in Copilot usage metrics"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION REMOVED: "Lines of Code metrics"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics))
+  - SECTION REMOVED: "Measuring the success of a GitHub Copilot trial"
+- **Copilot Metrics** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/copilot-usage-metrics/copilot-metrics))
+  - Body changed (+36 chars) ** DATE UNCHANGED **
+- **Billing** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Usage Limits** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/usage-limits))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Billing** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/billing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Budgets** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/budgets))
+  - Body changed (+667 chars) ** DATE UNCHANGED **
+- **Seats And Billing Cycles** ([link](https://docs.github.com/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/seats-and-billing-cycles))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Plans** ([link](https://docs.github.com/en/copilot/get-started/plans))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Copilot Billing** ([link](https://docs.github.com/en/copilot/reference/copilot-billing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Azure Billing** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/azure-billing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Billing Cycle** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/billing-cycle))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **License Changes** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/license-changes))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Models And Pricing** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/models-and-pricing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Request Based Billing Legacy** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Copilot Requests** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/copilot-requests))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Github Copilot Premium Requests** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/github-copilot-premium-requests))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Model Multipliers For Annual Plans** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/model-multipliers-for-annual-plans))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Monitor Premium Requests** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/monitor-premium-requests))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **What Changed With Billing** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/request-based-billing-legacy/what-changed-with-billing))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Seat Assignment** ([link](https://docs.github.com/en/copilot/reference/copilot-billing/seat-assignment))
+  - Body changed (+64 chars) ** DATE UNCHANGED **
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - Body changed (-76331 chars) ** DATE UNCHANGED **
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION ADDED: "AI adoption phases"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "API and export fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Report identification fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Per-user report fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Aggregated enterprise and organization report fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "28-day report fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "User-teams fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Repository-level fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Activity breakdown objects"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Copilot CLI metrics fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Customization fields (API only)"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Metrics fields for the Copilot app"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "BYOK metrics fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "VS Code Agents-window metrics fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Agent apps metrics fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Client metrics fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Pull request activity fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Pull request review time fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Copilot code review outcome fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "AI adoption phase fields"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Breakdown dimension values"
+- **Copilot Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/copilot-usage-metrics))
+  - SECTION REMOVED: "Footnotes"
+- **Example Schema** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/example-schema))
+  - Body changed (+841 chars) ** DATE UNCHANGED **
+- **Interpret Copilot Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics))
+  - Body changed (+55 chars) ** DATE UNCHANGED **
+- **Lines Of Code Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/lines-of-code-metrics))
+  - Body changed (-65 chars) ** DATE UNCHANGED **
+- **Reconciling Usage Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/reconciling-usage-metrics))
+  - Body changed (+68 chars) ** DATE UNCHANGED **
+- **Team Level Metrics** ([link](https://docs.github.com/en/copilot/reference/copilot-usage-metrics/team-level-metrics))
+  - Body changed (-162 chars) ** DATE UNCHANGED **
