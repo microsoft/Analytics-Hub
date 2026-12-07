@@ -175,7 +175,7 @@
     <div class="wrap">
       <p class="cbx-eyebrow">Copilot Cowork &middot; Chargeback</p>
       <h1 class="cbx-h1">Bill Copilot credits<br>back to <span class="grad">whoever spent them.</span></h1>
-      <p class="cbx-lede">Turn Microsoft Copilot Cowork credit consumption into a clean, defensible departmental bill — from exports you already own, with row-level security so every leader sees only their own line.</p>
+      <p class="cbx-lede">Allocate Microsoft Copilot Cowork credit consumption to departments. Start with a saved Viva Insights Consumption query and scheduled Power BI imports; manual CSV exports remain an alternative. Configure and verify row-level security before sharing.</p>
       <div class="cbx-cta-row">
         <a class="cbx-btn cbx-btn-primary" href="#report">See the report &darr;</a>
         <a class="cbx-btn cbx-btn-ghost" href="https://github.com/microsoft/CreditUsage" target="_blank" rel="noopener">Get the template &#8599;</a>
@@ -183,7 +183,7 @@
       <div class="cbx-proof">
         <div><b>3</b><span>billing models priced side by side</span></div>
         <div><b>RLS</b><span>each leader sees only their line</span></div>
-        <div><b>~45 min</b><span>from export to a finished bill</span></div>
+        <div><b>Viva</b><span>recommended setup with scheduled refresh</span></div>
         <div><b>$0</b><span>sample data ships in the box</span></div>
       </div>
     </div>
@@ -197,7 +197,7 @@
         <div>
           <p class="cbx-kicker">Power BI report</p>
           <h2 class="cbx-h2">Cowork Credit Chargeback</h2>
-          <p class="cbx-sublede">Reads the Microsoft 365 admin center credit export plus your Entra user list, and turns raw consumption into a departmental bill you can defend in a budget meeting.</p>
+          <p class="cbx-sublede">Recommended setup: create a custom Viva Consumption query, copy its partition and query IDs, then connect the template and configure both refresh schedules. The file is named Direct Query but uses Import mode, not a real-time feed. MAC credit plus Entra CSV exports remain the manual alternative.</p>
           <ul>
             <li><strong>Three billing models priced side by side</strong> — pay-as-you-go, prepaid, hybrid, with the cheapest flagged</li>
             <li><strong>Prepaid pool allocation</strong> — split by usage, by headcount, or by budgeted allowance</li>
@@ -206,12 +206,12 @@
             <li><strong>FOCUS cost view</strong> — the chargeback in FinOps Open Cost &amp; Usage Specification columns</li>
           </ul>
           <div class="cbx-req">
-            <span>M365 Admin Reports Reader</span>
-            <span>Entra Reports Reader</span>
-            <span>Power BI Desktop (May 2024+)</span>
+            <span>Viva path: Insights Analyst + partition access</span>
+            <span>CSV alternative: authorized MAC + directory exports</span>
+            <span>Power BI Desktop</span>
           </div>
           <div class="cbx-cta-row">
-            <a class="cbx-btn cbx-btn-primary" href="https://github.com/microsoft/CreditUsage" target="_blank" rel="noopener">Get the template &#8599;</a>
+            <a class="cbx-btn cbx-btn-primary" href="https://github.com/microsoft/CreditUsage#direct-query-variant" target="_blank" rel="noopener">Viva-connected setup &#8599;</a>
             <a class="cbx-btn cbx-btn-ghost" href="../choose-report/cowork-billing-report/" target="_blank" rel="noopener">Enablement guide &#8599;</a>
           </div>
         </div>
@@ -257,8 +257,8 @@
   <section class="cbx-sec cbx-final">
     <div class="wrap">
       <p class="cbx-kicker">Start now</p>
-      <h2 class="cbx-h2">Go from raw credit exports to a defensible bill.</h2>
-      <p class="cbx-sublede">Grab the template, run it on the sample data, then point it at your own tenant. The enablement guide walks you through every step.</p>
+      <h2 class="cbx-h2">Start with the Viva-connected report.</h2>
+      <p class="cbx-sublede">The enablement guide walks through query creation, connection, reconciliation and both refresh schedules. Use the CSV alternative or synthetic demo when Viva query access is unavailable.</p>
       <div class="cbx-cta-row">
         <a class="cbx-btn cbx-btn-primary" href="https://github.com/microsoft/CreditUsage" target="_blank" rel="noopener">Get the template &#8599;</a>
         <a class="cbx-btn cbx-btn-ghost" href="../choose-report/cowork-billing-report/" target="_blank" rel="noopener">Open the enablement guide &#8599;</a>

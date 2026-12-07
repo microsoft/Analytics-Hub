@@ -225,6 +225,88 @@ test('Cowork impact preview uses current public resources without promising remo
   assert.equal(tool.demoVideo, 'https://youtu.be/rNcVOnRO5IU');
 });
 
+test('Chargeback setup walks a new analyst through the custom Consumption query', () => {
+  const setup = template('cbrStep4');
+  for (const phrase of [
+    'https://analysis.insights.cloud.microsoft/', 'Insights Analyst',
+    'Create analysis', 'Create custom query', 'Consumption query',
+    'Cowork_Chargeback_Daily', 'Time period', 'Auto-Refresh',
+    'More Settings', 'Group by', '<strong>Day</strong>',
+    'Total Copilot Credits used', 'Session count', 'User limit', 'Spending policy limit',
+    'Add condition', 'ServiceName', 'Select attributes', 'Add to query',
+    'Organization', 'cost-center', 'PeopleHistoricalId',
+    'upper-right corner', 'Analysis results', 'Success', 'Copy link',
+    'VivaPartitionId', 'VivaQueryId', 'Download raw file', 'Organizational account',
+  ]) assert.ok(setup.includes(phrase), phrase);
+  assert.match(setup, /aria-selected="true" data-cc="1"/);
+  assert.match(setup, /cc-panel active" role="tabpanel" data-cc="1"/);
+  assert.doesNotMatch(setup, /~10 minutes|Every page populates from live tenant data/);
+});
+
+test('Chargeback connection and refresh copy do not promise unsupported DirectQuery', () => {
+  const tool = tools.find(tool => tool.id === 'cowork-billing-report');
+  const setup = template('cbrStep4');
+  assert.match(tool.source, /scheduled Import/);
+  assert.match(tool.blurb, /not a real-time feed/);
+  assert.ok(tool.requirements.roles.some(role => /Insights Analyst/.test(role.label)));
+  for (const phrase of [
+    'Direct Query is the filename, not the connection mode',
+    'Import', 'Pivoted', 'Row-level data', 'Query Name',
+    'Do not switch the model to DirectQuery',
+    'semantic model', 'Scheduled refresh', 'Refresh now', 'Refresh history',
+    'Only the query owner', 'Both', 'Clone query',
+    '4 trailing weeks', 'VivaPeopleTable', 'privacy settings',
+    'ai-cost-query', 'query-results', 'power-bi-connector',
+  ]) assert.ok(setup.includes(phrase), phrase);
+  const fallback = vm.runInNewContext('({' + catalog.match(
+    /'cowork-billing-report': \{\s*reads:([\s\S]*?)\n    \},\s*\n    'cowork-chargeback-app':/
+  )[1].replace(/^/, 'reads:') + '})', {
+    lk: (url, label) => '<a href="' + url + '">' + label + '</a>',
+    URL_MAC: 'https://admin.microsoft.com', URL_ENTRA: 'https://entra.microsoft.com',
+  });
+  assert.match(fallback.easy, /Create analysis.*Consumption query/);
+  assert.match(fallback.easy, /unsupported DirectQuery mode/);
+  assert.match(fallback.easy, /Power BI scheduled refresh/);
+});
+
+test('Chargeback entry points lead with Viva and retain a manual CSV alternative', () => {
+  const tool = tools.find(tool => tool.id === 'cowork-billing-report');
+  const setup = template('cbrStep4');
+  assert.match(tool.source, /^Recommended: saved Viva Insights Consumption query/);
+  assert.match(tool.blurb, /Start with a saved Viva Insights Consumption query/);
+  assert.match(tool.meta.license, /Viva query access/);
+  assert.match(tool.requirements.roles[0].label, /Recommended Viva path: Insights Analyst/);
+  assert.match(tool.requirements.roles[1].label, /CSV alternative only/);
+  assert.match(template('cbrHero'), /VIVA SETUP RECOMMENDED/);
+  assert.match(setup, /Recommended: start with Viva Insights/);
+  assert.match(setup, /aria-selected="true" data-cc="1"[^<]*>[\s\S]*?Viva-connected \(recommended\)/);
+  assert.match(setup, /CSV alternative/);
+  const fallback = vm.runInNewContext('({' + catalog.match(
+    /'cowork-billing-report': \{\s*reads:([\s\S]*?)\n    \},\s*\n    'cowork-chargeback-app':/
+  )[1].replace(/^/, 'reads:') + '})', {
+    lk: (url, label) => '<a href="' + url + '">' + label + '</a>',
+  });
+  assert.match(fallback.reads, /^<strong>Recommended: start with Viva Insights/);
+  assert.match(fallback.steps[0], /Create analysis.*Consumption query/);
+  assert.match(fallback.steps.at(-1), /CSV alternative/);
+  assert.match(fallback.note, /Both refresh schedules/);
+  const getCopy = catalog.match(/var getCopy = ([\s\S]*?);\s*var /)[1];
+  assert.match(vm.runInNewContext(getCopy, {
+    t: { id: 'cowork-billing-report' }, isInstaller: false, isPbi: true, isRepo: true,
+  }), /^Start with the Viva-connected setup/);
+  for (const file of ['chargeback/index.html', 'cowork-billing/index.html']) {
+    const text = read(file);
+    assert.match(text, /[Ss]tart with a saved Viva Insights Consumption query|Recommended setup: create a custom Viva Consumption query/);
+    assert.match(text, /Import/);
+    assert.match(text, /manual alternative/);
+    assert.doesNotMatch(text, /CSV or live Viva Direct Query|Live from Viva Insights \(Direct Query\)/);
+  }
+  const demo = demos.reports.find(report => report.id === 'cowork-billing');
+  assert.match(demo.blurb, /For your own deployment, start with the Viva Consumption query/);
+  assert.equal(demo.resources[0].url, 'https://github.com/microsoft/CreditUsage#direct-query-variant');
+  assert.equal(new URL(demo.embedUrl).searchParams.get('reportId'), '83ea8056-aea4-41bc-8b8a-ecfb10c1e3df');
+});
+
 test('changed live JavaScript, JSON, and executable inline scripts parse', () => {
   for (const file of ['app.js', 'report-ecosystem/library.js']) {
     new vm.Script(read(file), { filename: file });
@@ -232,6 +314,7 @@ test('changed live JavaScript, JSON, and executable inline scripts parse', () =>
   for (const file of ['demos/embeds.json', 'guide/cowork.guide.json',
     'guide/consumption-central.guide.json']) JSON.parse(read(file));
   for (const file of ['choose-report/index.html', 'index.html', 'demos/index.html',
+    'chargeback/index.html', 'cowork-billing/index.html',
     'report-ecosystem/index.html', 'guide/index.html']) {
     for (const script of read(file).matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
       if (/application\/(?:ld\+)?json/.test(script[1])) {

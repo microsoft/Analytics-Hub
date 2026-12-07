@@ -35,7 +35,8 @@ const RESOURCES = {
     { kind: "doc",      label: "Credit-consumption pages", url: "https://github.com/microsoft/AgentEvaluator-for-Copilot-Studio/blob/main/docs/credit-consumption.md" },
   ],
   "credit-usage": [
-    { kind: "doc",      label: "README & setup guide", url: "https://github.com/microsoft/CreditUsage#readme" },
+    { kind: "doc",      label: "Start here: Viva-connected setup (recommended)", url: "https://github.com/microsoft/CreditUsage#direct-query-variant" },
+    { kind: "doc",      label: "CSV alternative and synthetic demo", url: "https://github.com/microsoft/CreditUsage#csv-import-variant" },
     { kind: "app",      label: "Live web app (client-side)", url: "https://microsoft.github.io/CreditUsage/CoworkBilling/" },
     { kind: "doc",      label: "Methodology deck + customer guide", url: "https://microsoft.github.io/Analytics-Hub/cowork-billing/" },
     { kind: "doc",      label: "Interpretation Guide (.pptx)", url: "https://github.com/microsoft/CreditUsage/blob/main/Cowork%20Chargeback%20-%20Report%20Reading%20Guide.pptx" },
