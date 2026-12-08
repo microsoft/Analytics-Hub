@@ -1,7 +1,41 @@
 {
-  "runAt": "2026-12-07T15:03:17.546Z",
+  "runAt": "2026-12-08T12:18:04.738Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "575273",
+      "title": "Microsoft Contact Center Intelligence: conversational agent builder",
+      "status": "Rolling out",
+      "description": "<p>The new Contact Center Intelligence Conversational Agent Builder provides an end-to-end experience for creating and managing omnichannel conversational agents across voice and chat.</p>\n<p>Makers can author, test, evaluate, deploy, and monitor agents through a purpose-built conversational AI experience accessible from both Contact Center Intelligence and Microsoft Copilot Studio. Agents can combine generative AI with structured topics, instructions, knowledge, tools, and actions to automate customer conversations and complete tasks across supported channels.</p>\n<p>The experience is designed for contact center scenarios and supports the journey from initial agent creation and testing through deployment and ongoing monitoring, providing a unified conversational AI harness for building customer engagement agents.</p>",
+      "created": "2026-12-08T00:18:46",
+      "modified": "2026-12-08T00:18:46",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Contact Center Intelligence",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "7e5ffd025513acc9"
+    },
+    {
+      "id": "573289",
+      "title": "Microsoft Copilot (Microsoft 365): Dataverse Data Available in Agent Builder Declarative Agents",
+      "status": "Launched",
+      "description": "<p>Makers can now select Power Apps and Dynamics 365 data as a knowledge data source when creating and editing Declarative Agents built in Agent Builder.</p>",
+      "created": "2026-12-08T00:18:46",
+      "modified": "2026-12-08T00:18:46",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "Microsoft Dataverse",
+        "Work IQ",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "b24b610ff200b3aa"
+    },
     {
       "id": "570156",
       "title": "Work IQ: Introducing SharePoint Tool in Work IQ",
@@ -73,13 +107,14 @@
       "status": "In development",
       "description": "<p>Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control.</p>",
       "created": "2026-12-04T23:10:39",
-      "modified": "2026-12-04T23:10:39",
+      "modified": "2026-12-08T00:19:29",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
         "Desktop",
         "iOS",
         "Mac",
+        "Web",
         "Microsoft Teams",
         "Microsoft Copilot (Microsoft 365)",
         "General Availability"
@@ -108,9 +143,10 @@
       "status": "In development",
       "description": "<p>People who join Teams meetings and one-on-one calls by phone (PSTN) can now choose how their audio is used, including when Copilot is on. Explicit Consent can now cover Copilot as well as recording and transcription. When the policy is applied, ne decision applies to all three, so participants aren't asked again if another one starts later in the same meeting or call. When prompted, phone participants press 1 to consent and speak, or press 2 to decline and stay muted.</p>",
       "created": "2026-12-04T23:09:31",
-      "modified": "2026-12-04T23:09:31",
+      "modified": "2026-12-08T00:19:29",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
+        "GCC",
         "GCC High",
         "DoD",
         "Android",
@@ -847,10 +883,10 @@
     {
       "id": "578859",
       "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review the entire call</p>",
       "created": "2026-11-04T00:02:09",
-      "modified": "2026-11-04T00:02:09",
+      "modified": "2026-12-08T00:18:46",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -1001,7 +1037,7 @@
       "status": "Rolling out",
       "description": "<p>The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after they send a prompt in Chat, with an explanation of the better-fit mode and an option for the user to switch to the suggested mode. Their chat conversation will be attached to the prompt in the new mode to maintain context.</p>",
       "created": "2026-10-27T23:05:02",
-      "modified": "2026-11-17T18:36:41",
+      "modified": "2026-12-08T00:18:46",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3249,10 +3285,10 @@
     {
       "id": "569215",
       "title": "OneDrive: Improved capabilities for files with Copilot in OneDrive Web",
-      "status": "In development",
-      "description": "With improved Copilot file skills in OneDrive, you can go from files to finished work directly from chat. Copilot helps you find the right content, analyze files and data, create polished outputs like summaries, dashboards, and presentations, and collaborate by saving or sharing the results from OneDrive.",
+      "status": "Launched",
+      "description": "<p>With improved Copilot file skills in OneDrive, you can go from files to finished work directly from chat. Copilot helps you find the right content, analyze files and data, create polished outputs like summaries, dashboards, and presentations, and collaborate by saving or sharing the results from OneDrive.</p>",
       "created": "2026-08-17T22:52:47",
-      "modified": "2026-08-17T22:52:47",
+      "modified": "2026-12-08T00:18:46",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3885,10 +3921,10 @@
     {
       "id": "566997",
       "title": "Microsoft Copilot Studio: Block the use of maker-provided credentials for authentication",
-      "status": "In development",
-      "description": "By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations:\n- Prevent unauthorized access to sensitive systems or data that the maker's credentials might have access to.\n- Help organizations comply with data protection regulations (such as GDPR or HIPAA) by ensuring only authorized identities are used for data access.\n- Enable IT and security teams to enforce organizational policies around identity and access management.\n- Increase trust among stakeholders and IT departments, making it easier to adopt AI agents at scale.",
+      "status": "Cancelled",
+      "description": "<p>By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations:</p>\n<ul>\n<li>Prevent unauthorized access to sensitive systems or data that the maker's credentials might have access to.</li>\n<li>Help organizations comply with data protection regulations (such as GDPR or HIPAA) by ensuring only authorized identities are used for data access.</li>\n<li>Enable IT and security teams to enforce organizational policies around identity and access management.</li>\n<li>Increase trust among stakeholders and IT departments, making it easier to adopt AI agents at scale.</li>\n<li>This item is no longer accurate and is being removed from the roadmap.  We apologize for the inconvienence.</li>\n</ul>",
       "created": "2026-07-02T23:12:48",
-      "modified": "2026-07-02T23:12:48",
+      "modified": "2026-12-07T19:23:51",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3897,7 +3933,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "eaa395ecddef903c"
+      "descHash": "eab8379e13ea11d4"
     },
     {
       "id": "566998",
@@ -3919,10 +3955,10 @@
     {
       "id": "566873",
       "title": "Microsoft Copilot Studio: Enforce safe sharing by detecting credential oversharing",
-      "status": "In development",
-      "description": "This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials. By detecting identity oversharing early and enforcing safe‑sharing policies at publish and share time, customers can avoid identity leakage, privilege escalation, and unintended access - while still allowing makers to build and iterate safely within approved guardrails.",
+      "status": "Cancelled",
+      "description": "<p>This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials. By detecting identity oversharing early and enforcing safe‑sharing policies at publish and share time, customers can avoid identity leakage, privilege escalation, and unintended access - while still allowing makers to build and iterate safely within approved guardrails.</p>\n<p>This item is no longer accurate and is being removed from the roadmap.  We apologize for the inconvienence.</p>",
       "created": "2026-07-01T23:03:18",
-      "modified": "2026-07-01T23:03:18",
+      "modified": "2026-12-07T19:23:51",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3931,7 +3967,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "ffa53e28e145ffbe"
+      "descHash": "c59f718d65257f3d"
     },
     {
       "id": "566864",
@@ -4107,7 +4143,7 @@
       "status": "In development",
       "description": "<p>Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured notes with key insights, decisions, and action items, in a Copilot Notebook of your choice</p>",
       "created": "2026-06-18T23:00:06",
-      "modified": "2026-11-06T23:04:41",
+      "modified": "2026-12-08T00:18:46",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -7081,7 +7117,7 @@
       "status": "In development",
       "description": "<p>This feature enables users to export fresher row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis at day level. #copilotcontrolsystem</p>",
       "created": "2026-01-14T00:00:47",
-      "modified": "2026-11-30T23:56:15",
+      "modified": "2026-12-08T00:17:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -7377,10 +7413,10 @@
     {
       "id": "537284",
       "title": "Microsoft Edge: Adding contextual nudges to the Microsoft 365 Copilot Chat icon",
-      "status": "In development",
-      "description": "<p>Edge for Business will soon help users quickly take contextual action on their open pages using contextual nudges attached to the Copilot icon in the toolbar</p>",
+      "status": "Cancelled",
+      "description": "<p>Edge for Business will soon help users quickly take contextual action on their open pages using contextual nudges attached to the Copilot icon in the toolbar. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
       "created": "2025-12-16T00:15:28",
-      "modified": "2026-10-07T23:01:35",
+      "modified": "2026-12-08T00:17:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -7388,7 +7424,7 @@
         "Microsoft Copilot (Microsoft 365)",
         "General Availability"
       ],
-      "descHash": "f6f931b1fcb5df1e"
+      "descHash": "0e53cd990da49b8a"
     },
     {
       "id": "537281",
@@ -7793,10 +7829,10 @@
     {
       "id": "508524",
       "title": "Outlook: User-initiated Copilot insights in classic Outlook ",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Users can manually select text and ask Copilot to help provide relevant information.</p>",
       "created": "2025-11-19T00:15:24",
-      "modified": "2026-10-06T22:56:31",
+      "modified": "2026-12-08T00:17:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -9517,7 +9553,7 @@
       "status": "In development",
       "description": "<p>Community Agent helps members get answers to questions in Viva Engage communities using community knowledge and connected sources. Community admins can choose to require human review before answers are posted or allow automatic posting.</p>",
       "created": "2025-09-18T16:15:27",
-      "modified": "2026-10-09T22:04:35",
+      "modified": "2026-12-08T00:17:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -11441,10 +11477,10 @@
     {
       "id": "480726",
       "title": "Microsoft Viva: SharePoint agent analytics on Viva Insights",
-      "status": "In development",
-      "description": "Explore how your employees used key SharePoint agent features over a given time period and understand the ROI. #copilotcontrolsystem",
+      "status": "Cancelled",
+      "description": "<p>Explore how your employees used key SharePoint agent features over a given time period and understand the ROI. #copilotcontrolsystem Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "created": "2025-02-14T00:15:58",
-      "modified": "2026-01-06T00:15:27",
+      "modified": "2026-12-08T00:17:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -11452,7 +11488,7 @@
         "Microsoft Viva",
         "General Availability"
       ],
-      "descHash": "60789ee3ec8276c3"
+      "descHash": "b45f9ac7e1566452"
     },
     {
       "id": "480725",
