@@ -36,6 +36,22 @@
   margin: 0 0 1.25rem;
 }
 
+.token-renewal {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  max-width: 720px;
+}
+.token-renewal h2 { margin: 0 0 .35rem; font-size: 1rem; }
+.token-renewal-due { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.token-renewal-detail { margin: .4rem 0 0; color: var(--text-soft); font-size: .85rem; }
+.token-renewal[data-state="soon"],
+.token-renewal[data-state="expired"],
+.token-renewal[data-state="error"] { border-color: var(--accent); }
+
 /* ---- Window switcher ---- */
 .window-switcher {
   display: inline-flex;

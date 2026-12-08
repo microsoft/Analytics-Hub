@@ -3223,11 +3223,14 @@ async function load() {
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     history = await resp.json();
   } catch (err) {
+    TrafficTokenStatus.render(null);
     document.getElementById("last-updated").textContent =
       `Failed to load traffic data: ${err.message}`;
     return;
   }
 
+  TrafficTokenStatus.render(history.trafficToken);
+  setInterval(() => TrafficTokenStatus.render(history.trafficToken), 60000);
   const reposData = history.repos || {};
   latestTrafficDate = findLatestDataDate(reposData);
   SITES_CACHE = history.sites || {};

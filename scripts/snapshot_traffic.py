@@ -137,11 +137,17 @@ def _token_for_repo(repo: str) -> str:
 # ---------------------------------------------------------------- helpers
 
 
-def _get_json(url: str, headers: dict[str, str]) -> tuple[int, dict | list | None]:
+def _get_json(
+    url: str, headers: dict[str, str], response_headers: dict[str, str] | None = None,
+) -> tuple[int, dict | list | None]:
     """Return (status, parsed_json_or_None). Never raises for HTTP errors."""
     req = request.Request(url, headers=headers, method="GET")
     try:
         with request.urlopen(req, timeout=30) as resp:
+            if response_headers is not None:
+                expiry = resp.headers.get("github-authentication-token-expiration")
+                if expiry:
+                    response_headers["tokenExpiry"] = expiry
             body = resp.read().decode("utf-8")
             return resp.status, (json.loads(body) if body else None)
     except error.HTTPError as e:
@@ -244,7 +250,24 @@ def fetch_traffic(repo: str) -> tuple[dict, list[tuple[str, int]]]:
         ("paths", "traffic/popular/paths"),
     ):
         url = f"https://api.github.com/repos/{repo}/{path}"
-        status, data = _get_json(url, headers)
+        if repo == "microsoft/Analytics-Hub" and key == "views":
+            response_headers: dict[str, str] = {}
+            status, data = _get_json(url, headers, response_headers)
+            expires_at = None
+            if response_headers.get("tokenExpiry"):
+                try:
+                    expires_at = datetime.strptime(
+                        response_headers["tokenExpiry"], "%Y-%m-%d %H:%M:%S UTC",
+                    ).replace(tzinfo=timezone.utc).isoformat().replace("+00:00", "Z")
+                except ValueError:
+                    print("  ! token expiry header has an unsupported date format", file=sys.stderr)
+            out["tokenStatus"] = {
+                "expiresAt": expires_at,
+                "checkedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+                "apiStatus": status,
+            }
+        else:
+            status, data = _get_json(url, headers)
         if status == 200 and data is not None:
             out[key] = data
         else:
@@ -400,6 +423,11 @@ def main() -> int:
             dl_daily[today_key] = releases["totalDownloads"]
 
         traffic, failures = fetch_traffic(repo)
+        token_status = traffic.pop("tokenStatus", None)
+        if repo == "microsoft/Analytics-Hub" and token_status is not None:
+            if token_status["apiStatus"] != 200:
+                token_status["expiresAt"] = history.get("trafficToken", {}).get("expiresAt")
+            history["trafficToken"] = token_status
         if failures:
             repo_failures[repo] = failures
         if traffic:

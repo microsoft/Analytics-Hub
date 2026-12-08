@@ -36,7 +36,7 @@
 
   <!-- SEO:end -->
   <link rel="stylesheet" href="../styles.css?v=7a506cda" />
-  <link rel="stylesheet" href="styles.css?v=20261202-app-windows" />
+  <link rel="stylesheet" href="styles.css?v=20261208-token-status" />
   <link rel="preconnect" href="https://github.com" />
   <!-- Microsoft Clarity (Analytics Hub project) -->
   <script type="text/javascript">
@@ -103,6 +103,12 @@
         14-day window so we can spot real trends.
       </p>
       <p class="meta-line" id="last-updated">Loading…</p>
+      <aside class="token-renewal" id="token-renewal" aria-labelledby="token-renewal-title" aria-live="polite">
+        <h2 id="token-renewal-title">Traffic token renewal</h2>
+        <p class="token-renewal-due" id="token-renewal-due">Loading next update date...</p>
+        <p class="token-renewal-detail" id="token-renewal-detail">The date refreshes automatically after each token rotation snapshot.</p>
+        <noscript>Enable JavaScript to see the next token update date.</noscript>
+      </aside>
       <div class="window-switcher" role="tablist" aria-label="Time window">
         <button type="button" class="window-btn" data-window="3d">Last 3 days</button>
         <button type="button" class="window-btn" data-window="7d">Last 7 days</button>
@@ -913,7 +919,8 @@
 </footer>
 
 <script src="subapp-analytics.js?v=20261202"></script>
-<script src="app.js?v=20261202-app-windows"></script>
+<script src="token-status.js?v=20261208"></script>
+<script src="app.js?v=20261208-token-status"></script>
 
 <!-- Row chevron pulse, fires once per visitor. -->
 <script>
