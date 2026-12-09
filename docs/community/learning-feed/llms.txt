@@ -21,7 +21,7 @@ A daily, deterministic feed of REAL changes to public Microsoft Copilot guidance
 - **`changes[]` — what actually moved.** Only pages/items that changed since the prior scan. This is the list to answer "what changed recently?" Each entry has `date, product, area, title, change, changeType, before, after, severity, url, kind, tags`.
 - **`catalog[]` — current state for grounding.** The current ms.date/status + url of every tracked page/item. Use this to answer "what is the current guidance/status/source for X?" Do NOT treat catalog rows as changes.
 
-Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, licensing, copilot-credits, in-development, admin-center, teams, copilot-studio, copilot-chat, api, ga, insights, adoption, analytics, openai, worldwide, compliance, preview, dashboard).
+Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, licensing, copilot-credits, in-development, admin-center, teams, copilot-studio, api, copilot-chat, insights, ga, adoption, analytics, openai, compliance, worldwide, preview, dashboard).
 
 ## Sources
 
@@ -31,16 +31,16 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - docs.github.com (GitHub Copilot docs)
 - FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec (FOCUS releases)
 
-## Most recent changes (sample — see the data endpoint for all 1994; catalog holds 1328 current-state rows)
+## Most recent changes (sample — see the data endpoint for all 2100; catalog holds 1324 current-state rows)
 
-- [2026-12-08] (revised) Microsoft 365 admin center (MAC): Copilot Search Admin Experience — 10888 chars → 10888 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-search-admin-experience
-- [2026-12-08] (revised) Copilot Studio: Copilot Controls Management — 6793 chars → 6793 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-management
-- [2026-12-08] (revised) Microsoft 365 admin center (MAC): Copilot Controls Security Governance — 10153 chars → 10153 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-security-governance
-- [2026-12-08] (revised) Microsoft 365 admin center (MAC): Copilot Controls Measurement Reporting — 5470 chars → 5470 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-measurement-reporting
-- [2026-12-08] (revised) Microsoft 365 admin center (MAC): Copilot Agent Install — 4543 chars → 4543 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-agent-install
-- [2026-12-08] (revised) Copilot Studio: Copilot Agent Store — 19448 chars → 19448 chars (+0) — https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-agent-store
-- [2026-12-08] (revised) Microsoft 365 admin center (MAC): Copilot Agent Install — 4543 chars → 4543 chars (+0) — https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install
-- [2026-12-08] (revised) Copilot Studio: Copilot Agent Store — 19448 chars → 19448 chars (+0) — https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-store
+- [2026-12-09] (revised) Models: Data, privacy, and security for Microsoft 365 Copilot — 2026-07-09T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
+- [2026-12-09] (revised) Copilot Chat: Enterprise Data Protection — 2026-05-29T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/microsoft-365/copilot/enterprise-data-protection
+- [2026-12-09] (revised) Microsoft 365 Copilot (general): Change Log — 2026-11-04T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/en-us/privacy/eudb/change-log
+- [2026-12-09] (revised) Copilot in Teams: Eu Data Boundary Ongoing Partial Transfers — 2026-10-09T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-ongoing-partial-transfers
+- [2026-12-09] (revised) Models: Eu Data Boundary Transfers For All Services — 2026-11-10T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/en-us/privacy/eudb/eu-data-boundary-transfers-for-all-services
+- [2026-12-09] (revised) Models: Microsoft 365 Copilot Privacy — 2026-07-09T00:00:00Z → 2026-12-09T00:00:00Z — https://learn.microsoft.com/microsoft-365/copilot/microsoft-365-copilot-privacy
+- [2026-12-09] (revised) GitHub Copilot: Copilot AI adoption phases — 16158 chars → 16311 chars (+153) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases
+- [2026-12-09] (revised) Copilot in Teams: Copilot usage metrics API and export fields — 89343 chars → 89496 chars (+153) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
 
 ## Links
 
@@ -48,4 +48,4 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - Data endpoint: https://microsoft.github.io/Analytics-Hub/community/learning-feed/feed-data.json
 - Repository (MIT): https://github.com/microsoft/Analytics-Hub
 
-_Generated 2026-12-08T12:18:56.482Z. Confirm any change against its linked source before acting._
+_Generated 2026-12-09T12:19:02.602Z. Confirm any change against its linked source before acting._

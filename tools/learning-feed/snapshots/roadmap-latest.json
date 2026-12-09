@@ -1,7 +1,23 @@
 {
-  "runAt": "2026-12-08T12:18:04.738Z",
+  "runAt": "2026-12-09T12:18:26.211Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "581796",
+      "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+      "status": "In development",
+      "description": "<p>Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names.</p>\n<p>Design planning models. Model owners and FP&amp;A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models.</p>\n<p>Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions.</p>\n<p>When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries.<br>\nEach change is shown to the user for review and approval before it is applied. Unsupported requests are declined.</p>\n<p>Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges.</p>",
+      "created": "2026-12-09T00:12:07",
+      "modified": "2026-12-09T00:12:07",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Dynamics 365 Finance",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "8c0f72f57b7da1c9"
+    },
     {
       "id": "575273",
       "title": "Microsoft Contact Center Intelligence: conversational agent builder",
@@ -107,7 +123,7 @@
       "status": "In development",
       "description": "<p>Make Teams workflows more powerful with Microsoft 365 Copilot. Use prebuilt templates or create custom workflows that leverage Copilot to summarize information, generate content, and transform data. Include human review steps when needed to keep people in control.</p>",
       "created": "2026-12-04T23:10:39",
-      "modified": "2026-12-08T00:19:29",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -714,12 +730,9 @@
       "status": "Launched",
       "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
       "created": "2026-11-17T18:36:41",
-      "modified": "2026-12-04T23:18:04",
+      "modified": "2026-12-09T00:44:05",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD",
         "Web",
         "Microsoft Viva",
         "Microsoft Copilot (Microsoft 365)",
@@ -1149,7 +1162,7 @@
       "status": "In development",
       "description": "<h3>AI agents in Business Central</h3>\n<p>Business Central introduces AI agents to help users automate repetitive tasks and make business processes more intelligent and efficient. These agents act as specialized assistants that understand context, handle structured data, and collaborate with users to complete end-to-end workflows. For example, the Sales Order Agent simplifies order creation by transforming natural language or email instructions into complete sales documents, while the Payables Agent streamlines vendor invoice processing by extracting key details from incoming invoices and matching them to purchase orders—all reducing manual effort and freeing users to focus on higher-value work.</p>\n<p>The agent runtime that powers these built-in agents provides core capabilities that enable the use of agentic AI within Business Central. AI agents are defined, configured, activated, and run directly inside the familiar Business Central environment—leveraging the same security model, administration tools, and user experience as the rest of the product. Results are displayed in-context, with intuitive navigation to related data and entities, allowing users to control the agents through the interface they already know. This consistency dramatically reduces the learning curve, builds trust, and ensures efficiency when working with AI agents.</p>\n<p>The agent runtime ensures that every step taken by an agent is traceable and operates strictly within the access boundaries (permissions) assigned during configuration. It provides a timeline view of all agent activities, allowing users to review what happened and why—enabling a true human-in-the-loop experience. The runtime can also memorize relevant data during execution, use it in subsequent steps, and request additional instructions in natural language when user input is needed. It helps ensure that sensitive operations always require explicit user review and consent, supporting full transparency and control.</p>\n<p>Business Central business processes are inherently multistep, stateful, and financially consequential. The agent layer must be able to interact with a broad set of ERP capabilities and data, sequence operations with a high degree of accuracy across dependent steps, handle the data respecting permissions, company, environment, and tenant boundaries, provide a contextual audit trail, and keep humans in the loop.</p>\n<p>Business Central agentic strategy intentionally separates deep, well controlled, in-context and transparent execution within the product from cross-system orchestration. Business Central agents form the foundational layer inside the product, exposing well-defined agent capabilities that in the future will be possible to surface as MCP tools and consume by Declarative Agents in Microsoft Copilot Studio and Microsoft 365. This layered approach enables Business Central-tuned, transparent, managed execution at the ERP core processes, while allowing higher-level Declarative Agents to orchestrate end-to-end business processes across products.</p>\n<h3>Designing agents</h3>\n<p>The new in-product experience for designing agents that automate Business Central processes is made available with AI Development Toolkit for Business Central. The experience offers a low-risk environment for envisioning and prototyping new AI agents tailored to your own business scenarios—extending the same agent runtime capabilities used by built-in Business Central agents.</p>\n<p>Built for rapid iteration, the designing experience lets you create and refine custom agents using natural language instructions, define their behavior, test agent profiles and permissions, and safely experiment with Business Central data in a sandbox environment. This approach empowers partner personas like consultants, product owners, and domain experts, as well as developers and even power users, to explore new scenarios, validate ideas, and build confidence in their agents before moving to production. Whether you aim to automate repetitive business processes, streamline data processing, or deliver proactive insights, the agent design experience gives you the tools to bring your vision to life.</p>\n<h3>Agent instructions</h3>\n<p>At the core of every agent are its goals and instructions, defined in natural language. Writing agent instructions is similar to writing prompts for large language models, so you can apply general prompt-writing best practices—and even use tools like Copilot to optimize them. The agent design experience includes a simple editor to help you define, refine, and test these instructions efficiently.</p>\n<h3>Invoking your agent</h3>\n<p>You can invoke your agent by manually creating a task for it. When doing so, you can include an additional message that provides specific details or context to complement the agent’s core instructions. Although the ability to design your own agents is in public preview, there aren't yet any built-in integrations to automatically trigger these custom agents based on incoming emails, events, or scheduled recurrences (this can be done by professional developers using the APIs available in the AI Development Toolkit). However, you can simulate these scenarios by including the email header and body in the task message to mimic incoming emails, or by manually triggering the agent to emulate event, UI action, or time-based runs.</p>\n<h3>Troubleshooting</h3>\n<p>When running the agent tasks in the designing experience, you can access detailed diagnostic views to help you understand and tune the agent execution. Since an agent’s decisions depend on its instructions, available data, and language model reasoning, you can review execution logs to see its inputs, reasoning process, and outputs. This helps you identify where uncertainty occurred and why specific decisions were made to adjust your agent instructions.</p>\n<h3>Importing and exporting agents</h3>\n<p>To make it easy to back up or move custom agents across sandbox environments, the in-product experience allows you to import and export agent definitions. These definitions are stored as simple JSON files containing properties such as agent identity, instructions, assigned profiles, and permissions. We recommend storing these files in a source control system like GitHub to track changes and maintain version history.</p>\n<h3>Responsible AI</h3>\n<p>Agents built using the agent design experience adhere to Microsoft’s Responsible AI principles, helping you ensure agent compliance, fairness, and safety.</p>\n<h3>Billing</h3>\n<p>As with the built-in Sales Order and Payables agents, custom agents consume Copilot credits as they perform their steps. Credits can be provisioned through prepaid or pay-as-you-go models, providing flexible cost management as your AI usage scales.</p>\n<p>Business Value:</p>\n<p>Agents in Business Central are AI-powered team assistants that go beyond traditional automation. Unlike static workflows or hard-coded AL logic, agents can interpret high-level business goals expressed in natural language and translate them into actionable steps. They reason over Business Central data, make informed decisions within defined boundaries, and collaborate with users through human-in-the-loop approvals for critical operations.</p>\n<p>The benefits are substantial: agents reduce manual effort by automating repetitive or complex tasks, allowing users to focus on higher-value activities. They adapt to dynamic business scenarios that can't always be anticipated during development, offering flexibility that traditional automation lacks. Most importantly, agents operate transparently: every action is logged, permissions are rigorously enforced, and users remain in control at all times.</p>\n<p>This combination of intelligence, adaptability, and accountability makes agents a cornerstone of the next generation of ERP experiences. With the agent design experience, we're taking the first steps toward enabling you to build your own custom Business Central agents.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
       "created": "2026-10-23T22:46:03",
-      "modified": "2026-10-23T22:46:03",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -1225,23 +1238,6 @@
         "General Availability"
       ],
       "descHash": "e0e5430e66d37677"
-    },
-    {
-      "id": "577814",
-      "title": "Dynamics 365 Customer Insights - Data: Agents and Copilot - Increase AI accuracy by grounding agents in customer insights",
-      "status": "Cancelled",
-      "description": "<p>The Customer Insights MCP server allows AI agents and chat experiences to access and understand insights generated by Customer Insights - Data.<br>\nThe Customer Insights MCP server uses the industry-standard MCP architecture to securely share unified profiles and insights with AI agents and chat experiences, providing the data context so AI agents can do their best work.</p>\n<p>AI tools can use the Customer Insights MCP server to:</p>\n<ul>\n<li>Resolve Dataverse contacts and leads to their unified customer profile.</li>\n<li>Access extended customer information unified by Customer Insights - Data from external sources not available to Dataverse.</li>\n<li>Understand calculated measures for a customer such as their purchase totals over the last 4 months, or the date of their most recent engagement.</li>\n<li>Quickly discover what segments the customer is a member of.</li>\n<li>See if a customer has multiple redundant contacts in your system, and which is considered authoritative for that customer.</li>\n<li>Get predictive insights for the customer such as Customer Lifetime Value (CLV) and Churn risk, giving you greater insights into the customer's current relationships with your company.</li>\n</ul>\n<p><strong>Scenario</strong><br>\nSally is a seller who is evaluating a lead named Joe who recently attended a product launch webinar. Sally asks her AI embedded on their Contact and Lead forms if there are any insights about this lead and is delighted to find that the lead Joe is matched to a VIP customer Joseph who has existing paid licenses for several products. Because Customer Insights - Data unifies her company's external Purchase and Rewards data with Dataverse contact and lead  data, the agent informs Sally that Joe is a valued Rewards and Loyalty points member, and it is able to provide other AI-generated insights such as the Customer Lifetime Value score, Churn Risk, and the segments Joe is a member of. Armed with a wealth of customer data, Sally is able to engage Joe and upsell Joe on their new product.</p>\n<p>Business Value:</p>\n<p>Agents give your marketing, sales, and service teams essential insights and can automate many business processes. But agents are only as good as the data they work with. When you give them access to customer insights that unify your customer data sources, you can get more valuable and actionable insights that enable organizational efficiencies that you couldn't achieve before.</p>\n<p>Now, more insights generated by Customer Insights - Data can be leveraged from within Microsoft Copilot Studio, allowing you to turn insights into a powerful business asset. Copilot Studio, and even your own custom copilots created in Microsoft Copilot Studio, can now simply and easily get access to more insights, allowing agents to understand, share, analyze, and act on these insights. Every team member gets tailored information and tools to reach their goals efficiently.</p>\n<p>Enabled for:</p>\n<p>Enabled for admins/makers/marketers automatically</p>\n<p>Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-      "created": "2026-10-22T23:45:47",
-      "modified": "2026-12-04T23:18:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Customer Insights - Data",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "7a984b4d0d61abb0"
     },
     {
       "id": "577819",
@@ -1383,7 +1379,7 @@
       "status": "In development",
       "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
       "created": "2026-10-22T22:58:40",
-      "modified": "2026-11-19T00:53:06",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -1393,7 +1389,7 @@
         "Web",
         "Microsoft Teams",
         "General Availability",
-        "Targeted Release"
+        "Preview"
       ],
       "descHash": "7ef711ecf92e51a4"
     },
@@ -1629,9 +1625,9 @@
       "id": "576851",
       "title": "Dynamics 365 Customer Service: Copilot and AI innovation - Use Copilot Cowork to orchestrate insights and actions for representatives",
       "status": "Launched",
-      "description": "<p>The plugin in Copilot Cowork is available out of the box for service representatives. They can use the Customer Service skills after the administrator enables the plugin for them in Cowork settings. The key capabilities are as follows:</p>\n<ul>\n<li><strong>Prioritizes and enriches cases</strong>: Surfaces highest-attention cases with suggested next actions.</li>\n<li><strong>Reviews for criticality and severity</strong>: Flags cases where severity mismatches actual urgency signals.</li>\n<li><strong>Briefs case at intake</strong>: One-screen customer, history, prior cases, and SLA snapshot.</li>\n<li><strong>Summarizes root cause and resolution</strong>: Proposes likely cause and ranked next-step resolutions.</li>\n<li><strong>Matches knowledge articles</strong>: Matches top articles, flags gaps, updates stale content.</li>\n<li><strong>Drafts replies</strong>: Generates template-based customer email replies for CSR review.</li>\n<li><strong>Handles escalations and handoffs</strong>: Detects triggers and assembles escalation packet for next owner.</li>\n</ul>\n<p>Business Value:</p>\n<p>The Customer Service plugin in Copilot Cowork helps service teams boost productivity at scale by offloading complex, multi-step case workflows. It ensures every action is grounded in the right Dynamics 365 environment and enriched with Microsoft 365 context, eliminating manual lookup.<br>\nThe custom skills allow teams to tailor Cowork to their workflows, knowledge sources, and triage rules for more precise assistance. The built-in checkpoints provide human-in-the-loop governance, ensuring accuracy, compliance, and trust before any changes are committed.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
+      "description": "<p>The plugin in Copilot Cowork is available out of the box for service representatives. They can use the Customer Service skills after the administrator enables the plugin for them in Cowork settings. The key capabilities are as follows:</p>\n<ul>\n<li><strong>Prioritizes and enriches cases</strong>: Surfaces highest-attention cases with suggested next actions.</li>\n<li><strong>Reviews for criticality and severity</strong>: Flags cases where severity mismatches actual urgency signals.</li>\n<li><strong>Briefs case at intake</strong>: One-screen customer, history, prior cases, and SLA snapshot.</li>\n<li><strong>Summarizes root cause and resolution</strong>: Proposes likely cause and ranked next-step resolutions.</li>\n<li><strong>Matches knowledge articles</strong>: Matches top articles, flags gaps, updates stale content.</li>\n<li><strong>Drafts replies</strong>: Generates template-based customer email replies for CSR review.</li>\n<li><strong>Handles escalations and handoffs</strong>: Detects triggers and assembles escalation packet for next owner.</li>\n</ul>\n<p>Business Value:</p>\n<p>The Customer Service plugin in Copilot Cowork helps service teams boost productivity at scale by offloading complex, multi-step case workflows. It ensures every action is grounded in the right Dynamics 365 environment and enriched with Microsoft 365 context, eliminating manual lookup.<br>\nThe custom skills allow teams to tailor Cowork to their workflows, knowledge sources, and triage rules for more precise assistance. The built-in checkpoints provide human-in-the-loop governance, ensuring accuracy, compliance, and trust before any changes are committed.</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Monthly</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>2026 Release Wave 1</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Users (enabled by admins or makers)</td>\n</tr>\n</tbody>\n</table>",
       "created": "2026-10-16T19:09:47",
-      "modified": "2026-10-16T19:09:47",
+      "modified": "2026-12-09T00:44:05",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -1640,7 +1636,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "4044fb6bdd0184fb"
+      "descHash": "3f8f7eba76f99ce1"
     },
     {
       "id": "576850",
@@ -1712,16 +1708,16 @@
       "id": "576837",
       "title": "Dynamics 365 Contact Center: Unified routing - Use pick-based assignment method for work items",
       "status": "Launched",
-      "description": "<p>Use the <strong>No auto assignment</strong> method for queues in Copilot Service admin center when you want routed conversations to remain unassigned after they enter a queue. Instead of being assigned automatically, conversations stay in the queue until a service representative picks them up from their Inbox or a supervisor assigns them manually.</p>\n<p>This assignment method supports a pick-based work distribution model, giving supervisors and service representatives greater control over how work is handled. Unlike the push-based model used by other out-of-the-box assignment methods, which automatically assign conversations based on representative availability and capacity, the no auto assignment method allows teams to review incoming work and decide who should handle it. This approach is well suited for organizations that prefer manual oversight, specialized work selection, or supervisor-managed assignments.</p>\n<p>Business Value:</p>\n<p>Improve operational control and consistency by enabling service representative-led work distribution. Conversations remain available in the queue until manually assigned by supervisors or picked by representatives, helping teams handle specialized, regulated, or sensitive interactions effectively.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>",
+      "description": "<p>Use the <strong>No auto assignment</strong> method for queues in Copilot Service admin center when you want routed conversations to remain unassigned after they enter a queue. Instead of being assigned automatically, conversations stay in the queue until a service representative picks them up from their Inbox or a supervisor assigns them manually.</p>\n<p>This assignment method supports a pick-based work distribution model, giving supervisors and service representatives greater control over how work is handled. Unlike the push-based model used by other out-of-the-box assignment methods, which automatically assign conversations based on representative availability and capacity, the no auto assignment method allows teams to review incoming work and decide who should handle it. This approach is well suited for organizations that prefer manual oversight, specialized work selection, or supervisor-managed assignments.</p>\n<p>Business Value:</p>\n<p>Improve operational control and consistency by enabling service representative-led work distribution. Conversations remain available in the queue until manually assigned by supervisors or picked by representatives, helping teams handle specialized, regulated, or sensitive interactions effectively.</p>\n<p>Enabled for:</p>\n<p>Enabled by admins/makers/marketers for end users</p>\n<h2>Availability</h2>\n<table>\n<thead>\n<tr>\n<th>Field</th>\n<th>Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Release Channel</td>\n<td>Not applicable</td>\n</tr>\n<tr>\n<td>Version</td>\n<td>Generally Available</td>\n</tr>\n<tr>\n<td>Applies to</td>\n<td>Model-driven apps</td>\n</tr>\n<tr>\n<td>Feature Scope</td>\n<td>Admins or makers</td>\n</tr>\n</tbody>\n</table>",
       "created": "2026-10-16T19:09:41",
-      "modified": "2026-10-16T19:09:41",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
         "Dynamics 365 Contact Center",
         "General Availability"
       ],
-      "descHash": "954d8fb95634efe3"
+      "descHash": "c0f0907f387d7c5d"
     },
     {
       "id": "576831",
@@ -2717,14 +2713,13 @@
     },
     {
       "id": "571637",
-      "title": "Microsoft Copilot (Microsoft 365): Copilot Cowork for Government Clouds",
-      "status": "In development",
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Cowork for GCC",
+      "status": "Launched",
       "description": "<p>Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.</p>",
       "created": "2026-09-18T22:00:04",
-      "modified": "2026-09-18T22:00:04",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "GCC",
-        "GCC High",
         "Android",
         "Desktop",
         "iOS",
@@ -3265,22 +3260,6 @@
         "General Availability"
       ],
       "descHash": "1590aa4b9f19cab3"
-    },
-    {
-      "id": "569364",
-      "title": "Microsoft Purview: eDiscovery- Select user-owned SharePoint embedded container as a data source",
-      "status": "Cancelled",
-      "description": "<p>eDiscovery users will be able to view and select SharePoint Embedded content containers owned or created by a selected person. These containers store content from apps such as Microsoft Loop, Copilot Pages, and Copilot Notebooks. Updated December 4, 2026: We are removing this item at this time. We apologize for any inconvenience.</p>",
-      "created": "2026-08-17T22:52:47",
-      "modified": "2026-12-04T23:15:24",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Purview",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "373f934252f788c8"
     },
     {
       "id": "569215",
@@ -3919,23 +3898,6 @@
       "descHash": "1f51a9cf83a77840"
     },
     {
-      "id": "566997",
-      "title": "Microsoft Copilot Studio: Block the use of maker-provided credentials for authentication",
-      "status": "Cancelled",
-      "description": "<p>By blocking the use of maker's credentials by AI agents, admins can increase the security and compliance of agents in their organizations:</p>\n<ul>\n<li>Prevent unauthorized access to sensitive systems or data that the maker's credentials might have access to.</li>\n<li>Help organizations comply with data protection regulations (such as GDPR or HIPAA) by ensuring only authorized identities are used for data access.</li>\n<li>Enable IT and security teams to enforce organizational policies around identity and access management.</li>\n<li>Increase trust among stakeholders and IT departments, making it easier to adopt AI agents at scale.</li>\n<li>This item is no longer accurate and is being removed from the roadmap.  We apologize for the inconvienence.</li>\n</ul>",
-      "created": "2026-07-02T23:12:48",
-      "modified": "2026-12-07T19:23:51",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "Microsoft Copilot Studio",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "eab8379e13ea11d4"
-    },
-    {
       "id": "566998",
       "title": "Microsoft Copilot Studio: Invoke agents as workflow steps with the agent node",
       "status": "Launched",
@@ -3951,23 +3913,6 @@
         "Preview"
       ],
       "descHash": "1f1be66f4ea449df"
-    },
-    {
-      "id": "566873",
-      "title": "Microsoft Copilot Studio: Enforce safe sharing by detecting credential oversharing",
-      "status": "Cancelled",
-      "description": "<p>This feature helps organizations reduce security risk by preventing agents and flows from being shared when they rely on unsafe identities, such as maker credentials. By detecting identity oversharing early and enforcing safe‑sharing policies at publish and share time, customers can avoid identity leakage, privilege escalation, and unintended access - while still allowing makers to build and iterate safely within approved guardrails.</p>\n<p>This item is no longer accurate and is being removed from the roadmap.  We apologize for the inconvienence.</p>",
-      "created": "2026-07-01T23:03:18",
-      "modified": "2026-12-07T19:23:51",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "Microsoft Copilot Studio",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "c59f718d65257f3d"
     },
     {
       "id": "566864",
@@ -4140,10 +4085,10 @@
     {
       "id": "566322",
       "title": "OneNote: Multimodal capture in Copilot Notebooks (Windows)",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured notes with key insights, decisions, and action items, in a Copilot Notebook of your choice</p>",
       "created": "2026-06-18T23:00:06",
-      "modified": "2026-12-08T00:18:46",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -4961,10 +4906,10 @@
     {
       "id": "560538",
       "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem</p>",
       "created": "2026-04-21T23:00:01",
-      "modified": "2026-10-20T23:00:34",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -5245,14 +5190,14 @@
       "status": "In development",
       "description": "<p>Teams will store AI-generated meeting memory files for meetings where Intelligent Recap was turned on, allowing Copilot (and Facilitator) to retain key insights from meetings beyond transcript retention periods and when a transcript was not saved. This enables Copilot to continue answering questions about past meetings even after the transcript expires or the meeting is over. Admins can also configure how long this AI-generated meeting memory file is stored.</p>",
       "created": "2026-04-08T23:00:03",
-      "modified": "2026-11-03T00:14:11",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
         "Microsoft Teams",
         "Microsoft Copilot (Microsoft 365)",
         "General Availability",
-        "Targeted Release"
+        "Preview"
       ],
       "descHash": "002cbaab1a8169c0"
     },
@@ -5803,23 +5748,6 @@
       "descHash": "d653cff7dec398f6"
     },
     {
-      "id": "557980",
-      "title": "Microsoft Viva: Viva Pulse - Capture targeted Copilot sentiment from power and novice users",
-      "status": "Cancelled",
-      "description": "<p>Enable change leaders to quickly identify and auto-populate Microsoft 365 Copilot power users and novice users based on organizational attributes and aggregated Copilot usage data. Automatic audience targeting in Viva Pulse will empower change leaders to capture sentiment on Copilot use cases, verbatims, and learnings with insights into whether specific audiences need more training or whether certain pockets of the organization would benefit from receiving upgraded Copilot licenses. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-      "created": "2026-02-26T23:45:10",
-      "modified": "2026-12-04T23:13:42",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Teams and Surface Devices",
-        "Web",
-        "Microsoft Viva",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "a5acaf3a5dbc0bce"
-    },
-    {
       "id": "557979",
       "title": "Microsoft Viva: Viva Pulse - Measure Copilot sentiment to change manage and scale Copilot adoption",
       "status": "In development",
@@ -5908,7 +5836,7 @@
       "status": "In development",
       "description": "<p>When users open links from Outlook, Microsoft Edge can automatically open the Copilot side pane to provide contextual insights and actionable suggestion chips based on email and destination content - such as highlighting key points, and recommending next actions - without disrupting the browsing flow. This experience helps users quickly understand content, take action with fewer steps, and get more value from Copilot while extending productive browsing time in Edge. Admins can control availability to this feature using the M365LinksAutoOpenCopilotEnabled policy.</p>",
       "created": "2026-02-25T00:15:23",
-      "modified": "2026-10-16T22:00:35",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -7409,22 +7337,6 @@
         "Preview"
       ],
       "descHash": "239b6410a5a833b9"
-    },
-    {
-      "id": "537284",
-      "title": "Microsoft Edge: Adding contextual nudges to the Microsoft 365 Copilot Chat icon",
-      "status": "Cancelled",
-      "description": "<p>Edge for Business will soon help users quickly take contextual action on their open pages using contextual nudges attached to the Copilot icon in the toolbar. Note: We have made the decision to cancel this planned release. We apologize for any inconvenience this may cause.</p>",
-      "created": "2025-12-16T00:15:28",
-      "modified": "2026-12-08T00:17:32",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Edge",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "0e53cd990da49b8a"
     },
     {
       "id": "537281",
@@ -9097,10 +9009,10 @@
     {
       "id": "500872",
       "title": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard ",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>This enables users to export row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis.</p>",
       "created": "2025-10-16T23:15:52",
-      "modified": "2026-10-15T22:47:30",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -9433,10 +9345,10 @@
     {
       "id": "503955",
       "title": "Microsoft Copilot (Microsoft 365): Updates to Memory and Personalization in Microsoft 365 Copilot",
-      "status": "Rolling out",
-      "description": "Copilot now uses chat history to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.",
+      "status": "Launched",
+      "description": "<p>Copilot now uses chat history to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
       "created": "2025-09-23T23:15:02",
-      "modified": "2026-09-01T23:00:02",
+      "modified": "2026-12-09T00:12:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
