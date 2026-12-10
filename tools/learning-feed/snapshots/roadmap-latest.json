@@ -1,7 +1,40 @@
 {
-  "runAt": "2026-12-09T12:18:26.211Z",
+  "runAt": "2026-12-10T12:19:11.163Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583106",
+      "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+      "status": "In development",
+      "description": "<p>When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.</p>",
+      "created": "2026-12-10T00:09:47",
+      "modified": "2026-12-10T00:09:47",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "9152809c37870f97"
+    },
+    {
+      "id": "582978",
+      "title": "Microsoft Edge: Skills Recorder",
+      "status": "In development",
+      "description": "<p>Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.</p>",
+      "created": "2026-12-10T00:09:47",
+      "modified": "2026-12-10T00:09:47",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "6bec0fb515d20715"
+    },
     {
       "id": "581796",
       "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
@@ -1379,7 +1412,7 @@
       "status": "In development",
       "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
       "created": "2026-10-22T22:58:40",
-      "modified": "2026-12-09T00:12:07",
+      "modified": "2026-12-10T00:09:47",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -2663,10 +2696,10 @@
     {
       "id": "569018",
       "title": "PowerPoint: Skills in Brand Kit",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>Upload skill (.md file) in Brand Kit and use within PPT Copilot</p>",
       "created": "2026-09-23T22:59:12",
-      "modified": "2026-09-23T22:59:12",
+      "modified": "2026-12-10T00:09:47",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -7895,22 +7928,6 @@
       "descHash": "36a3a243b1df256a"
     },
     {
-      "id": "505437",
-      "title": "Microsoft Copilot (Microsoft 365): Ticket Status updates more frequently in ServiceNow Tickets Copilot Connector",
-      "status": "Launched",
-      "description": "ServiceNow Tickets Copilot connector did not use to correctly update the ticket status because of not ingesting inactive tickets. But now, the connector updates the change in ticket status more frequently. Additionally, users can now edit the data query filter to include inactive tickets even for existing connections. By default, copilot connectors now ingest both active & inactive tickets to ensure better quality responses in Copilot connectors.",
-      "created": "2025-11-14T01:15:08",
-      "modified": "2026-02-10T00:15:36",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "9c81115a18879abf"
-    },
-    {
       "id": "527839",
       "title": "Microsoft Copilot (Microsoft 365): Use Copilot with OneDrive files in Finder",
       "status": "Launched",
@@ -8021,22 +8038,6 @@
         "General Availability"
       ],
       "descHash": "122c9cdb93fb4a86"
-    },
-    {
-      "id": "523212",
-      "title": "Microsoft Purview compliance portal: Purview in Microsoft Admin Center",
-      "status": "Launched",
-      "description": "AI and IT admins in Microsoft Admin Center can 1) gain visibility around oversharing risks and drive remediations 2) Understand how much of sensitive copilot interactions are protected and turn on Purview DLP for M365 Copilot right from there. Enables secure adoption of Copilot.",
-      "created": "2025-11-04T00:00:10",
-      "modified": "2026-02-10T00:15:36",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Purview",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "41ad0afe7cd96810"
     },
     {
       "id": "519570",
