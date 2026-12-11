@@ -1,7 +1,73 @@
 {
-  "runAt": "2026-12-10T12:19:11.163Z",
+  "runAt": "2026-12-11T12:17:47.000Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "582070",
+      "title": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
+      "status": "In development",
+      "description": "<p>Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language – such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" – and Copilot opens the right pages, applies filters, and summarizes key insights.</p>\n<p>This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions.</p>\n<p>Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers – cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data.</p>\n<p>The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release.</p>",
+      "created": "2026-12-11T00:03:54",
+      "modified": "2026-12-11T00:03:54",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Finance and Operations cross-app",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "49a88d47552ca7e8"
+    },
+    {
+      "id": "583087",
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "status": "In development",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "created": "2026-12-11T00:03:07",
+      "modified": "2026-12-11T00:03:07",
+      "tags": [
+        "GCC High",
+        "Web",
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "54535c3a1c31854f"
+    },
+    {
+      "id": "583086",
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "status": "In development",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "created": "2026-12-11T00:03:07",
+      "modified": "2026-12-11T00:03:07",
+      "tags": [
+        "GCC",
+        "Web",
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "54535c3a1c31854f"
+    },
+    {
+      "id": "583107",
+      "title": "Microsoft Copilot (Microsoft 365): Copilotforce -  Salesforce Plugin launched in Microsoft 365 Copilot",
+      "status": "In development",
+      "description": "<p>Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences.</p>",
+      "created": "2026-12-11T00:02:46",
+      "modified": "2026-12-11T00:02:46",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "a4ae8bf5be78f4cb"
+    },
     {
       "id": "583106",
       "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
@@ -1080,10 +1146,10 @@
     {
       "id": "577841",
       "title": "Microsoft Copilot (Microsoft 365): Copilot app mode handoffs",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after they send a prompt in Chat, with an explanation of the better-fit mode and an option for the user to switch to the suggested mode. Their chat conversation will be attached to the prompt in the new mode to maintain context.</p>",
       "created": "2026-10-27T23:05:02",
-      "modified": "2026-12-08T00:18:46",
+      "modified": "2026-12-11T00:05:10",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -2110,10 +2176,10 @@
     {
       "id": "575287",
       "title": "Microsoft Purview: Data Loss Prevention-Admin Units Support for Copilot & Cowork DLP",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>Microsoft Purview Data Loss Prevention is extending Administrative Units support to Microsoft 365 Copilot, Copilot Chat, and Cowork. This enables organizations to delegate management of supported Copilot DLP policies to administrators within their assigned Administrative Units, supporting regional, departmental, and regulatory boundaries without granting tenant-wide policy-management permissions. Existing tenant-wide policies continue to apply, and configuration is optional for organizations choosing to use Administrative Unit (AU)-scoped management.</p>",
       "created": "2026-10-13T23:01:05",
-      "modified": "2026-10-13T23:01:05",
+      "modified": "2026-12-11T00:05:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -2249,10 +2315,10 @@
     {
       "id": "574106",
       "title": "SharePoint: AI input widget and content preview in Copilot",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>With this new capability, users of Copilot in SharePoint will be able to view saved and unsaved preview content side by side with chat.  Users will also be able to interact with created HTML forms and confirm responses to send to chat.</p>",
       "created": "2026-10-08T23:04:12",
-      "modified": "2026-10-08T23:04:12",
+      "modified": "2026-12-11T00:06:08",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3734,10 +3800,10 @@
     {
       "id": "567669",
       "title": "SharePoint: Enterprise store plugins in Copilot in SharePoint",
-      "status": "In development",
-      "description": "Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all governed by your M365 admin.\n\nFor example, your organization can publish a company-wide accessibility plugin once and have it work consistently across all agentic products, including Copilot in SharePoint, so everyone gets the same accessible experience wherever they work.\n\n",
+      "status": "Launched",
+      "description": "<p>Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all governed by your M365 admin.</p>\n<p>For example, your organization can publish a company-wide accessibility plugin once and have it work consistently across all agentic products, including Copilot in SharePoint, so everyone gets the same accessible experience wherever they work.</p>",
       "created": "2026-07-14T22:41:38",
-      "modified": "2026-07-14T22:41:38",
+      "modified": "2026-12-11T00:12:13",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -3750,10 +3816,10 @@
     {
       "id": "567668",
       "title": "SharePoint: Personal Skills in Copilot in SharePoint",
-      "status": "In development",
-      "description": "Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive—so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive.",
+      "status": "Launched",
+      "description": "<p>Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive—so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive.</p>",
       "created": "2026-07-14T22:41:38",
-      "modified": "2026-07-14T22:41:38",
+      "modified": "2026-12-11T00:12:21",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -5253,10 +5319,10 @@
     {
       "id": "559106",
       "title": "Microsoft Purview: Data Loss Prevention - DLP Policy Change Insights with Security Copilot",
-      "status": "In development",
-      "description": "Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators.",
+      "status": "Cancelled",
+      "description": "<p>Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "created": "2026-03-31T23:15:47",
-      "modified": "2026-07-28T22:43:45",
+      "modified": "2026-12-11T00:13:55",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -5264,7 +5330,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "b4280cf56f78a297"
+      "descHash": "086ae0c19d287c26"
     },
     {
       "id": "559480",
@@ -6943,9 +7009,9 @@
       "id": "551195",
       "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
       "status": "In development",
-      "description": "Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.",
+      "description": "<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
       "created": "2026-01-27T00:01:00",
-      "modified": "2026-06-22T23:00:47",
+      "modified": "2026-12-11T00:14:16",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -7629,21 +7695,6 @@
       "descHash": "704bc0c15ade6bf3"
     },
     {
-      "id": "515163",
-      "title": "Microsoft Copilot (Microsoft 365): Microsoft Copilot (Microsoft 365): Query Bitbucket Pull Requests with Copilot Connectors",
-      "status": "Launched",
-      "description": "Customers can now connect Microsoft 365 Copilot to Bitbucket with Copilot connectors to query knowledge base content and pull requests.",
-      "created": "2025-11-25T00:15:23",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "9ea2f3dac327b59c"
-    },
-    {
       "id": "533043",
       "title": "Microsoft Copilot (Microsoft 365): Updated UI for Copilot Chat entry point in Word, Excel and PowerPoint apps",
       "status": "Launched",
@@ -7926,25 +7977,6 @@
         "General Availability"
       ],
       "descHash": "36a3a243b1df256a"
-    },
-    {
-      "id": "527839",
-      "title": "Microsoft Copilot (Microsoft 365): Use Copilot with OneDrive files in Finder",
-      "status": "Launched",
-      "description": "We’re bringing the power of Microsoft 365 Copilot directly into your daily file management experience in macOS. With this update, users can interact with Copilot in Finder to ask questions about their OneDrive files.\n",
-      "created": "2025-11-12T00:30:39",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "GCC",
-        "GCC High",
-        "DoD",
-        "Mac",
-        "OneDrive",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "d098b028e4d381bc"
     },
     {
       "id": "527835",
@@ -8380,21 +8412,6 @@
       "descHash": "27e59d98d9e63cb8"
     },
     {
-      "id": "515166",
-      "title": "Microsoft Copilot (Microsoft 365): Query Miro Visuals with Microsoft 365 Copilot Connectors",
-      "status": "Launched",
-      "description": "Customers can now connect Microsoft 365 Copilot to Miro with Copilot connectors to query visual boards and diagrams.",
-      "created": "2025-10-24T22:00:49",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "0a86e3600105ea9f"
-    },
-    {
       "id": "515165",
       "title": "Microsoft Copilot (Microsoft 365): Query Coda Docs and Wikis with Copilot Connectors",
       "status": "Launched",
@@ -8423,21 +8440,6 @@
         "General Availability"
       ],
       "descHash": "db39330c225ebd04"
-    },
-    {
-      "id": "515162",
-      "title": "Microsoft Copilot (Microsoft 365): Query GitLab Merge Requests and Content with Copilot",
-      "status": "Launched",
-      "description": "Customers can now connect Microsoft 365 Copilot to GitLab with Copilot connectors to query knowledge base content and merge requests",
-      "created": "2025-10-24T22:00:49",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "3d934639c1be6601"
     },
     {
       "id": "513284",
@@ -8498,21 +8500,6 @@
         "General Availability"
       ],
       "descHash": "81f6267fcb90efba"
-    },
-    {
-      "id": "515178",
-      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Shortcut to manage agile development workflows with Copilot Connector",
-      "status": "Launched",
-      "description": "Customers can connect M365 Copilot with Shortcut to manage agile development workflows with Copilot Connector.",
-      "created": "2025-10-23T23:00:40",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "bf3240058382d318"
     },
     {
       "id": "515177",
@@ -8588,21 +8575,6 @@
         "General Availability"
       ],
       "descHash": "77cf867353ce199d"
-    },
-    {
-      "id": "515159",
-      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with Aha! to manage product features and customer ideas with Copilot Connector ",
-      "status": "Launched",
-      "description": "Customers can connect M365 Copilot with Aha! to manage product features and customer ideas with Copilot Connector.",
-      "created": "2025-10-23T23:00:40",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "200109933f0c387f"
     },
     {
       "id": "515158",
@@ -10210,27 +10182,6 @@
       "descHash": "a8b82305f21dcde5"
     },
     {
-      "id": "498320",
-      "title": "Microsoft Copilot (Microsoft 365): Summarize email with Copilot chat in Outlook",
-      "status": "Launched",
-      "description": "Users without a Microsoft 365 Copilot license can now easily summarize emails in a single click, using Copilot chat. Users must have access to Copilot chat and pinning enabled to utilize. This change is coming to both Classic and New Outlook for Windows #newoutlookforwindows",
-      "created": "2025-07-16T23:00:54",
-      "modified": "2026-02-11T00:15:04",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web",
-        "Outlook",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Targeted Release"
-      ],
-      "descHash": "ab17a7287d60213f"
-    },
-    {
       "id": "498319",
       "title": "Outlook: Immersive Search",
       "status": "Rolling out",
@@ -11760,22 +11711,6 @@
         "General Availability"
       ],
       "descHash": "af35b129770284e2"
-    },
-    {
-      "id": "396287",
-      "title": "Microsoft Viva: Copilot assisted goal authoring with Context IQ grounding",
-      "status": "Cancelled",
-      "description": "<p>When generating goals, users will be able to add more than one file from context IQ suggestions as references in their prompts to Copilot.</p>",
-      "created": "2024-05-08T23:45:39",
-      "modified": "2026-12-04T23:11:46",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Viva",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "cd8df2e01cfdf755"
     }
   ]
 }

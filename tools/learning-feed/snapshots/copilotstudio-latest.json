@@ -1,8 +1,38 @@
 {
-  "runAt": "2026-12-10T12:17:02.229Z",
+  "runAt": "2026-12-11T12:16:10.217Z",
   "feed": "copilotstudio",
   "windowStart": "2026-07-01",
   "pages": [
+    {
+      "id": "microsoft-copilot-studio-agents-experience-analytics-agent-evaluation-overview",
+      "tier": 1,
+      "title": "Choose evaluation methods (Microsoft Copilot harness, preview)",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-overview",
+      "why": "Defines preview evaluation methods, scoring and test-set restrictions for Microsoft Copilot harness agents, distinct from standard-harness evaluation.",
+      "ok": true,
+      "discovered": false,
+      "isNew": false,
+      "msDate": "2026-12-10T00:00:00Z",
+      "gitCommit": "c64cbd2554c468e099355d18802880a57bd71b14",
+      "wordCount": "2014",
+      "bodyHash": "6278a5f5561163c9",
+      "bodyLen": 14399,
+      "sections": [
+        "Add a test method to a test set",
+        "Supported test methods",
+        "General quality",
+        "Content safety",
+        "Compare meaning",
+        "Capability use",
+        "Keyword match",
+        "Text similarity",
+        "Exact match",
+        "Classification",
+        "Use AI-generated classification test method suggestions",
+        "Related information"
+      ],
+      "inWindow": true
+    },
     {
       "id": "microsoft-copilot-studio-agents-experience-data-location-customer-conversation",
       "tier": 2,
@@ -705,35 +735,6 @@
       "inWindow": true
     },
     {
-      "id": "microsoft-copilot-studio-agents-experience-analytics-agent-evaluation-overview",
-      "tier": 3,
-      "title": "Analytics Agent Evaluation Overview",
-      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/analytics-agent-evaluation-overview",
-      "why": "Auto-discovered from the documentation tree for this product area.",
-      "ok": true,
-      "discovered": true,
-      "isNew": true,
-      "msDate": "2026-12-04T00:00:00Z",
-      "gitCommit": "afce70878e8d1ab176cdf6c1b77825b7dcd363f2",
-      "wordCount": "1843",
-      "bodyHash": "dfd48f480ea288e4",
-      "bodyLen": 13269,
-      "sections": [
-        "Add a test method to a test set",
-        "Supported test methods",
-        "General quality",
-        "Content safety",
-        "Compare meaning",
-        "Capability use",
-        "Keyword match",
-        "Text similarity",
-        "Exact match",
-        "Classification",
-        "Related information"
-      ],
-      "inWindow": true
-    },
-    {
       "id": "microsoft-copilot-studio-agents-experience-analytics-agent-evaluation-results",
       "tier": 3,
       "title": "Analytics Agent Evaluation Results",
@@ -924,11 +925,11 @@
       "ok": true,
       "discovered": true,
       "isNew": false,
-      "msDate": "2026-12-08T00:00:00Z",
-      "gitCommit": "afce70878e8d1ab176cdf6c1b77825b7dcd363f2",
-      "wordCount": "2153",
-      "bodyHash": "d3f6da4b873ce2cd",
-      "bodyLen": 14465,
+      "msDate": "2026-12-10T00:00:00Z",
+      "gitCommit": "c64cbd2554c468e099355d18802880a57bd71b14",
+      "wordCount": "2281",
+      "bodyHash": "2f7f0aa9258f0483",
+      "bodyLen": 15309,
       "sections": [
         "Add a test method to a test set",
         "Answer quality",
@@ -938,7 +939,8 @@
         "Keyword match",
         "Text match",
         "Exact match",
-        "Custom"
+        "Custom",
+        "Use AI-generated custom test method suggestions"
       ],
       "inWindow": true
     },
