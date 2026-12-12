@@ -1,7 +1,23 @@
 {
-  "runAt": "2026-12-11T12:17:47.000Z",
+  "runAt": "2026-12-12T12:17:48.673Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "580459",
+      "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+      "status": "In development",
+      "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.</p>",
+      "created": "2026-12-11T23:02:19",
+      "modified": "2026-12-11T23:02:19",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Purview",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "b45e0256ac497acc"
+    },
     {
       "id": "582070",
       "title": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
@@ -1311,7 +1327,7 @@
       "status": "In development",
       "description": "<p>The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web templates, content snippets, basic and multistep forms, lists, table permissions, web roles, and site settings, then upload changes back to their environment using the Power Platform CLI.</p>",
       "created": "2026-10-23T21:59:27",
-      "modified": "2026-10-23T21:59:27",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Developer",
@@ -1478,7 +1494,7 @@
       "status": "In development",
       "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
       "created": "2026-10-22T22:58:40",
-      "modified": "2026-12-10T00:09:47",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -3347,7 +3363,7 @@
       "status": "In development",
       "description": "<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>",
       "created": "2026-08-18T23:05:00",
-      "modified": "2026-11-11T00:52:46",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "GCC",
         "GCC High",
@@ -4347,10 +4363,10 @@
     {
       "id": "564609",
       "title": "Outlook: All Accounts view (Unified Inbox) brings your email into a single inbox view",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>The All-Accounts view, also known as Unified Inbox, lets you see emails from multiple accounts in a single inbox view in the new Outlook for Windows, without merging your mailboxes.   Each account's inbox stays separate; the view brings them together so you can triage in one place.  Users can read, delete, move, archive, and mark messages across accounts without switching between mailboxes.   The experience integrates with Copilot for AI-assisted email workflows and supports Immersive Search for finding messages across your primary account.   Advanced scenarios such as cross-account search and shared mailbox support will follow in later releases.</p>",
       "created": "2026-05-27T23:15:50",
-      "modified": "2026-10-29T23:01:00",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -5005,10 +5021,10 @@
     {
       "id": "560538",
       "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-      "status": "Rolling out",
-      "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem</p>",
+      "status": "Cancelled",
+      "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
       "created": "2026-04-21T23:00:01",
-      "modified": "2026-12-09T00:12:07",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -5017,7 +5033,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "1bfd60fcc27e993b"
+      "descHash": "1983d267f183b5ab"
     },
     {
       "id": "560537",
@@ -7107,22 +7123,6 @@
       "descHash": "871bfd03463f7c2f"
     },
     {
-      "id": "548643",
-      "title": "Microsoft Copilot (Microsoft 365): People Skills - Expanded AI inferencing for E3/E5 users ",
-      "status": "Launched",
-      "description": "People Skills is expanding AI powered skill inferencing to include Microsoft 365 E3 and E5 licensed users. Previously, AI powered skill inferencing was available only to Microsoft 365 Copilot and Microsoft Viva licensed users. With this update, admins will have the option to turn on AI powered skill inferencing for Microsoft 365 E3 / E5 licensed users directly in the Microsoft 365 admin center. AI powered skill inferencing uses AI to automatically identify and update skills on users’ Microsoft 365 profiles based on their work activity from the Microsoft Graph. This control will be available to tenants with Copilot licenses.\n",
-      "created": "2026-01-16T00:31:01",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Desktop",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "f9b1a1c9876a64af"
-    },
-    {
       "id": "548520",
       "title": "Microsoft Copilot (Microsoft 365): Copilot can edit your document in PowerPoint",
       "status": "Launched",
@@ -7346,24 +7346,6 @@
         "General Availability"
       ],
       "descHash": "b3c63b41853ce7f0"
-    },
-    {
-      "id": "543242",
-      "title": "Microsoft Copilot (Microsoft 365): [Copilot Chat] Agent Mode in Excel",
-      "status": "Launched",
-      "description": "Available for Microsoft 365 subscribers without a Microsoft 365 Copilot license. Agent Mode is releasing to Copilot in Excel for the web, Windows and Mac, enabling users to build and edit workbooks with Copilot using multi-step workflows. When you're updating budgets, creating financial models, or analyzing data, Agent Mode uses Excel's most powerful tools like tables, charts, PivotTables, and formulas to help you get the job done.",
-      "created": "2025-12-19T00:15:46",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Desktop",
-        "Mac",
-        "Web",
-        "Excel",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "b26c2d74e1de15c1"
     },
     {
       "id": "523223",
@@ -8008,22 +7990,6 @@
         "General Availability"
       ],
       "descHash": "a9634a56e665c990"
-    },
-    {
-      "id": "505438",
-      "title": "Microsoft Copilot (Microsoft 365): Edit capability for selecting permission reading option for existing ServiceNow Knowledge & Catalog Connections",
-      "status": "Launched",
-      "description": "Earlier admins had to create new connections to adopt to the hierarchical permissions for ServiceNow Knowledge & Catalog Copilot Connectors as the edit capability was missing. Now, admins can easily edit their existing connections to switch between the permission handling option i.e. Simple vs Advanced to quickly adopt to the hierarchical permission feature.",
-      "created": "2025-11-07T00:30:39",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "563cd4a681f4bb7a"
     },
     {
       "id": "515144",
@@ -9172,21 +9138,6 @@
       "descHash": "e728a00d6d02877d"
     },
     {
-      "id": "506847",
-      "title": "Microsoft Copilot (Microsoft 365): New Create module with Word, Excel and PPT templates",
-      "status": "Launched",
-      "description": "New Create module within M365 Copilot App to access Word, Excel and PPT templates.",
-      "created": "2025-10-02T23:15:34",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "GCC High",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "ecf6915012a52eaa"
-    },
-    {
       "id": "496655",
       "title": "Microsoft Viva: Satisfaction Rate Metric for Microsoft 365 Copilot in Copilot Dashboard",
       "status": "Launched",
@@ -9206,10 +9157,10 @@
     {
       "id": "506749",
       "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
-      "status": "In development",
-      "description": "<p>Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem</p>",
+      "status": "Cancelled",
+      "description": "<p>Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
       "created": "2025-10-01T23:01:01",
-      "modified": "2026-10-05T23:03:05",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -9218,7 +9169,7 @@
         "General Availability",
         "Preview"
       ],
-      "descHash": "fefb7205ef0db7ec"
+      "descHash": "930cfeb580623e21"
     },
     {
       "id": "502537",
@@ -9517,9 +9468,9 @@
       "id": "501201",
       "title": "Microsoft Teams: Enhanced Copilot chat summary",
       "status": "In development",
-      "description": "Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.",
+      "description": "<p>Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.</p>",
       "created": "2025-09-10T23:15:44",
-      "modified": "2026-08-18T23:05:00",
+      "modified": "2026-12-11T23:02:19",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -9529,8 +9480,7 @@
         "Web",
         "Microsoft Teams",
         "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "descHash": "63b2f5787ab89f16"
     },
@@ -10336,21 +10286,6 @@
       "descHash": "9c46e4d90ecd560c"
     },
     {
-      "id": "429645",
-      "title": "Microsoft Copilot (Microsoft 365): Teams Channels in Context IQ",
-      "status": "Launched",
-      "description": "Users will be able to search for and select Teams Channels in the Context IQ menu to help ground their prompts when using Copilot Chat.",
-      "created": "2025-07-02T23:15:48",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "e0ce0f3f831b51bc"
-    },
-    {
       "id": "422308",
       "title": "Microsoft Copilot (Microsoft 365): Lists in Context IQ",
       "status": "Launched",
@@ -10412,22 +10347,6 @@
         "General Availability"
       ],
       "descHash": "dfa3ec68c53f9726"
-    },
-    {
-      "id": "497161",
-      "title": "Microsoft Copilot (Microsoft 365): Increased efficiency with auto-generated Copilot Pages",
-      "status": "Launched",
-      "description": "Copilot Chat can automatically create and open a Page side-by-side when it detects a relevant scenario, enabling instant editing, steering, and sharing.",
-      "created": "2025-06-24T23:15:51",
-      "modified": "2026-02-12T00:15:53",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft 365 app",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability"
-      ],
-      "descHash": "73ebac978af37319"
     },
     {
       "id": "494830",
