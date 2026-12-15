@@ -1,7 +1,57 @@
 {
-  "runAt": "2026-12-14T12:18:25.547Z",
+  "runAt": "2026-12-15T12:18:21.661Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583088",
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "status": "In development",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi‑turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "tags": [
+        "DoD",
+        "Web",
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "54535c3a1c31854f"
+    },
+    {
+      "id": "582729",
+      "title": "Microsoft Copilot (Microsoft 365): Choose the AI model and reasoning effort in SharePoint and OneDrive",
+      "status": "In development",
+      "description": "<p>Users whose organization has enabled Copilot Credits can choose which AI model Copilot in SharePoint and OneDrive uses, and set how much reasoning effort it applies, from Light to Max. Auto remains the default and is included with Microsoft 365 Copilot; choosing a specific model uses Copilot Credits for that chat. Admins control which model providers are available in their organization.</p>",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "OneDrive",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "d8708833e64a91b5"
+    },
+    {
+      "id": "579900",
+      "title": "Microsoft Copilot (Microsoft 365): Create and Update CRM records from Sales Agent",
+      "status": "In development",
+      "description": "<p>Sellers can keep CRM up to date while working in Sales Agent. Using natural-language requests, they can create new CRM records, update existing information, and delete records that are no longer needed, without switching away from the conversation to maintain data in a separate application. This helps sellers capture new information and reflect changes as their customer relationships and deals progress.</p>\n<p>Public preview is planned for mid-December 2026 for Dynamics 365 Sales customers. Record creation, updates, and deletion are off by default and must be explicitly enabled by an administrator for the environment. Actions respect the seller's existing CRM permissions.</p>",
+      "created": "2026-12-15T00:07:57",
+      "modified": "2026-12-15T00:07:57",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "a759f56d2e6e21d5"
+    },
     {
       "id": "580459",
       "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
@@ -842,12 +892,13 @@
     {
       "id": "577548",
       "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
-      "status": "Launched",
+      "status": "In development",
       "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
       "created": "2026-11-17T18:36:41",
-      "modified": "2026-12-09T00:44:05",
+      "modified": "2026-12-14T17:59:32",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
+        "GCC",
         "Web",
         "Microsoft Viva",
         "Microsoft Copilot (Microsoft 365)",
@@ -3010,7 +3061,7 @@
       "status": "In development",
       "description": "<p>Copilot Chat can now better match search results from text that appears inside images embedded in Word and PowerPoint files is user's working files — such as scanned contracts in Word, text from tables, text from images — content that was previously difficult to search and find.</p>",
       "created": "2026-09-10T23:01:27",
-      "modified": "2026-11-17T00:31:56",
+      "modified": "2026-12-15T00:07:57",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -4099,10 +4150,10 @@
     {
       "id": "566701",
       "title": "Microsoft Copilot (Microsoft 365): Edit your document with Copilot in PowerPoint in Government Clouds",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Copilot in PowerPoint helps you create, edit, and refine presentations through natural language—right inside your deck. Start a new presentation or build on an existing one by asking Copilot to generate slides, update content, improve layouts, and polish design, all while preserving your formatting, structure, and branding. Copilot can also connect to your brand kit to apply branded templates, insert brand-approved images, and check for brand compliance. Available to Microsoft 365 Copilot (Premium) users.</p>",
       "created": "2026-06-29T23:02:39",
-      "modified": "2026-10-19T23:15:15",
+      "modified": "2026-12-15T00:07:57",
       "tags": [
         "GCC High",
         "Desktop",
@@ -4596,10 +4647,10 @@
     {
       "id": "561322",
       "title": "Microsoft Copilot (Microsoft 365): Copilot in PowerPoint for Government clouds",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Copilot in PowerPoint lets you create, edit, and refine presentations through natural conversation, directly in your presentation. You can start a new presentation or build on an existing one, asking Copilot to generate slides, update content, improve layouts, and polish design—while preserving formatting, structure, and branding. Copilot uses your files, meetings, emails, and more to help shape content and iterate quickly, and it connects to your brand kit so you can apply branded templates, insert brand approved images, and check for brand compliance. Available to Microsoft 365 Copilot–licensed users.</p>",
       "created": "2026-05-13T23:00:44",
-      "modified": "2026-10-19T23:15:15",
+      "modified": "2026-12-15T00:07:57",
       "tags": [
         "GCC",
         "Desktop",
