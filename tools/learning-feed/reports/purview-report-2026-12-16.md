@@ -1,0 +1,113 @@
+# Purview Copilot Audit Watch - 2026-12-16
+
+Run: 2026-12-16T12:17:53.318Z
+
+**52 change(s) detected.** 52 pages verified, 5 updated within window (since 2026-07-01).
+
+
+## CRITICAL
+
+- **Audit logs for Copilot and AI activities** ([link](https://learn.microsoft.com/en-us/purview/audit-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audited activities (audit log activities catalog)** ([link](https://learn.microsoft.com/en-us/purview/audit-log-activities))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Search the audit log** ([link](https://learn.microsoft.com/en-us/purview/audit-new-search))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Learn about auditing solutions in Microsoft Purview** ([link](https://learn.microsoft.com/en-us/purview/audit-solutions-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Copilot Cowork** ([link](https://learn.microsoft.com/en-us/purview/ai-copilot-cowork))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Copilot Fabric** ([link](https://learn.microsoft.com/en-us/purview/ai-copilot-fabric))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Copilot Studio** ([link](https://learn.microsoft.com/en-us/purview/ai-copilot-studio))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai M365 Copilot** ([link](https://learn.microsoft.com/en-us/purview/ai-m365-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai M365 Copilot Considerations** ([link](https://learn.microsoft.com/en-us/purview/ai-m365-copilot-considerations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Security Copilot** ([link](https://learn.microsoft.com/en-us/purview/ai-security-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Get Started** ([link](https://learn.microsoft.com/en-us/purview/audit-get-started))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Detailed Properties** ([link](https://learn.microsoft.com/en-us/purview/audit-log-detailed-properties))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Enable Disable** ([link](https://learn.microsoft.com/en-us/purview/audit-log-enable-disable))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Encrypted Messages** ([link](https://learn.microsoft.com/en-us/purview/audit-log-encrypted-messages))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Exchange Properties** ([link](https://learn.microsoft.com/en-us/purview/audit-log-exchange-properties))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Export Records** ([link](https://learn.microsoft.com/en-us/purview/audit-log-export-records))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Identify Email Messages** ([link](https://learn.microsoft.com/en-us/purview/audit-log-identify-email-messages))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Identify Mailbox Rules** ([link](https://learn.microsoft.com/en-us/purview/audit-log-identify-mailbox-rules))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Identify Mailboxes** ([link](https://learn.microsoft.com/en-us/purview/audit-log-identify-mailboxes))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Investigate Accounts** ([link](https://learn.microsoft.com/en-us/purview/audit-log-investigate-accounts))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Retention Policies** ([link](https://learn.microsoft.com/en-us/purview/audit-log-retention-policies))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Search Deleted Mailbox Items** ([link](https://learn.microsoft.com/en-us/purview/audit-log-search-deleted-mailbox-items))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Search Email** ([link](https://learn.microsoft.com/en-us/purview/audit-log-search-email))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Search For Mailbox Activities** ([link](https://learn.microsoft.com/en-us/purview/audit-log-search-for-mailbox-activities))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Search Mailbox Rules** ([link](https://learn.microsoft.com/en-us/purview/audit-log-search-mailbox-rules))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Search Script** ([link](https://learn.microsoft.com/en-us/purview/audit-log-search-script))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Log Sharing** ([link](https://learn.microsoft.com/en-us/purview/audit-log-sharing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Mailboxes** ([link](https://learn.microsoft.com/en-us/purview/audit-mailboxes))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Search** ([link](https://learn.microsoft.com/en-us/purview/audit-search))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Supported Services** ([link](https://learn.microsoft.com/en-us/purview/audit-supported-services))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Teams Audit Log Events** ([link](https://learn.microsoft.com/en-us/purview/audit-teams-audit-log-events))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Audit Troubleshooting Scenarios** ([link](https://learn.microsoft.com/en-us/purview/audit-troubleshooting-scenarios))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Communication Compliance Copilot** ([link](https://learn.microsoft.com/en-us/purview/communication-compliance-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Communication Compliance Reports Audits** ([link](https://learn.microsoft.com/en-us/purview/communication-compliance-reports-audits))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Agents Overview** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-agents-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Overview** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Posture Agent Get Started** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-posture-agent-get-started))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Promptbooks** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-promptbooks))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Triage Dlp Agent Get Started** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-triage-dlp-agent-get-started))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Triage Dlp Agent Teams Config** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-triage-dlp-agent-teams-config))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot In Purview Triage Irm Agent Get Started** ([link](https://learn.microsoft.com/en-us/purview/copilot-in-purview-triage-irm-agent-get-started))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Gov Classic Audit Logs Diagnostics** ([link](https://learn.microsoft.com/en-us/purview/data-gov-classic-audit-logs-diagnostics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Security Posture Management Copilot** ([link](https://learn.microsoft.com/en-us/purview/data-security-posture-management-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Dlp Microsoft365 Copilot Location Default Policy** ([link](https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-default-policy))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Dlp Microsoft365 Copilot Location Learn About** ([link](https://learn.microsoft.com/en-us/purview/dlp-microsoft365-copilot-location-learn-about))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Edisc Ref Audit Log** ([link](https://learn.microsoft.com/en-us/purview/edisc-ref-audit-log))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Edisc Search Copilot Data** ([link](https://learn.microsoft.com/en-us/purview/edisc-search-copilot-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ediscovery Search And Delete Copilot Data** ([link](https://learn.microsoft.com/en-us/purview/ediscovery-search-and-delete-copilot-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ediscovery Search For Activities In The Audit Log** ([link](https://learn.microsoft.com/en-us/purview/ediscovery-search-for-activities-in-the-audit-log))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Endpoint Dlp Create Policy Audit Activities** ([link](https://learn.microsoft.com/en-us/purview/endpoint-dlp-create-policy-audit-activities))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Insider Risk Management Audit Log** ([link](https://learn.microsoft.com/en-us/purview/insider-risk-management-audit-log))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Retention Policies Copilot** ([link](https://learn.microsoft.com/en-us/purview/retention-policies-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **

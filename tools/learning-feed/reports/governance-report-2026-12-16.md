@@ -1,0 +1,119 @@
+# Copilot Admin Control & Governance Watch - 2026-12-16
+
+Run: 2026-12-16T12:17:06.155Z
+
+Discovery limitation: both Copilot documentation TOCs returned HTTP 404. Prior discovered URLs were retained for scanning; discovery of new pages in those trees was not verified today.
+
+**54 change(s) detected.** 58 pages verified, 21 updated within window (since 2026-07-01). ⚠ 1 page(s) could not be fetched today; their last known-good snapshot was carried forward (not re-verified).
+
+
+## CRITICAL
+
+- **Discovery setting for AI experiences enabled by usage-based billing** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/discovery-setting-ai-experiences))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft 365 Copilot AI security** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-ai-security))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft Purview data security and compliance for AI** ([link](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Security Posture Management (DSPM) for AI** ([link](https://learn.microsoft.com/en-us/purview/dspm-for-ai))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft Purview considerations for AI** ([link](https://learn.microsoft.com/en-us/purview/ai-microsoft-purview-considerations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Brand Kit Governance Organizational Assets** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/configure-brand-kit-governance-organizational-assets))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Admin Reports** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-admin-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Search Admin Experience** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-search-admin-experience))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Management** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-management))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Security Governance** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-security-governance))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Measurement Reporting** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-controls/copilot-controls-measurement-reporting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Security Microsoft Copilot** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/security-microsoft-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manage Agents Copilot Chat** ([link](https://learn.microsoft.com/copilot/manage-agents-copilot-chat))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Copilot Admin Center** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/configure-copilot-admin-center))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Agent Roles Perms** ([link](https://learn.microsoft.com/microsoft-agent-365/admin/agent-roles-perms))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manage Copilot Agents Integrated Apps** ([link](https://learn.microsoft.com/microsoft-agent-365/admin/manage-copilot-agents-integrated-apps))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Agent Install** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-agent-install))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Agent Store** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-agent-store))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Ai Admin Agent** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-ai-admin-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-tuning-admin-guide))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Discovery Setting Ai Experiences** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/discovery-setting-ai-experiences))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Faq Wordexcelppt Agents** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/faq-wordexcelppt-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **People Skills Manage Ai Restricted Skills** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/people-skills-manage-ai-restricted-skills))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **People Skills Sharing Inferencing Controls** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/people-skills-sharing-inferencing-controls))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Perform Data Subject Requests For Workflows Agents** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/perform-data-subject-requests-for-workflows-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/researcher-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent Computer Use** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/researcher-agent-computer-use))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent Computer Use Faq** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/researcher-agent-computer-use-faq))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Wordexcelppt Agents** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/wordexcelppt-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workflows Environment Workflows Agents** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/workflows-environment-workflows-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workforce Insights Agent** ([link](https://learn.microsoft.com/en-us/copilot/microsoft-365/workforce-insights-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Brand Kit Governance Organizational Assets** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/configure-brand-kit-governance-organizational-assets))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Copilot Admin Center** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/configure-copilot-admin-center))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Admin Reports** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-admin-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Agent Install** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-install))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Agent Store** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-agent-store))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Ai Admin Agent** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-ai-admin-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Management** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-controls/copilot-controls-management))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Measurement Reporting** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-controls/copilot-controls-measurement-reporting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Controls Security Governance** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-controls/copilot-controls-security-governance))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Search Admin Experience** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-search-admin-experience))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Tuning Admin Guide** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/copilot-tuning-admin-guide))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Faq Wordexcelppt Agents** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/faq-wordexcelppt-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **People Skills Manage Ai Restricted Skills** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/people-skills-manage-ai-restricted-skills))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **People Skills Sharing Inferencing Controls** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/people-skills-sharing-inferencing-controls))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Perform Data Subject Requests For Workflows Agents** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/perform-data-subject-requests-for-workflows-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/researcher-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent Computer Use** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/researcher-agent-computer-use))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Researcher Agent Computer Use Faq** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/researcher-agent-computer-use-faq))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Security Microsoft Copilot** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/security-microsoft-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Wordexcelppt Agents** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/wordexcelppt-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workflows Environment Workflows Agents** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/workflows-environment-workflows-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workforce Insights Agent** ([link](https://learn.microsoft.com/en-us/microsoft-365/copilot/workforce-insights-agent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Learning Agent Overview Deployment Steps** ([link](https://learn.microsoft.com/viva/learning/learning-agent-overview-deployment-steps))
+  - Body changed (+58 chars) ** DATE UNCHANGED **

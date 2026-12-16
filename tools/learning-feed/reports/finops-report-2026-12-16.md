@@ -1,0 +1,253 @@
+# FinOps & FOCUS Cost Watch - 2026-12-16
+
+Run: 2026-12-16T12:16:34.563Z
+
+**122 change(s) detected.** 123 pages verified, 1 updated within window (since 2026-07-01), 9 spec releases tracked.
+
+
+## CRITICAL
+
+- **What is FOCUS?** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/what-is-focus))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **FOCUS cost and usage details (dataset schema)** ([link](https://learn.microsoft.com/en-us/azure/cost-management-billing/dataset-schema/cost-usage-details-focus))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Create exports with FOCUS (Cost Management)** ([link](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-improved-exports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cost Management dataset schema index** ([link](https://learn.microsoft.com/en-us/azure/cost-management-billing/dataset-schema/schema-index))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **The FinOps Framework** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/finops-framework))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Compute** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/compute))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Databases** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/databases))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **General** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/general))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Library** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/library))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Networking** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/networking))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Storage** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/storage))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Web** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/best-practices/web))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Conduct Iteration** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/conduct-iteration))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Create Fabric Workspace Finops** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/fabric/create-fabric-workspace-finops))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Conformance Full Report** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/conformance-full-report))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Conformance Summary** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/conformance-summary))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Convert** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/convert))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Mapping** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/mapping))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Metadata** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/metadata))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Validate** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/focus/validate))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Capabilities** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/capabilities))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Assessment** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/assessment))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Education** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/education))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Governance** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/governance))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Intersecting Disciplines** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/intersecting-disciplines))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Invoicing Chargeback** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/invoicing-chargeback))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manage Finops** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/manage-finops))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Onboarding** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/onboarding))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Operations** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/operations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Tools Services** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/manage/tools-services))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Architecting** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/architecting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Licensing** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/licensing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Optimize Cloud Usage Cost** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/optimize-cloud-usage-cost))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Rates** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/rates))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Sustainability** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/sustainability))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workloads** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/optimize/workloads))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Benchmarking** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/benchmarking))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Budgeting** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/budgeting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Forecasting** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/forecasting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Planning** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/planning))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Quantify Business Value** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/quantify-business-value))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Unit Economics** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/quantify/unit-economics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Allocation** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/understand/allocation))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Anomalies** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/understand/anomalies))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ingestion** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/understand/ingestion))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Reporting** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/understand/reporting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Understand Cloud Usage Cost** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/framework/understand/understand-cloud-usage-cost))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Implementing Finops Guide** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/implementing-finops-guide))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Finops Alerts** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/alerts/configure-finops-alerts))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Alerts Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/alerts/finops-alerts-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Modules** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/bicep-registry/modules))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Scheduled Actions** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/bicep-registry/scheduled-actions))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Changelog** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/changelog))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Lake Storage Connectivity** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/data-lake-storage-connectivity))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Toolkit Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/finops-toolkit-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Contributors** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/contributors))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Dictionary** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/data-dictionary))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Deploy** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/deploy))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Errors** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/errors))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Help Options** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/help-options))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Support** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/support))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Terms** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/help/terms))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Compatibility** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/compatibility))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Ai** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-ai))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Ai Copilot Studio** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-ai-copilot-studio))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Dashboards** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-dashboards))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Recommendations** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-recommendations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Remote Hubs** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-remote-hubs))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Scopes** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/configure-scopes))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Model** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/data-model))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Processing** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/data-processing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Deploy** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/deploy))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Hubs Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/finops-hubs-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Private Networking** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/private-networking))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Savings Calculations** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/savings-calculations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Template** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/template))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upgrade** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/hubs/upgrade))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Open Data** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Workspaces** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/configure-workspaces))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Customize** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/customize))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Faq** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/faq))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Reports** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Setup Options** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/setup-options))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Suppress Recommendations** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/optimization-engine/suppress-recommendations))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Connector** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/connector))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cost Summary** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/cost-summary))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Governance** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/governance))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Help Me Choose** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/help-me-choose))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Invoicing** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/invoicing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Rate Optimization** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/rate-optimization))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Reports** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Setup** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/setup))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Template App** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/template-app))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Workload Optimization** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/power-bi/workload-optimization))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Add Finopsserviceprincipal** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/add-finopsserviceprincipal))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cost Management Commands** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/cost-management-commands))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopscostexport** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/get-finopscostexport))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **New Finopscostexport** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/new-finopscostexport))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Remove Finopscostexport** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/remove-finopscostexport))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Start Finopscostexport** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/cost/start-finopscostexport))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopspricingunit** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/data/get-finopspricingunit))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopsregion** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/data/get-finopsregion))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopsresourcetype** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/data/get-finopsresourcetype))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopsservice** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/data/get-finopsservice))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Open Data Commands** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/data/open-data-commands))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Deploy Finopshub** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/deploy-finopshub))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Hubs Commands** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/finops-hubs-commands))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopshub** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/get-finopshub))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Initialize Finopshubdeployment** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/initialize-finopshubdeployment))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Register Finopshubproviders** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/register-finopshubproviders))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Remove Finopshub** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/remove-finopshub))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Remove Finopshubscope** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/hubs/remove-finopshubscope))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Powershell Commands** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/powershell-commands))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Toolkit Commands** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/toolkit/finops-toolkit-commands))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Finopstoolkitversion** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/powershell/toolkit/get-finopstoolkitversion))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Roadmap** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/roadmap))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Customize Workbooks** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/workbooks/customize-workbooks))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Finops Workbooks Overview** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/workbooks/finops-workbooks-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Governance** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/workbooks/governance))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Optimization** ([link](https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/workbooks/optimization))
+  - Body changed (+58 chars) ** DATE UNCHANGED **

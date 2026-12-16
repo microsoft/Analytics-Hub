@@ -1,7 +1,39 @@
 {
-  "runAt": "2026-12-15T12:18:21.661Z",
+  "runAt": "2026-12-16T12:17:56.104Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583101",
+      "title": "SharePoint: Prompt Gallery in Copilot",
+      "status": "In development",
+      "description": "<p>The Prompt Gallery in Copilot in SharePoint offers ready-to-use prompts for common SharePoint tasks. It helps users get started quickly, discover what Copilot can do across sites, pages, lists, and libraries, and customize prompts to fit their needs.</p>\n<p>Users can open the Prompt Gallery from the Copilot button in the bottom-right corner of SharePoint or the + button in the Copilot chat pane, then explore prompts across categories such as Create, Edit, Organize, Automate, Find, and Analyze.</p>",
+      "created": "2026-12-16T00:15:09",
+      "modified": "2026-12-16T00:15:09",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "8378e3f6c32a8f2b"
+    },
+    {
+      "id": "579904",
+      "title": "Microsoft Copilot (Microsoft 365): Learning Agent personalization updates",
+      "status": "In development",
+      "description": "<p>Learning Agent now personalizes learning for each user. Based on the memory across Teams, chats, emails, meeting transcripts, it provides a personalized homepage and learning experience in the agent.</p>",
+      "created": "2026-12-16T00:11:17",
+      "modified": "2026-12-16T00:11:17",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "60dc05470e0e279f"
+    },
     {
       "id": "583088",
       "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
@@ -58,7 +90,7 @@
       "status": "In development",
       "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.</p>",
       "created": "2026-12-11T23:02:19",
-      "modified": "2026-12-11T23:02:19",
+      "modified": "2026-12-16T00:09:13",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -396,7 +428,7 @@
       "status": "In development",
       "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions.</p>",
       "created": "2026-12-04T00:17:04",
-      "modified": "2026-12-04T00:17:04",
+      "modified": "2026-12-16T00:03:07",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -578,10 +610,10 @@
     {
       "id": "581736",
       "title": "Microsoft Copilot (Microsoft 365): Enhanced prompt categories for Microsoft 365 Copilot",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Enhanced prompt categories provide a detailed view of Copilot Chat usage by users with a Microsoft 365 Copilot license. Copilot Chat prompts are classified into 13 categories and 41 subcategories, which show how users apply Copilot Chat in their work. The enhanced categories replace the four legacy prompt categories in the Microsoft Copilot Dashboard: \"Ask and find,\" \"Catch up,\" \"Draft and brainstorm\" and \"Other.\"</p>",
       "created": "2026-11-30T23:56:15",
-      "modified": "2026-11-30T23:56:15",
+      "modified": "2026-12-16T00:04:06",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -910,10 +942,10 @@
     {
       "id": "571887",
       "title": "Microsoft Copilot (Microsoft 365): Copilot Code",
-      "status": "In development",
+      "status": "Rolling out",
       "description": "<p>Copilot Code is a new AI-powered coding experience in Microsoft Copilot that helps people turn ideas into working software, starting from the work they already do and building through natural language, grounded in their work by Work IQ. Projects can be published as managed apps on Copilot Managed Runtime with IT in control, and can optionally extend when connected to GitHub repositories and pull requests for review and further development.</p>",
       "created": "2026-11-17T18:36:41",
-      "modified": "2026-11-17T18:36:41",
+      "modified": "2026-12-16T00:12:30",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -2482,10 +2514,10 @@
     {
       "id": "571394",
       "title": "Microsoft Copilot (Microsoft 365): Use Dataverse Business Skills in Sales Agent",
-      "status": "In development",
+      "status": "Launched",
       "description": "<p>Business Skills are natural language instructions authored and stored in Microsoft Dataverse that teach Sales Agent how work gets done within a specific organization. Business Skills enable organizations to create natural language instructions for Sales Agent to follow, which represent their business processes, policies, and business knowledge. Business skills can represent common sales workflows such as lead qualification, pipeline reviews, account planning, opportunity scoring, account brief creation, or organization-specific sales methodologies. Sales Agent uses the instructions in Business Skills to deliver responses that align with the customer's business processes and guidance.</p>\n<p>Sellers can interact with Sales agent using natural language and receive responses that are guided by their organization's Business Skills, following admin defined sales processes, applying company specific guidance, and surface insights that reflect how the organization operations.</p>\n<p>Administrators enable the required Dataverse capabilities, create and manage Business skills within Dataverse, and control Business skill access. Business skills can be authored using natural language instructions and associated with the organization's CRM environment.</p>",
       "created": "2026-10-02T22:01:21",
-      "modified": "2026-10-02T22:01:21",
+      "modified": "2026-12-16T00:18:55",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Desktop",
@@ -11337,10 +11369,10 @@
     {
       "id": "472031",
       "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
-      "status": "In development",
-      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed. #copilotcontrolsystem</p>",
+      "status": "Cancelled",
+      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed.<br>\nNote: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.<br>\n#copilotcontrolsystem</p>",
       "created": "2024-12-20T00:00:02",
-      "modified": "2026-09-09T22:36:54",
+      "modified": "2026-12-16T00:24:58",
       "tags": [
         "GCC",
         "GCC High",
@@ -11349,7 +11381,7 @@
         "Microsoft Purview",
         "General Availability"
       ],
-      "descHash": "76c33a1a786c73b1"
+      "descHash": "de3e12a5c204e249"
     },
     {
       "id": "405753",

@@ -1,0 +1,257 @@
+# Viva Insights Watch - 2026-12-16
+
+Run: 2026-12-16T12:18:23.406Z
+
+**124 change(s) detected.** 124 pages verified, 91 updated within window (since 2026-07-01).
+
+
+## CRITICAL
+
+- **Advanced insights metric reference (metric definitions)** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/metrics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Metric rules (how metrics are calculated in queries)** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/metric-rules))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Person query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/person-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Query results (metric output)** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/query-results))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/copilot-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **GitHub query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/github-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Agent Query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/agent-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Metric Availability** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/metric-availability))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Metric definitions (end-user)** ([link](https://learn.microsoft.com/en-us/viva/insights/use/metric-definitions))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Introduction to Viva Insights advanced insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/introduction-to-advanced-insights))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft Copilot Dashboard (Viva Insights)** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-dashboard))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot analytics reports in Viva Insights** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/copilot-analytics-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Publish advanced insights (Power BI templates)** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/publish-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Viva Insights advanced insights privacy** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/privacy/privacy))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Assign user roles in advanced insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/assign-user-roles))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Advanced insights environment requirements** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/environment-requirements))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Supported environments for advanced insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/supported-environments))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Team insights (manager experience)** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/team-insights))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Privacy guide for admins (personal insights)** ([link](https://learn.microsoft.com/en-us/viva/insights/personal/overview/privacy-guide-admins))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Viva feature access management** ([link](https://learn.microsoft.com/en-us/viva/feature-access-management))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Introduction to Microsoft Viva Insights** ([link](https://learn.microsoft.com/en-us/viva/insights/introduction))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Admin Center** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/admin-center))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Admin Digest Email** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/admin-digest-email))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Delete Copilot Studio Agents Data** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/delete-copilot-studio-agents-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Domain Suppression** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/domain-suppression))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Enable Filters For Reports** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/enable-filters-for-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Entra Plus Csv Upload** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/entra-plus-csv-upload))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Export Insights Data Glint** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/export-insights-data-glint))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **General Settings** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/general-settings))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Business Data Azure** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-business-data-azure))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Business Data Csv** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-business-data-csv))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Org Data Azure** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-org-data-azure))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Org Data First** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-org-data-first))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Org Data Subsequent** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-org-data-subsequent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Import Survey Glint** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/import-survey-glint))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Keyword Suppression** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/keyword-suppression))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manage Settings Copilot Dashboard** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/manage-settings-copilot-dashboard))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Org Data Overview** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/org-data-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Partitions** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/partitions))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Prepare Org Data** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/prepare-org-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Rules Validation Errors** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/rules-validation-errors))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upload Org Data Admin Center** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/upload-org-data-admin-center))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upload Org Data Copilot** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/upload-org-data-copilot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upload Org Data First** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/upload-org-data-first))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upload Org Data Subsequent** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/admin/upload-org-data-subsequent))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Analysis Intro** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analysis-intro))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Cost Query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/ai-cost-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Attribute Clones** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/attribute-clones))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Auto Deletion Report Content** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/auto-deletion-report-content))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Change Management Queries** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/change-management-queries))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Collaborators** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/collaborators))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cross Collaboration** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/cross-collaboration))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cross Collaboration G2g** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/cross-collaboration-g2g))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cross Collaboration P2g** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/cross-collaboration-p2g))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Cross Collaboration P2p** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/cross-collaboration-p2p))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Custom Metrics** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/custom-metrics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Customize Reports** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/customize-reports))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Quality Analyst Experience** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/data-quality-analyst-experience))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Export Query Data Microsoft Fabric** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/export-query-data-microsoft-fabric))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **External Collaboration** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/external-collaboration))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Filters** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/filters))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Meeting Query** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/meeting-query))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Network Collaboration Insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/network-collaboration-insights))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Person Query Overview** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/person-query-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Power Bi Connector** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/power-bi-connector))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Reports Page** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/reports-page))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Business Resilience** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/business-resilience))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Business Impact** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-business-impact))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Employee Experience Outcome Report** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-employee-experience-outcome-report))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot For Sales Adoption** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-for-sales-adoption))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Headlines** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-headlines))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Latest Usage** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-latest-usage))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Studio Agents** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/copilot-studio-agents))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Glint** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/glint))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Growth Inclusion Engagement** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/growth-inclusion-engagement))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Hybrid Workforce Experience** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/hybrid-workforce-experience))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Impact Explorer** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/impact-explorer))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Introduction To Templates** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/introduction-to-templates))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Learning Culture** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/learning-culture))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manager Effectiveness** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/manager-effectiveness))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Meeting Effectiveness** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/meeting-effectiveness))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft 365 Copilot Adoption** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-adoption))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Microsoft 365 Copilot Impact** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/microsoft-365-copilot-impact))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Onboarding** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/onboarding))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Power Bi Faq Troubleshoot** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/power-bi-faq-troubleshoot))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Recurring Meeting** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/recurring-meeting))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Skills Landscape** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/skills-landscape))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ways Of Working** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/ways-of-working))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Wellbeing** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/templates/wellbeing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Vivainsights Python Package** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/vivainsights-python-package))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Vivainsights R Package** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/analyst/vivainsights-r-package))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Behavioral Insights Data** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/behavioral-insights-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Allowlist Urls** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/allowlist-urls))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Faq** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/faq))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Glossary** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/glossary))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Supported Languages** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/reference/supported-languages))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Assign Licenses** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/assign-licenses))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Configure Personal Insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/configure-personal-insights))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Control Analysis Powershell** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/control-analysis-powershell))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Data Residency** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/data-residency))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Enable Disable Behavioral Insights** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/enable-disable-behavioral-insights))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Entra Groups Roles** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/entra-groups-roles))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Landing** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/landing))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Manager Settings** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/manager-settings))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Privacy Settings** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/privacy-settings))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Setup Overview** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/setup-overview))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Teams Admin Setup** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/teams-admin-setup))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Upload Data** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/upload-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **User Roles** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/setup-maint/user-roles))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Video Learning Courses** ([link](https://learn.microsoft.com/en-us/viva/insights/advanced/video-learning-courses))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Analytics Introduction** ([link](https://learn.microsoft.com/en-us/viva/insights/copilot-analytics-introduction))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Copilot Data Privacy Security** ([link](https://learn.microsoft.com/en-us/viva/insights/copilot-data-privacy-security))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Get Insights Support** ([link](https://learn.microsoft.com/en-us/viva/insights/get-insights-support))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Identification Copilot Analytics** ([link](https://learn.microsoft.com/en-us/viva/insights/identification-copilot-analytics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Agent Dashboard** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/agent-dashboard))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Ai Cost Dashboard** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/ai-cost-dashboard))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Delegate Access** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/delegate-access))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Export Agent Data** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/export-agent-data))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Export Ai Cost Metrics** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/export-ai-cost-metrics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Export Copilot Metrics** ([link](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/export-copilot-metrics))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Activity Report** ([link](https://learn.microsoft.com/en-us/viva/insights/personal/overview/activity-report))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Mya Faq** ([link](https://learn.microsoft.com/en-us/viva/insights/personal/overview/mya-faq))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Mya Service Description** ([link](https://learn.microsoft.com/en-us/viva/insights/personal/overview/mya-service-description))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
+- **Deployment Guide** ([link](https://learn.microsoft.com/en-us/viva/insights/personal/setup/deployment-guide))
+  - Body changed (+58 chars) ** DATE UNCHANGED **
