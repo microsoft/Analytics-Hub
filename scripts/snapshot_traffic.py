@@ -47,6 +47,7 @@ REPOS: list[str] = [
     "microsoft/What-I-did-with-Cowork",
     "microsoft/CoworkDashboard",
     "microsoft/CoworkSuperUser",
+    "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
     "microsoft/ValueLens-for-Microsoft-Copilot",
     "microsoft/ConsumptionCentral-for-Microsoft-Copilot",
     "microsoft/AgentEvaluator-for-Copilot-Studio",
