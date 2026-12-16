@@ -4,7 +4,7 @@
     "checkedAt": "2026-12-16T03:08:20.785648Z",
     "apiStatus": 401
   },
-  "lastUpdated": "2026-12-16T03:08:20.466812Z",
+  "lastUpdated": "2026-12-16T03:57:04.717545Z",
   "repos": {
     "microsoft/Analytics-Hub": {
       "meta": {
@@ -33683,6 +33683,402 @@
         }
       ],
       "lastTrafficSync": "2026-12-14"
+    },
+    "microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots": {
+      "dailyViews": {
+        "2026-11-30": {
+          "count": 134,
+          "uniques": 94
+        },
+        "2026-12-01": {
+          "count": 132,
+          "uniques": 84
+        },
+        "2026-12-02": {
+          "count": 198,
+          "uniques": 88
+        },
+        "2026-12-03": {
+          "count": 165,
+          "uniques": 90
+        },
+        "2026-12-04": {
+          "count": 128,
+          "uniques": 73
+        },
+        "2026-12-05": {
+          "count": 53,
+          "uniques": 33
+        },
+        "2026-12-06": {
+          "count": 130,
+          "uniques": 61
+        },
+        "2026-12-07": {
+          "count": 136,
+          "uniques": 82
+        },
+        "2026-12-08": {
+          "count": 143,
+          "uniques": 98
+        },
+        "2026-12-09": {
+          "count": 173,
+          "uniques": 94
+        },
+        "2026-12-10": {
+          "count": 141,
+          "uniques": 86
+        },
+        "2026-12-11": {
+          "count": 182,
+          "uniques": 112
+        },
+        "2026-12-12": {
+          "count": 70,
+          "uniques": 47
+        },
+        "2026-12-13": {
+          "count": 87,
+          "uniques": 36
+        }
+      },
+      "dailyClones": {
+        "2026-11-30": {
+          "count": 94,
+          "uniques": 14
+        },
+        "2026-12-01": {
+          "count": 177,
+          "uniques": 39
+        },
+        "2026-12-02": {
+          "count": 210,
+          "uniques": 39
+        },
+        "2026-12-03": {
+          "count": 133,
+          "uniques": 42
+        },
+        "2026-12-04": {
+          "count": 121,
+          "uniques": 24
+        },
+        "2026-12-05": {
+          "count": 54,
+          "uniques": 11
+        },
+        "2026-12-06": {
+          "count": 50,
+          "uniques": 16
+        },
+        "2026-12-07": {
+          "count": 97,
+          "uniques": 7
+        },
+        "2026-12-08": {
+          "count": 307,
+          "uniques": 38
+        },
+        "2026-12-09": {
+          "count": 195,
+          "uniques": 44
+        },
+        "2026-12-10": {
+          "count": 129,
+          "uniques": 28
+        },
+        "2026-12-11": {
+          "count": 84,
+          "uniques": 26
+        },
+        "2026-12-12": {
+          "count": 227,
+          "uniques": 100
+        },
+        "2026-12-13": {
+          "count": 157,
+          "uniques": 40
+        }
+      },
+      "meta": {
+        "stars": 19,
+        "forks": 3,
+        "watchers": 1,
+        "openIssues": 40,
+        "pushedAt": "2026-12-15T23:03:10Z",
+        "defaultBranch": "main"
+      },
+      "releases": {
+        "totalDownloads": 918,
+        "assetCount": 119,
+        "releaseCount": 25,
+        "assets": [
+          {
+            "name": "install.ps1",
+            "downloads": 86,
+            "release": "installer-v0.6.9",
+            "publishedAt": "2026-11-03T16:07:19Z",
+            "size": 26031
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe",
+            "downloads": 66,
+            "release": "installer-v0.6.9",
+            "publishedAt": "2026-11-03T16:07:19Z",
+            "size": 102979072
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 50,
+            "release": "installer-v0.6.8-rc.2",
+            "publishedAt": "2026-10-21T08:47:25Z",
+            "size": 26171
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 43,
+            "release": "installer-v0.6.9",
+            "publishedAt": "2026-11-03T16:07:19Z",
+            "size": 102963877
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 39,
+            "release": "installer-v0.6.7",
+            "publishedAt": "2026-10-19T18:38:13Z",
+            "size": 26151
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe",
+            "downloads": 29,
+            "release": "installer-v0.6.7",
+            "publishedAt": "2026-10-19T18:38:13Z",
+            "size": 102759936
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 29,
+            "release": "installer-v0.6.7",
+            "publishedAt": "2026-10-19T18:38:13Z",
+            "size": 102745906
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe",
+            "downloads": 16,
+            "release": "installer-v0.5.1",
+            "publishedAt": "2026-10-12T14:27:56Z",
+            "size": 121156608
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 14,
+            "release": "installer-v0.6.8",
+            "publishedAt": "2026-10-26T09:07:21Z",
+            "size": 26151
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 14,
+            "release": "installer-v0.6.5",
+            "publishedAt": "2026-10-14T14:29:07Z",
+            "size": 23781
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 12,
+            "release": "installer-v0.7.1",
+            "publishedAt": "2026-12-09T13:30:19Z",
+            "size": 26456
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe",
+            "downloads": 12,
+            "release": "installer-v0.6.8",
+            "publishedAt": "2026-10-26T09:07:21Z",
+            "size": 102940672
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 11,
+            "release": "installer-v0.6.8-rc.2",
+            "publishedAt": "2026-10-21T08:47:25Z",
+            "size": 102782550
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 11,
+            "release": "installer-v0.6.6",
+            "publishedAt": "2026-10-17T12:43:26Z",
+            "size": 26151
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 10,
+            "release": "installer-v0.7.5",
+            "publishedAt": "2026-12-13T19:37:18Z",
+            "size": 110244271
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 10,
+            "release": "installer-v0.6.8",
+            "publishedAt": "2026-10-26T09:07:21Z",
+            "size": 102925294
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 10,
+            "release": "installer-v0.6.8-rc.1",
+            "publishedAt": "2026-10-20T12:59:21Z",
+            "size": 26171
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 10,
+            "release": "installer-v0.6.2",
+            "publishedAt": "2026-10-14T07:21:27Z",
+            "size": 20542
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 10,
+            "release": "installer-v0.6.3",
+            "publishedAt": "2026-10-14T10:38:46Z",
+            "size": 23777
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 10,
+            "release": "installer-v0.6.0",
+            "publishedAt": "2026-10-13T15:23:27Z",
+            "size": 20444
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 9,
+            "release": "installer-v0.7.9",
+            "publishedAt": "2026-12-15T09:03:21Z",
+            "size": 26456
+          },
+          {
+            "name": "AnalyticsHubInstaller.zip",
+            "downloads": 9,
+            "release": "installer-v0.6.6",
+            "publishedAt": "2026-10-17T12:43:26Z",
+            "size": 102728091
+          },
+          {
+            "name": "install.ps1",
+            "downloads": 9,
+            "release": "installer-v0.6.1",
+            "publishedAt": "2026-10-13T21:33:33Z",
+            "size": 20542
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe",
+            "downloads": 8,
+            "release": "installer-v0.6.6",
+            "publishedAt": "2026-10-17T12:43:26Z",
+            "size": 102742528
+          },
+          {
+            "name": "AnalyticsHubInstaller.exe.sha256",
+            "downloads": 8,
+            "release": "installer-v0.6.6",
+            "publishedAt": "2026-10-17T12:43:26Z",
+            "size": 92
+          }
+        ]
+      },
+      "dailyDownloads": {
+        "2026-12-16": 918
+      },
+      "referrers": [
+        {
+          "referrer": "github.com",
+          "count": 238,
+          "uniques": 133
+        },
+        {
+          "referrer": "teams.public.onecdn.static.microsoft",
+          "count": 34,
+          "uniques": 22
+        },
+        {
+          "referrer": "Google",
+          "count": 22,
+          "uniques": 15
+        },
+        {
+          "referrer": "Bing",
+          "count": 10,
+          "uniques": 5
+        }
+      ],
+      "paths": [
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
+          "title": "Overview",
+          "count": 350,
+          "uniques": 208
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/tree/main",
+          "title": "/tree/main",
+          "count": 54,
+          "uniques": 26
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md",
+          "title": "/blob/main/docs/PREREQUISITES.md",
+          "count": 33,
+          "uniques": 17
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/APP-GUIDE.md",
+          "title": "/blob/main/docs/APP-GUIDE.md",
+          "count": 32,
+          "uniques": 21
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/pulls",
+          "title": "/pulls",
+          "count": 31,
+          "uniques": 10
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/MANUAL-INSTALL.md",
+          "title": "/blob/main/docs/MANUAL-INSTALL.md",
+          "count": 26,
+          "uniques": 18
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/ARCHITECTURE.md",
+          "title": "/blob/main/docs/ARCHITECTURE.md",
+          "count": 26,
+          "uniques": 11
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/INSTALL.md",
+          "title": "/blob/main/docs/INSTALL.md",
+          "count": 25,
+          "uniques": 17
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/SETUP-SUMMARY.md",
+          "title": "/blob/main/docs/SETUP-SUMMARY.md",
+          "count": 22,
+          "uniques": 11
+        },
+        {
+          "path": "/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/installer/README.md",
+          "title": "/blob/main/installer/README.md",
+          "count": 20,
+          "uniques": 7
+        }
+      ],
+      "lastTrafficSync": "2026-12-16"
     }
   },
   "sites": {
