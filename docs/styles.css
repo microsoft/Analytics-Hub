@@ -1335,6 +1335,7 @@ a:hover { text-decoration: underline; }
   color: var(--text-muted, inherit);
 }
 .cc-feature-ctas { display: flex; flex-wrap: wrap; gap: .5rem; }
+.cc-feature-ctas a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .cc-feature-video video,
 .cc-feature-video iframe {
   width: 100%;
@@ -1401,6 +1402,9 @@ a:hover { text-decoration: underline; }
 .cc-feature-secondary {
   background: var(--surface);
   grid-template-columns: 1.05fr 1fr;
+}
+@media (max-width: 860px) {
+  .cc-feature-secondary { grid-template-columns: 1fr; }
 }
 .cc-feature-secondary .cc-feature-eyebrow { color: var(--accent-3, #00B294); }
 .cc-feature-secondary .cc-feature-caveat {
