@@ -1,8 +1,39 @@
 {
-  "runAt": "2026-12-16T12:15:56.599Z",
+  "runAt": "2026-12-17T12:16:01.383Z",
   "feed": "compliance",
   "windowStart": "2026-07-01",
   "pages": [
+    {
+      "id": "microsoft-365-data-residency-m365-dr-what-is-data-residency",
+      "tier": 1,
+      "title": "What is Microsoft 365 data residency (data-residency route)",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-what-is-data-residency",
+      "why": "Newly referenced route for the existing data residency definitions and FAQ; keeps coverage when documentation links move from the enterprise route.",
+      "ok": true,
+      "discovered": false,
+      "isNew": false,
+      "msDate": "2026-10-08T00:00:00Z",
+      "gitCommit": "a42b2351ce1e4dc0d79f6b2cea51572ab29e5230",
+      "wordCount": "1276",
+      "bodyHash": "140ef022f9983b90",
+      "bodyLen": 10063,
+      "sections": [
+        "Data at rest",
+        "Data in processing",
+        "Why data residency matters",
+        "Microsoft 365 Durable Commitments on Data Location",
+        "General data and privacy FAQ",
+        "How does Microsoft define data?",
+        "Does the location of your customer data have a direct impact on your end users' experience?",
+        "How does Microsoft help me comply with my national, regional, and industry-specific regulations?",
+        "Who can access your data and according to what rules?",
+        "Does Microsoft access your data?",
+        "How does Microsoft secure your data?",
+        "Does Microsoft 365 encrypt your data?",
+        "Why do I see my Microsoft 365 service requests for my data at rest connecting to servers in countries or regions outside of my region?"
+      ],
+      "inWindow": true
+    },
     {
       "id": "studio-geo-residency",
       "tier": 2,
@@ -548,37 +579,6 @@
         "Related articles"
       ],
       "inWindow": false
-    },
-    {
-      "id": "microsoft-365-data-residency-m365-dr-what-is-data-residency",
-      "tier": 3,
-      "title": "M365 Dr What Is Data Residency",
-      "url": "https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-what-is-data-residency",
-      "why": "Auto-discovered from the documentation tree for this product area.",
-      "ok": true,
-      "discovered": true,
-      "isNew": true,
-      "msDate": "2026-10-08T00:00:00Z",
-      "gitCommit": "a42b2351ce1e4dc0d79f6b2cea51572ab29e5230",
-      "wordCount": "1276",
-      "bodyHash": "140ef022f9983b90",
-      "bodyLen": 10063,
-      "sections": [
-        "Data at rest",
-        "Data in processing",
-        "Why data residency matters",
-        "Microsoft 365 Durable Commitments on Data Location",
-        "General data and privacy FAQ",
-        "How does Microsoft define data?",
-        "Does the location of your customer data have a direct impact on your end users' experience?",
-        "How does Microsoft help me comply with my national, regional, and industry-specific regulations?",
-        "Who can access your data and according to what rules?",
-        "Does Microsoft access your data?",
-        "How does Microsoft secure your data?",
-        "Does Microsoft 365 encrypt your data?",
-        "Why do I see my Microsoft 365 service requests for my data at rest connecting to servers in countries or regions outside of my region?"
-      ],
-      "inWindow": true
     },
     {
       "id": "privacy-eudb-change-log",

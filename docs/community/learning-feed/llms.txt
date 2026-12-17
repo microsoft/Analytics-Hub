@@ -21,7 +21,7 @@ A daily, deterministic feed of REAL changes to public Microsoft Copilot guidance
 - **`changes[]` — what actually moved.** Only pages/items that changed since the prior scan. This is the list to answer "what changed recently?" Each entry has `date, product, area, title, change, changeType, before, after, severity, url, kind, tags`.
 - **`catalog[]` — current state for grounding.** The current ms.date/status + url of every tracked page/item. Use this to answer "what is the current guidance/status/source for X?" Do NOT treat catalog rows as changes.
 
-Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, licensing, copilot-credits, admin-center, in-development, teams, insights, analytics, copilot-studio, api, adoption, copilot-chat, compliance, dashboard, ga, openai, preview, worldwide).
+Branch deterministically on `changeType` (no NLP needed): `revised` (routine date/body move), `silent-edit` (body changed, published date did NOT — high-stakes), `structure-change` (section added/removed), `new-page`, `status-changed` (roadmap/MC transition), `item-added`, `post-added`, `desc-updated`. Severity is `major` or `minor`. Filter by `tags` for topic retrieval (top tags: github-copilot, agent, model, licensing, copilot-credits, admin-center, in-development, teams, insights, analytics, api, adoption, copilot-studio, copilot-chat, compliance, dashboard, ga, openai, preview, worldwide).
 
 ## Sources
 
@@ -31,16 +31,16 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - docs.github.com (GitHub Copilot docs)
 - FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec (FOCUS releases)
 
-## Most recent changes (sample — see the data endpoint for all 2859; catalog holds 1320 current-state rows)
+## Most recent changes (sample — see the data endpoint for all 2903; catalog holds 1322 current-state rows)
 
-- [2026-12-16] (revised) Microsoft 365 Copilot (general): M365 Dr Compare Offerings — 2026-10-08T00:00:00Z → 2026-12-16T00:00:00Z — https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-compare-offerings
-- [2026-12-16] (revised) Microsoft 365 Copilot (general): M365 Dr Choose Solution — 2026-10-08T00:00:00Z → 2026-12-16T00:00:00Z — https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-choose-solution
-- [2026-12-16] (revised) Microsoft 365 Copilot (general): M365 Dr Key Terms Definitions — 2026-10-08T00:00:00Z → 2026-12-16T00:00:00Z — https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-key-terms-definitions
-- [2026-12-16] (revised) GitHub Copilot: Copilot AI adoption phases — 16495 chars → 16641 chars (+146) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases
-- [2026-12-16] (revised) Copilot in Teams: Copilot usage metrics API and export fields — 90375 chars → 90521 chars (+146) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
-- [2026-12-16] (revised) GitHub Copilot: Repository insights metrics — 21942 chars → 22088 chars (+146) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics
-- [2026-12-16] (revised) GitHub Copilot: About premium requests — 18379 chars → 18525 chars (+146) — https://docs.github.com/en/copilot/managing-copilot/monitoring-usage-and-entitlements/about-premium-requests
-- [2026-12-16] (revised) GitHub Copilot: Plans for GitHub Copilot — 25375 chars → 25550 chars (+175) — https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot
+- [2026-12-17] (revised) GitHub Copilot: Copilot AI adoption phases — 16641 chars → 16675 chars (+34) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases
+- [2026-12-17] (revised) Copilot in Teams: Copilot usage metrics API and export fields — 90521 chars → 90555 chars (+34) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
+- [2026-12-17] (revised) GitHub Copilot: Repository insights metrics — 22088 chars → 22122 chars (+34) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/repository-insights-metrics
+- [2026-12-17] (revised) GitHub Copilot: About premium requests — 18525 chars → 18559 chars (+34) — https://docs.github.com/en/copilot/managing-copilot/monitoring-usage-and-entitlements/about-premium-requests
+- [2026-12-17] (revised) GitHub Copilot: Plans for GitHub Copilot — 25550 chars → 25584 chars (+34) — https://docs.github.com/en/copilot/about-github-copilot/plans-for-github-copilot
+- [2026-12-17] (revised) GitHub Copilot: Monitoring your Copilot usage and entitlements — 16669 chars → 16703 chars (+34) — https://docs.github.com/en/copilot/managing-copilot/understanding-and-managing-copilot-usage/monitoring-your-copilot-usage-and-entitlements
+- [2026-12-17] (revised) GitHub Copilot: Industry comparisons for Copilot usage metrics — 20036 chars → 20070 chars (+34) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/industry-comparisons
+- [2026-12-17] (revised) GitHub Copilot: Coverage and requirements for Copilot usage metrics — 18379 chars → 18413 chars (+34) — https://docs.github.com/en/copilot/reference/copilot-usage-metrics/usage-metrics-coverage
 
 ## Links
 
@@ -48,4 +48,4 @@ Branch deterministically on `changeType` (no NLP needed): `revised` (routine dat
 - Data endpoint: https://microsoft.github.io/Analytics-Hub/community/learning-feed/feed-data.json
 - Repository (MIT): https://github.com/microsoft/Analytics-Hub
 
-_Generated 2026-12-16T12:19:33.671Z. Confirm any change against its linked source before acting._
+_Generated 2026-12-17T12:18:30.069Z. Confirm any change against its linked source before acting._

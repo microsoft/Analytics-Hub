@@ -1,7 +1,39 @@
 {
-  "runAt": "2026-12-16T12:17:56.104Z",
+  "runAt": "2026-12-17T12:18:00.289Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583238",
+      "title": "Microsoft Edge: Personalize Microsoft 365 Copilot responses with Edge browsing data",
+      "status": "In development",
+      "description": "<p>Microsoft 365 Copilot can use Microsoft Edge browsing data, including page content, to provide more relevant, personalized responses. For example, users can ask M365 Copilot to find pages they’ve visited in Microsoft Edge, such as an article they read last week or pages they used to troubleshoot an issue.</p>\n<p>This feature is off by default. Admins must enable the new Microsoft Edge policy before users can turn it on. Users who are signed in to Microsoft Edge with an Entra ID account and have an eligible Microsoft 365 Copilot license can then turn on the feature in Microsoft Edge settings or Microsoft 365 Copilot.</p>\n<p>Browsing data is shared only after the user turns on the feature. Shared browsing data is stored in the organization's Microsoft 365 tenant, handled according to the organization's policies, and isn't used to train AI models. InPrivate and guest browsing are excluded. Users can turn off the feature at any time, which stops sharing and deletes browsing data that was previously shared.</p>",
+      "created": "2026-12-17T00:15:34",
+      "modified": "2026-12-17T00:15:34",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)",
+        "General Availability"
+      ],
+      "descHash": "6bc483f7e4e72566"
+    },
+    {
+      "id": "580466",
+      "title": "Dynamics 365 Finance and Operations cross-app: Access Dynamics 365 ERP apps data in Work IQ",
+      "status": "In development",
+      "description": "<p>Using Work IQ, users will be able to use Copilot Chat, Cowork and Agents to retrieve data from the most commonly used finance and operations entities. This will provide governed access to critical ERP data and operations through natural language.</p>",
+      "created": "2026-12-17T00:01:09",
+      "modified": "2026-12-17T00:01:09",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "Dynamics 365 Finance and Operations cross-app",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "67b315d55f18ec62"
+    },
     {
       "id": "583101",
       "title": "SharePoint: Prompt Gallery in Copilot",
@@ -5556,17 +5588,17 @@
     {
       "id": "559389",
       "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-      "status": "In development",
-      "description": "Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go.",
+      "status": "Cancelled",
+      "description": "<p>Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
       "created": "2026-03-26T23:15:28",
-      "modified": "2026-03-26T23:15:28",
+      "modified": "2026-12-17T00:05:11",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
         "Outlook",
         "General Availability"
       ],
-      "descHash": "4e99f7d671c8457a"
+      "descHash": "4b53ba503b99bf60"
     },
     {
       "id": "501120",
@@ -10216,16 +10248,15 @@
     {
       "id": "497132",
       "title": "SharePoint: Text Editor Copilot 'Refine' update ",
-      "status": "In development",
-      "description": "SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content. ",
+      "status": "Launched",
+      "description": "<p>SharePoint is updating the capabilities of its text editor Copilot. Now, you can not only use copilot to rewrite your existing text but also use it to keep writing or add a grounding document. By answering the question \"what do you want copilot to change\", you can perform any number of refinements to your existing content.</p>",
       "created": "2025-07-09T23:00:43",
-      "modified": "2025-07-09T23:00:43",
+      "modified": "2026-12-16T17:17:08",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
         "SharePoint",
-        "General Availability",
-        "Targeted Release"
+        "General Availability"
       ],
       "descHash": "914c690b9a1cb731"
     },
