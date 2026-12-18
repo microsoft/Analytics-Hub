@@ -725,6 +725,115 @@
       ]
     },
     {
+      "id": "datahub",
+      "name": "DataHub App",
+      "blurb": "The DataHub App's Power BI report: Copilot, agent, Cowork and autopilot adoption, value and governance from the Purview audit log, refreshed daily in your own tenant. Shown here on invented sample data.",
+      "repo": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
+      "sourceKey": "DataHub App",
+      "embedUrl": "https://msit.powerbi.com/reportEmbed?reportId=ab174ed0-232d-48fb-95ba-d45bef61c520&autoAuth=true&ctid=72f988bf-86f1-41af-91ab-2d7cd011db47&actionBarEnabled=true&reportCopilotInEmbed=true",
+      "height": 720,
+      "requirements": {
+        "roles": [
+          {
+            "label": "Global Administrator or Privileged Role Administrator (admin consent)",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#entra-admin"
+          },
+          {
+            "label": "Fabric Administrator (tenant settings)",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#fabric-admin-about-5-minutes"
+          },
+          {
+            "label": "Purview audit logging on",
+            "url": "https://learn.microsoft.com/purview/audit-log-enable-disable"
+          }
+        ],
+        "software": [
+          {
+            "label": "Fabric capacity (F2+ or free trial), or an Azure subscription",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#at-a-glance"
+          },
+          {
+            "label": "Power BI Pro or Premium Per User",
+            "url": "https://learn.microsoft.com/power-bi/fundamentals/service-features-license-type"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "label": "README & setup guide",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots#readme",
+          "kind": "doc"
+        },
+        {
+          "label": "Prerequisites and admin checklist",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md",
+          "kind": "doc"
+        },
+        {
+          "label": "Installer releases",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/releases/latest",
+          "kind": "doc"
+        },
+        {
+          "label": "Try the app demo (no sign-in)",
+          "url": "https://ai-datalab.github.io/demo/copilot-datahub/",
+          "kind": "doc"
+        }
+      ]
+    },
+    {
+      "id": "m365-usage",
+      "name": "M365 Usage",
+      "blurb": "The DataHub App's optional M365 Usage add-on: Microsoft 365 and Copilot activity across apps, sessions and user cohorts, from audit rollups on Fabric. Shown here on invented sample data.",
+      "repo": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots",
+      "sourceKey": "DataHub App",
+      "embedUrl": "https://msit.powerbi.com/reportEmbed?reportId=a5d92a94-04d1-4c8f-930d-a1c996c420d4&autoAuth=true&ctid=72f988bf-86f1-41af-91ab-2d7cd011db47&actionBarEnabled=true&reportCopilotInEmbed=true",
+      "height": 720,
+      "requirements": {
+        "roles": [
+          {
+            "label": "Global Administrator or Privileged Role Administrator (admin consent)",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#entra-admin"
+          },
+          {
+            "label": "Fabric Administrator (tenant settings)",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#fabric-admin-about-5-minutes"
+          },
+          {
+            "label": "Purview audit logging on",
+            "url": "https://learn.microsoft.com/purview/audit-log-enable-disable"
+          }
+        ],
+        "software": [
+          {
+            "label": "Fabric capacity (F2+ or free trial); Fabric only",
+            "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/PREREQUISITES.md#at-a-glance"
+          },
+          {
+            "label": "Power BI Pro or Premium Per User",
+            "url": "https://learn.microsoft.com/power-bi/fundamentals/service-features-license-type"
+          }
+        ]
+      },
+      "resources": [
+        {
+          "label": "M365 Usage setup, sources and limits",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/blob/main/docs/M365-USAGE.md",
+          "kind": "doc"
+        },
+        {
+          "label": "DataHub App README",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots#readme",
+          "kind": "doc"
+        },
+        {
+          "label": "Installer releases",
+          "url": "https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots/releases/latest",
+          "kind": "doc"
+        }
+      ]
+    },
+    {
       "id": "agent-evaluator",
       "name": "Agent Evaluator",
       "blurb": "Deep evaluation for Copilot Studio agents — sessions, turns, errors, sub-agent calls, quality and performance, topics, knowledge grounding, CSAT and message-credit consumption. Reads the conversation transcripts themselves, so every number has a real conversation behind it. Local CSV, Dataverse and Fabric paths, chosen by one parameter; sample data included.",
