@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-21T12:18:06.046Z",
+  "runAt": "2026-12-22T12:17:13.925Z",
   "feed": "m365usage",
   "windowStart": "2026-07-01",
   "pages": [
@@ -90,9 +90,9 @@
       "discovered": false,
       "isNew": false,
       "msDate": "2026-08-28T00:00:00Z",
-      "gitCommit": "86826991ed43d16b1a1bfa9336b1d4b2ac83114b",
-      "wordCount": "1606",
-      "bodyHash": "5a0444075738b493",
+      "gitCommit": "49f8d225c3bcfce3f1af8b4b1137fdf5d0077368",
+      "wordCount": "1604",
+      "bodyHash": "837708a822c239cf",
       "bodyLen": 10878,
       "sections": [
         "Watch: Act on a usage report in Microsoft 365",
@@ -149,6 +149,23 @@
         "Interpret the Microsoft browser usage report"
       ],
       "inWindow": false
+    },
+    {
+      "id": "microsoft-365-admin-activity-reports-clipchamp-activity",
+      "tier": 3,
+      "title": "Clipchamp Activity",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity",
+      "why": "Auto-discovered from the documentation tree for this product area.",
+      "ok": true,
+      "discovered": true,
+      "isNew": true,
+      "msDate": "2026-12-03T00:00:00Z",
+      "gitCommit": "49f8d225c3bcfce3f1af8b4b1137fdf5d0077368",
+      "wordCount": "584",
+      "bodyHash": "842b30819a1ffe2a",
+      "bodyLen": 5177,
+      "sections": [],
+      "inWindow": true
     },
     {
       "id": "microsoft-365-admin-activity-reports-cowork-usage-report",

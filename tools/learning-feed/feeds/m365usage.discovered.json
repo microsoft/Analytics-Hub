@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-21T12:16:25.905Z",
+  "generatedAt": "2026-12-22T12:15:39.117Z",
   "feed": "m365usage",
   "stats": {
-    "total": 51,
-    "newSincePrev": 0
+    "total": 52,
+    "newSincePrev": 1
   },
-  "newPages": [],
+  "newPages": [
+    "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity"
+  ],
   "pages": [
     {
       "id": "copilot-microsoft-365-track-copilot-adoption",
@@ -26,6 +28,11 @@
       "id": "microsoft-365-admin-activity-reports-browser-usage-report",
       "title": "Browser Usage Report",
       "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/browser-usage-report"
+    },
+    {
+      "id": "microsoft-365-admin-activity-reports-clipchamp-activity",
+      "title": "Clipchamp Activity",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity"
     },
     {
       "id": "microsoft-365-admin-activity-reports-cowork-usage-report",
