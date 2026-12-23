@@ -1,7 +1,37 @@
 {
-  "runAt": "2026-12-22T12:17:40.078Z",
+  "runAt": "2026-12-23T12:17:44.030Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583886",
+      "title": "SharePoint: AI-powered workflows",
+      "status": "In development",
+      "description": "<p>Users can create workflows using natural language and combine AI capabilities with existing workflow actions to automate business processes.</p>\n<p>AI steps can analyze and reason over SharePoint content, and workflows can run automatically based on triggers or schedules. For example, when a new document is uploaded to a SharePoint library, a workflow can review it against business requirements, identify potential issues, and notify the appropriate people. AI steps in workflows consume Copilot Credits.</p>",
+      "created": "2026-12-23T00:15:15",
+      "modified": "2026-12-23T00:15:15",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "Web",
+        "SharePoint",
+        "General Availability"
+      ],
+      "descHash": "2d99c387d406664f"
+    },
+    {
+      "id": "583635",
+      "title": "Microsoft Purview: Data Loss Prevention for Microsoft Cowork",
+      "status": "In development",
+      "description": "<p>Microsoft Purview Data Loss Prevention (DLP) is expanding to Microsoft Cowork, allowing data security admins to use a single policy across Microsoft 365 Copilot and Cowork.</p>\n<p>This integration helps protect sensitive AI interactions by:</p>\n<ul>\n<li>Preventing the use of labeled knowledge sources</li>\n<li>Blocking prompts that contain supported sensitive information types</li>\n<li>Restricting sensitive prompts from being sent to Bing for web search</li>\n</ul>",
+      "created": "2026-12-23T00:15:15",
+      "modified": "2026-12-23T00:15:15",
+      "tags": [
+        "GCC High",
+        "Web",
+        "Microsoft Purview",
+        "General Availability"
+      ],
+      "descHash": "578a727f2168ee74"
+    },
     {
       "id": "583099",
       "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
@@ -1174,10 +1204,10 @@
     {
       "id": "578859",
       "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
-      "status": "Rolling out",
+      "status": "Launched",
       "description": "<p>Agents and supervisors can use Copilot in the Queues app on Mobile to quickly understand and follow up on customer conversations. From shared call history, users can ask questions about a past call and use Copilot to surface relevant information and insights from the conversation, helping them get up to speed and take the next step without having to review the entire call</p>",
       "created": "2026-11-04T00:02:09",
-      "modified": "2026-12-08T00:18:46",
+      "modified": "2026-12-23T00:12:27",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Android",
@@ -2563,7 +2593,7 @@
       "status": "In development",
       "description": "<p>In Outlook, Copilot now works side by side with users to draft, refine, and format emails conversationally, powered by the same agentic capabilities available in Word, Excel, and PowerPoint.</p>",
       "created": "2026-10-02T22:01:21",
-      "modified": "2026-10-02T22:01:21",
+      "modified": "2026-12-23T00:13:49",
       "tags": [
         "GCC",
         "GCC High",
@@ -5182,23 +5212,6 @@
       "descHash": "9900c42f4c9a7483"
     },
     {
-      "id": "560538",
-      "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-      "status": "Cancelled",
-      "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br>\n#copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
-      "created": "2026-04-21T23:00:01",
-      "modified": "2026-12-11T23:02:19",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "1983d267f183b5ab"
-    },
-    {
       "id": "560537",
       "title": "Microsoft Copilot (Microsoft 365): Create a presentation with Copilot in PowerPoint directly from the PowerPoint Web App",
       "status": "Launched",
@@ -5496,22 +5509,6 @@
       "descHash": "a60c0058e5c1d947"
     },
     {
-      "id": "559106",
-      "title": "Microsoft Purview: Data Loss Prevention - DLP Policy Change Insights with Security Copilot",
-      "status": "Cancelled",
-      "description": "<p>Introduce an AI-powered capability leveraging Microsoft Security Copilot to automatically generate natural language explanations of changes made to DLP policies after each update within Microsoft Purview. This feature will analyze policy version deltas (pre-update vs. post-update) and produce a structured, human-readable summary that clearly explains: What changed Where the change occurred (rule, condition, action, location, etc.) The impact of the change The potential enforcement implications The goal is to eliminate manual policy diff analysis, reduce configuration ambiguity, and improve governance transparency for compliance and security administrators. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-      "created": "2026-03-31T23:15:47",
-      "modified": "2026-12-11T00:13:55",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Purview",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "086ae0c19d287c26"
-    },
-    {
       "id": "559480",
       "title": "Microsoft Copilot (Microsoft 365): Create Excel spreadsheets from Copilot Notebooks",
       "status": "Launched",
@@ -5632,21 +5629,6 @@
         "General Availability"
       ],
       "descHash": "4937a0d04ee9194b"
-    },
-    {
-      "id": "559389",
-      "title": "Outlook: View, edit & share Copilot Pages with Outlook for Android",
-      "status": "Cancelled",
-      "description": "<p>Users can now view, edit and share Copilot Pages with Outlook for Android, making it easier to continue working with Copilot and colleagues while on the go. Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-      "created": "2026-03-26T23:15:28",
-      "modified": "2026-12-17T00:05:11",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Android",
-        "Outlook",
-        "General Availability"
-      ],
-      "descHash": "4b53ba503b99bf60"
     },
     {
       "id": "501120",
@@ -9266,23 +9248,6 @@
       "descHash": "f3603ae18f48b503"
     },
     {
-      "id": "506749",
-      "title": "Microsoft Viva: Copilot Analytics - Agent Dashboard.",
-      "status": "Cancelled",
-      "description": "<p>Viva Insights is creating an Agent Dashboard, designed to be a central place for leaders, delegates and analysts to understand how your organization is adopting agents. #copilotcontrolsystem Updated December 11, 2026: We have decided not to move forward with General Availability at this time. We apologize for any inconvenience.</p>",
-      "created": "2025-10-01T23:01:01",
-      "modified": "2026-12-11T23:02:19",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)",
-        "General Availability",
-        "Preview"
-      ],
-      "descHash": "930cfeb580623e21"
-    },
-    {
       "id": "502537",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Graph API enhancements for better Relevance & UX",
       "status": "Launched",
@@ -11336,22 +11301,6 @@
       "descHash": "494e38cabbec69ec"
     },
     {
-      "id": "480726",
-      "title": "Microsoft Viva: SharePoint agent analytics on Viva Insights",
-      "status": "Cancelled",
-      "description": "<p>Explore how your employees used key SharePoint agent features over a given time period and understand the ROI. #copilotcontrolsystem Note: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.</p>",
-      "created": "2025-02-14T00:15:58",
-      "modified": "2026-12-08T00:17:32",
-      "tags": [
-        "Worldwide (Standard Multi-Tenant)",
-        "Web",
-        "SharePoint",
-        "Microsoft Viva",
-        "General Availability"
-      ],
-      "descHash": "b45f9ac7e1566452"
-    },
-    {
       "id": "480725",
       "title": "SharePoint: AI citations analytics for documents and pages",
       "status": "Launched",
@@ -11429,23 +11378,6 @@
         "General Availability"
       ],
       "descHash": "30c1186954f34edc"
-    },
-    {
-      "id": "472031",
-      "title": "Data Loss Prevention- DLP Policy Change Insights with Security Copilot",
-      "status": "Cancelled",
-      "description": "<p>Copilot for Security in DLP can summarize DLP policies. This enhancement enables DLP admins to gain insights on coverage of policies viz. location, classifiers and notifications, and more.</p>\n<p>DLP admins can get these insights on all the policies or on few selected policies. They will be able to use prompts to gain deeper level view of how a policy is configured for their digital landscape. This helps them align their data posture on a regular basis and make corrections to policy posture as needed.<br>\nNote: This roadmap item is no longer accurate and will be removed from the roadmap. We apologize for any inconvenience.<br>\n#copilotcontrolsystem</p>",
-      "created": "2024-12-20T00:00:02",
-      "modified": "2026-12-16T00:24:58",
-      "tags": [
-        "GCC",
-        "GCC High",
-        "DoD",
-        "Web",
-        "Microsoft Purview",
-        "General Availability"
-      ],
-      "descHash": "de3e12a5c204e249"
     },
     {
       "id": "405753",

@@ -1,8 +1,25 @@
 {
-  "runAt": "2026-12-22T12:17:13.925Z",
+  "runAt": "2026-12-23T12:17:20.953Z",
   "feed": "m365usage",
   "windowStart": "2026-07-01",
   "pages": [
+    {
+      "id": "microsoft-365-admin-activity-reports-clipchamp-activity",
+      "tier": 2,
+      "title": "Microsoft Clipchamp usage report (not generally available)",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity",
+      "why": "Defines intentional player/editor activity, including Copilot interactions, user-level export fields and the report's pre-GA availability caveat.",
+      "ok": true,
+      "discovered": false,
+      "isNew": false,
+      "msDate": "2026-12-03T00:00:00Z",
+      "gitCommit": "49f8d225c3bcfce3f1af8b4b1137fdf5d0077368",
+      "wordCount": "584",
+      "bodyHash": "842b30819a1ffe2a",
+      "bodyLen": 5177,
+      "sections": [],
+      "inWindow": true
+    },
     {
       "id": "track-copilot-adoption",
       "tier": 1,
@@ -149,23 +166,6 @@
         "Interpret the Microsoft browser usage report"
       ],
       "inWindow": false
-    },
-    {
-      "id": "microsoft-365-admin-activity-reports-clipchamp-activity",
-      "tier": 3,
-      "title": "Clipchamp Activity",
-      "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/clipchamp-activity",
-      "why": "Auto-discovered from the documentation tree for this product area.",
-      "ok": true,
-      "discovered": true,
-      "isNew": true,
-      "msDate": "2026-12-03T00:00:00Z",
-      "gitCommit": "49f8d225c3bcfce3f1af8b4b1137fdf5d0077368",
-      "wordCount": "584",
-      "bodyHash": "842b30819a1ffe2a",
-      "bodyLen": 5177,
-      "sections": [],
-      "inWindow": true
     },
     {
       "id": "microsoft-365-admin-activity-reports-cowork-usage-report",
