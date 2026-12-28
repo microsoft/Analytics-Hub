@@ -1,10 +1,10 @@
 {
   "trafficToken": {
     "expiresAt": "2026-12-24T16:54:28Z",
-    "checkedAt": "2026-12-27T03:09:08.048797Z",
+    "checkedAt": "2026-12-28T03:10:02.628757Z",
     "apiStatus": 401
   },
-  "lastUpdated": "2026-12-27T03:09:07.308495Z",
+  "lastUpdated": "2026-12-28T03:10:02.260192Z",
   "repos": {
     "microsoft/Analytics-Hub": {
       "meta": {
@@ -20945,6 +20945,10 @@
         "2026-12-25": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-26": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "dailyClones": {
@@ -21875,6 +21879,10 @@
         "2026-12-25": {
           "count": 0,
           "uniques": 0
+        },
+        "2026-12-26": {
+          "count": 0,
+          "uniques": 0
         }
       },
       "referrers": [
@@ -21892,7 +21900,7 @@
           "uniques": 1
         }
       ],
-      "lastTrafficSync": "2026-12-27"
+      "lastTrafficSync": "2026-12-28"
     },
     "microsoft/PAX-Cookbook": {
       "dailyViews": {
@@ -107829,6 +107837,343 @@
               {
                 "url": "https://microsoft.github.io/Analytics-Hub/FinOps-Cowork/app/finops.html",
                 "visitsCount": 1
+              }
+            ]
+          }
+        ],
+        "2026-12-28": [
+          {
+            "metricName": "DeadClickCount",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 2.94,
+                "sessionsWithoutMetricPercentage": 97.06,
+                "pagesViews": 2,
+                "subTotal": 2
+              }
+            ]
+          },
+          {
+            "metricName": "ExcessiveScroll",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "RageClickCount",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "QuickbackClick",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 1.47,
+                "sessionsWithoutMetricPercentage": 98.53,
+                "pagesViews": 3,
+                "subTotal": 3
+              }
+            ]
+          },
+          {
+            "metricName": "ScriptErrorCount",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "ErrorClickCount",
+            "information": [
+              {
+                "sessionsCount": 68,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "ScrollDepth",
+            "information": [
+              {
+                "averageScrollDepth": 44.17
+              }
+            ]
+          },
+          {
+            "metricName": "Traffic",
+            "information": [
+              {
+                "totalSessionCount": 68,
+                "totalBotSessionCount": 11,
+                "distinctUserCount": 52,
+                "pagesPerSessionPercentage": 1.3529411764705883
+              }
+            ]
+          },
+          {
+            "metricName": "EngagementTime",
+            "information": [
+              {
+                "totalTime": 170,
+                "activeTime": 41
+              }
+            ]
+          },
+          {
+            "metricName": "Browser",
+            "information": [
+              {
+                "name": "Edge",
+                "sessionsCount": 35
+              },
+              {
+                "name": "Chrome",
+                "sessionsCount": 19
+              },
+              {
+                "name": "EdgeMobile",
+                "sessionsCount": 8
+              },
+              {
+                "name": "Firefox",
+                "sessionsCount": 3
+              },
+              {
+                "name": "ChromeMobile",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Safari",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "Device",
+            "information": [
+              {
+                "name": "PC",
+                "sessionsCount": 57
+              },
+              {
+                "name": "Mobile",
+                "sessionsCount": 11
+              }
+            ]
+          },
+          {
+            "metricName": "OS",
+            "information": [
+              {
+                "name": "Windows",
+                "sessionsCount": 33
+              },
+              {
+                "name": "MacOSX",
+                "sessionsCount": 21
+              },
+              {
+                "name": "IOS",
+                "sessionsCount": 8
+              },
+              {
+                "name": "Android",
+                "sessionsCount": 3
+              },
+              {
+                "name": "Linux",
+                "sessionsCount": 3
+              }
+            ]
+          },
+          {
+            "metricName": "Country",
+            "information": [
+              {
+                "name": "United States",
+                "sessionsCount": 24
+              },
+              {
+                "name": "Turkey",
+                "sessionsCount": 8
+              },
+              {
+                "name": "Australia",
+                "sessionsCount": 5
+              },
+              {
+                "name": "Mexico",
+                "sessionsCount": 4
+              },
+              {
+                "name": "Spain",
+                "sessionsCount": 3
+              },
+              {
+                "name": "Italy",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Japan",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Pakistan",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Singapore",
+                "sessionsCount": 2
+              },
+              {
+                "name": "South Africa",
+                "sessionsCount": 2
+              }
+            ]
+          },
+          {
+            "metricName": "PageTitle",
+            "information": [
+              {
+                "name": "Microsoft Copilot Adoption Dashboards | Analytics Hub",
+                "sessionsCount": 15
+              },
+              {
+                "name": "Which report should I use? \u2014 Reports \u00b7 Analytics Hub",
+                "sessionsCount": 12
+              },
+              {
+                "name": "Consumption Central for Microsoft Copilot \u00b7 Enablement guide \u00b7 Analytics Hub",
+                "sessionsCount": 7
+              },
+              {
+                "name": "Internal Demos \u2014 Live Report Walkthroughs \u00b7 Analytics Hub",
+                "sessionsCount": 7
+              },
+              {
+                "name": "Pages Analytics \u00b7 Analytics Hub",
+                "sessionsCount": 7
+              },
+              {
+                "name": "Copilot Credit Consumption & Cost \u2014 Templates, Tools & Methodology \u00b7 Analytics Hub",
+                "sessionsCount": 4
+              },
+              {
+                "name": "M365 Copilot Productivity ROI Calculator",
+                "sessionsCount": 4
+              },
+              {
+                "name": "Cowork Chargeback and Billing Report \u00b7 Enablement guide \u00b7 Analytics Hub",
+                "sessionsCount": 3
+              },
+              {
+                "name": "Microsoft Copilot Customer Case Studies \u2014 Real ROI & Adoption Outcomes \u00b7 Analytics Hub",
+                "sessionsCount": 3
+              },
+              {
+                "name": "ValueLens for Microsoft Copilot \u00b7 Enablement guide \u00b7 Analytics Hub",
+                "sessionsCount": 3
+              }
+            ]
+          },
+          {
+            "metricName": "ReferrerUrl",
+            "information": [
+              {
+                "name": "microsoft.github.io",
+                "sessionsCount": 24
+              },
+              {
+                "name": "github.com",
+                "sessionsCount": 3
+              },
+              {
+                "name": "mail.google.com",
+                "sessionsCount": 1
+              },
+              {
+                "name": "teams.public.onecdn.static.microsoft",
+                "sessionsCount": 1
+              },
+              {
+                "name": "www.bing.com",
+                "sessionsCount": 1
+              },
+              {
+                "name": "www.google.com",
+                "sessionsCount": 1
+              },
+              {
+                "name": "www.instagram.com",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "PopularPages",
+            "information": [
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/choose-report/",
+                "visitsCount": 24
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/",
+                "visitsCount": 15
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/demos/",
+                "visitsCount": 7
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/",
+                "visitsCount": 7
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/",
+                "visitsCount": 4
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/",
+                "visitsCount": 4
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/case-studies/",
+                "visitsCount": 3
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/",
+                "visitsCount": 2
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/",
+                "visitsCount": 2
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/updates/",
+                "visitsCount": 2
               }
             ]
           }
@@ -864735,6 +865080,1791 @@
               }
             ]
           }
+        ],
+        "2026-12-28": [
+          {
+            "metricName": "DeadClickCount",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 25,
+                "sessionsWithoutMetricPercentage": 75,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 10,
+                "sessionsWithoutMetricPercentage": 90,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ExcessiveScroll",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "RageClickCount",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "QuickbackClick",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 10,
+                "sessionsWithoutMetricPercentage": 90,
+                "pagesViews": 3,
+                "subTotal": 3,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScriptErrorCount",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ErrorClickCount",
+            "information": [
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 9,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 10,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "sessionsCount": 7,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScrollDepth",
+            "information": [
+              {
+                "averageScrollDepth": 29.29,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "averageScrollDepth": 24.45,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "averageScrollDepth": 26.78,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "averageScrollDepth": 28.83,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "averageScrollDepth": 37,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "averageScrollDepth": 33.86,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "averageScrollDepth": 34,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "averageScrollDepth": 17,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "averageScrollDepth": 35,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "averageScrollDepth": 28,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "averageScrollDepth": 27.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "averageScrollDepth": 61,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "averageScrollDepth": 33,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "averageScrollDepth": 32,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "averageScrollDepth": 99.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "averageScrollDepth": 76,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "averageScrollDepth": 84,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "averageScrollDepth": 62.79,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "averageScrollDepth": 64.67,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "averageScrollDepth": 28,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "averageScrollDepth": 28.29,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "averageScrollDepth": 80,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "averageScrollDepth": 75.67,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "Traffic",
+            "information": [
+              {
+                "totalSessionCount": 7,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalSessionCount": 9,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 7,
+                "pagesPerSessionPercentage": 2.3333333333333335,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalSessionCount": 8,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 8,
+                "pagesPerSessionPercentage": 2.375,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 1.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "totalSessionCount": 6,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1.3333333333333333,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 4.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 4.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 2,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalSessionCount": 10,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 9,
+                "pagesPerSessionPercentage": 2.8,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalSessionCount": 3,
+                "totalBotSessionCount": 2,
+                "distinctUserCount": 3,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 8,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "totalSessionCount": 7,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 5,
+                "pagesPerSessionPercentage": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 2,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/FinOps-Cowork/app/finops.html"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 2,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/demo.html"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "EngagementTime",
+            "information": [
+              {
+                "totalTime": 79,
+                "activeTime": 6,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalTime": 239,
+                "activeTime": 81,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalTime": 39,
+                "activeTime": 39,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalTime": 53,
+                "activeTime": 10,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalTime": 250,
+                "activeTime": 96,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalTime": 10,
+                "activeTime": 10,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav"
+              },
+              {
+                "totalTime": 178,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalTime": 309,
+                "activeTime": 5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalTime": 2,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=cowork-billing-report"
+              },
+              {
+                "totalTime": 304,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/work-request/"
+              },
+              {
+                "totalTime": 0,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=cowork-forecast-1#r=cowork-credit-forecasting"
+              },
+              {
+                "totalTime": 1,
+                "activeTime": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=value-lens"
+              },
+              {
+                "totalTime": 133,
+                "activeTime": 92,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalTime": 17,
+                "activeTime": 6,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=cowork-billing-report"
+              },
+              {
+                "totalTime": 304,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#d=ghcp-panel"
+              },
+              {
+                "totalTime": 137,
+                "activeTime": 135,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalTime": 2,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "totalTime": 12,
+                "activeTime": 12,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "totalTime": 9,
+                "activeTime": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalTime": 146,
+                "activeTime": 36,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalTime": 4,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "totalTime": 537,
+                "activeTime": 225,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#cowork-billing"
+              },
+              {
+                "totalTime": 22,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#r=value-lens"
+              },
+              {
+                "totalTime": 223,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalTime": 318,
+                "activeTime": 15,
+                "Url": "https://microsoft.github.io/Analytics-Hub/updates/?from=nav&copied=all"
+              },
+              {
+                "totalTime": 376,
+                "activeTime": 94,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "totalTime": 0,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          }
         ]
       },
       "dailySnapshots": {
@@ -898604,6 +900734,331 @@
               },
               {
                 "url": "https://microsoft.github.io/Analytics-Hub/tools/",
+                "visitsCount": 1
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/",
+                "visitsCount": 1
+              }
+            ]
+          }
+        ],
+        "2026-12-28": [
+          {
+            "metricName": "DeadClickCount",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 8.33,
+                "sessionsWithoutMetricPercentage": 91.67,
+                "pagesViews": 2,
+                "subTotal": 2
+              }
+            ]
+          },
+          {
+            "metricName": "ExcessiveScroll",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "RageClickCount",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "QuickbackClick",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "ScriptErrorCount",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "ErrorClickCount",
+            "information": [
+              {
+                "sessionsCount": 24,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0
+              }
+            ]
+          },
+          {
+            "metricName": "ScrollDepth",
+            "information": [
+              {
+                "averageScrollDepth": 42.92
+              }
+            ]
+          },
+          {
+            "metricName": "Traffic",
+            "information": [
+              {
+                "totalSessionCount": 24,
+                "totalBotSessionCount": 4,
+                "distinctUserCount": 19,
+                "pagesPerSessionPercentage": 1.625
+              }
+            ]
+          },
+          {
+            "metricName": "EngagementTime",
+            "information": [
+              {
+                "totalTime": 218,
+                "activeTime": 87
+              }
+            ]
+          },
+          {
+            "metricName": "Browser",
+            "information": [
+              {
+                "name": "Edge",
+                "sessionsCount": 12
+              },
+              {
+                "name": "Chrome",
+                "sessionsCount": 9
+              },
+              {
+                "name": "ChromeMobile",
+                "sessionsCount": 1
+              },
+              {
+                "name": "EdgeMobile",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Firefox",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "Device",
+            "information": [
+              {
+                "name": "PC",
+                "sessionsCount": 22
+              },
+              {
+                "name": "Mobile",
+                "sessionsCount": 2
+              }
+            ]
+          },
+          {
+            "metricName": "OS",
+            "information": [
+              {
+                "name": "Windows",
+                "sessionsCount": 14
+              },
+              {
+                "name": "MacOSX",
+                "sessionsCount": 7
+              },
+              {
+                "name": "Android",
+                "sessionsCount": 1
+              },
+              {
+                "name": "IOS",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Linux",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "Country",
+            "information": [
+              {
+                "name": "United States",
+                "sessionsCount": 9
+              },
+              {
+                "name": "Australia",
+                "sessionsCount": 5
+              },
+              {
+                "name": "Mexico",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Singapore",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Brazil",
+                "sessionsCount": 2
+              },
+              {
+                "name": "R\u00e9union",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Switzerland",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Egypt",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Finland",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "PageTitle",
+            "information": [
+              {
+                "name": "Microsoft Copilot Adoption Dashboards | Analytics Hub",
+                "sessionsCount": 9
+              },
+              {
+                "name": "Which report should I use? \u2014 Reports \u00b7 Analytics Hub",
+                "sessionsCount": 5
+              },
+              {
+                "name": "Internal Demos \u2014 Live Report Walkthroughs \u00b7 Analytics Hub",
+                "sessionsCount": 4
+              },
+              {
+                "name": "M365 Copilot Productivity ROI Calculator",
+                "sessionsCount": 4
+              },
+              {
+                "name": "Consumption Central for Microsoft Copilot \u00b7 Enablement guide \u00b7 Analytics Hub",
+                "sessionsCount": 2
+              },
+              {
+                "name": "Copilot Credit Consumption & Cost \u2014 Templates, Tools & Methodology \u00b7 Analytics Hub",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Cowork Credit Forecasting \u00b7 Analytics Hub",
+                "sessionsCount": 1
+              },
+              {
+                "name": "M365 Copilot Productivity ROI Projections",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Pages Analytics \u00b7 Analytics Hub",
+                "sessionsCount": 1
+              },
+              {
+                "name": "Polls \u2014 Community \u00b7 Analytics Hub",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "ReferrerUrl",
+            "information": [
+              {
+                "name": "microsoft.github.io",
+                "sessionsCount": 7
+              },
+              {
+                "name": "github.com",
+                "sessionsCount": 2
+              },
+              {
+                "name": "mail.google.com",
+                "sessionsCount": 1
+              },
+              {
+                "name": "teams.public.onecdn.static.microsoft",
+                "sessionsCount": 1
+              },
+              {
+                "name": "www.bing.com",
+                "sessionsCount": 1
+              },
+              {
+                "name": "www.instagram.com",
+                "sessionsCount": 1
+              }
+            ]
+          },
+          {
+            "metricName": "PopularPages",
+            "information": [
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/",
+                "visitsCount": 9
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/choose-report/",
+                "visitsCount": 7
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/demos/",
+                "visitsCount": 4
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/",
+                "visitsCount": 4
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/community/polls/",
+                "visitsCount": 1
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/",
+                "visitsCount": 1
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/",
+                "visitsCount": 1
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/team/",
+                "visitsCount": 1
+              },
+              {
+                "url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html",
                 "visitsCount": 1
               },
               {
@@ -978406,6 +980861,970 @@
                 "totalTime": 2,
                 "activeTime": 0,
                 "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalTime": 0,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          }
+        ],
+        "2026-12-28": [
+          {
+            "metricName": "DeadClickCount",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 25,
+                "sessionsWithoutMetricPercentage": 75,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 25,
+                "sessionsWithoutMetricPercentage": 75,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ExcessiveScroll",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "RageClickCount",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "QuickbackClick",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScriptErrorCount",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ErrorClickCount",
+            "information": [
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScrollDepth",
+            "information": [
+              {
+                "averageScrollDepth": 34,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "averageScrollDepth": 30.83,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "averageScrollDepth": 30.86,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "averageScrollDepth": 19,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "averageScrollDepth": 31.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "averageScrollDepth": 34,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "averageScrollDepth": 61,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "averageScrollDepth": 99.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "averageScrollDepth": 84,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "averageScrollDepth": 29.4,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "averageScrollDepth": 24,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "averageScrollDepth": 98.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "Traffic",
+            "information": [
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalSessionCount": 5,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 3.2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalSessionCount": 6,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 6,
+                "pagesPerSessionPercentage": 2.8333333333333335,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 3,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1.25,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 3,
+                "pagesPerSessionPercentage": 3.75,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/FinOps-Cowork/app/finops.html"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "EngagementTime",
+            "information": [
+              {
+                "totalTime": 3,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalTime": 221,
+                "activeTime": 137,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalTime": 39,
+                "activeTime": 39,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalTime": 14,
+                "activeTime": 14,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalTime": 649,
+                "activeTime": 341,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalTime": 99,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalTime": 309,
+                "activeTime": 5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalTime": 133,
+                "activeTime": 92,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalTime": 137,
+                "activeTime": 135,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalTime": 9,
+                "activeTime": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalTime": 26,
+                "activeTime": 23,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalTime": 558,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalTime": 730,
+                "activeTime": 189,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
               },
               {
                 "totalTime": 0,
@@ -1089491,6 +1092910,1151 @@
               {
                 "totalTime": 23,
                 "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "totalTime": 0,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          }
+        ],
+        "2026-12-28": [
+          {
+            "metricName": "DeadClickCount",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 25,
+                "sessionsWithoutMetricPercentage": 75,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 20,
+                "sessionsWithoutMetricPercentage": 80,
+                "pagesViews": 1,
+                "subTotal": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ExcessiveScroll",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "RageClickCount",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "QuickbackClick",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScriptErrorCount",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ErrorClickCount",
+            "information": [
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "sessionsCount": 8,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "sessionsCount": 6,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "sessionsCount": 4,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "sessionsCount": 5,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "sessionsCount": 3,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "sessionsCount": 1,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "sessionsCount": 2,
+                "sessionsWithMetricPercentage": 0,
+                "sessionsWithoutMetricPercentage": 100,
+                "pagesViews": 0,
+                "subTotal": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "ScrollDepth",
+            "information": [
+              {
+                "averageScrollDepth": 32,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "averageScrollDepth": 27.22,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "averageScrollDepth": 30.86,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "averageScrollDepth": 19,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "averageScrollDepth": 31.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "averageScrollDepth": 34,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "averageScrollDepth": 61,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "averageScrollDepth": 99.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "averageScrollDepth": 84,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "averageScrollDepth": 84,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "averageScrollDepth": 36,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "averageScrollDepth": 64.67,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "averageScrollDepth": 30,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "averageScrollDepth": 98.5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "averageScrollDepth": 100,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "Traffic",
+            "information": [
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalSessionCount": 8,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 7,
+                "pagesPerSessionPercentage": 2.375,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalSessionCount": 6,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 6,
+                "pagesPerSessionPercentage": 2.8333333333333335,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 3,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1.25,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalSessionCount": 4,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalSessionCount": 5,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 4,
+                "pagesPerSessionPercentage": 3.2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalSessionCount": 3,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 3,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "totalSessionCount": 3,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 1,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/FinOps-Cowork/app/finops.html"
+              },
+              {
+                "totalSessionCount": 0,
+                "totalBotSessionCount": 2,
+                "distinctUserCount": 0,
+                "pagesPerSessionPercentage": null,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/demo.html"
+              },
+              {
+                "totalSessionCount": 1,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 1,
+                "pagesPerSessionPercentage": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
+              },
+              {
+                "totalSessionCount": 2,
+                "totalBotSessionCount": 0,
+                "distinctUserCount": 2,
+                "pagesPerSessionPercentage": 1,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/cowork-credit-forecasting/"
+              }
+            ]
+          },
+          {
+            "metricName": "EngagementTime",
+            "information": [
+              {
+                "totalTime": 131,
+                "activeTime": 3,
+                "Url": "https://microsoft.github.io/Analytics-Hub/pages-analytics/"
+              },
+              {
+                "totalTime": 221,
+                "activeTime": 91,
+                "Url": "https://microsoft.github.io/Analytics-Hub/#top"
+              },
+              {
+                "totalTime": 39,
+                "activeTime": 39,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/polls/"
+              },
+              {
+                "totalTime": 14,
+                "activeTime": 14,
+                "Url": "https://microsoft.github.io/Analytics-Hub/"
+              },
+              {
+                "totalTime": 649,
+                "activeTime": 341,
+                "Url": "https://microsoft.github.io/Analytics-Hub/cowork-billing/"
+              },
+              {
+                "totalTime": 99,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/demos/#value-lens"
+              },
+              {
+                "totalTime": 309,
+                "activeTime": 5,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/#value-lens"
+              },
+              {
+                "totalTime": 133,
+                "activeTime": 92,
+                "Url": "https://microsoft.github.io/Analytics-Hub/team/"
+              },
+              {
+                "totalTime": 137,
+                "activeTime": 135,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/"
+              },
+              {
+                "totalTime": 2,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/community/roadmap-digest/"
+              },
+              {
+                "totalTime": 14,
+                "activeTime": 14,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/"
+              },
+              {
+                "totalTime": 9,
+                "activeTime": 9,
+                "Url": "https://microsoft.github.io/Analytics-Hub/tools/copilot-roi-calculator/roi-calculator.html"
+              },
+              {
+                "totalTime": 90,
+                "activeTime": 50,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/"
+              },
+              {
+                "totalTime": 4,
+                "activeTime": 2,
+                "Url": "https://microsoft.github.io/Analytics-Hub/case-studies/"
+              },
+              {
+                "totalTime": 373,
+                "activeTime": 0,
+                "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d#r=consumption-central"
+              },
+              {
+                "totalTime": 730,
+                "activeTime": 189,
                 "Url": "https://microsoft.github.io/Analytics-Hub/choose-report/?catalog=ceaf638c716b279d&route=2#r=cowork-super-user"
               },
               {
