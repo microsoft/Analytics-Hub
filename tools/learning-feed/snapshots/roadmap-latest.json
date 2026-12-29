@@ -1,7 +1,86 @@
 {
-  "runAt": "2026-12-28T16:52:28.684Z",
+  "runAt": "2026-12-29T12:17:41.107Z",
   "feed": "roadmap",
   "items": [
+    {
+      "id": "583881",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "status": "In development",
+      "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p>\n<ul>\n<li>Share from the workflows page or the designer.</li>\n<li>Review the connections the workflow uses and their permissions before sharing.</li>\n<li>See who the workflow is shared with when reopening Share.</li>\n<li>Co-owners can edit and run the workflow.</li>\n</ul>",
+      "created": "2026-12-29T00:15:13",
+      "modified": "2026-12-29T00:15:13",
+      "tags": [
+        "GCC High",
+        "Web",
+        "Microsoft Copilot Studio",
+        "General Availability"
+      ],
+      "descHash": "f8c73389243b848b"
+    },
+    {
+      "id": "583880",
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+      "status": "In development",
+      "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p>\n<ul>\n<li>Share from the workflows page or the designer.</li>\n<li>Review the connections the workflow uses and their permissions before sharing.</li>\n<li>See who the workflow is shared with when reopening Share.</li>\n<li>Co-owners can edit and run the workflow.</li>\n</ul>",
+      "created": "2026-12-29T00:15:13",
+      "modified": "2026-12-29T00:15:13",
+      "tags": [
+        "GCC",
+        "Web",
+        "Microsoft Copilot Studio",
+        "General Availability"
+      ],
+      "descHash": "f8c73389243b848b"
+    },
+    {
+      "id": "583879",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+      "status": "In development",
+      "description": "<p>Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.</p>",
+      "created": "2026-12-29T00:15:13",
+      "modified": "2026-12-29T00:15:13",
+      "tags": [
+        "GCC High",
+        "Web",
+        "Microsoft Copilot Studio",
+        "General Availability"
+      ],
+      "descHash": "5a1db457bd5499a5"
+    },
+    {
+      "id": "583878",
+      "title": "Copilot Studio: Service principal owner for workflows in GCC",
+      "status": "In development",
+      "description": "<p>In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.</p>",
+      "created": "2026-12-29T00:15:13",
+      "modified": "2026-12-29T00:15:13",
+      "tags": [
+        "GCC",
+        "Web",
+        "Microsoft Copilot Studio",
+        "General Availability"
+      ],
+      "descHash": "f45cbf350dcba450"
+    },
+    {
+      "id": "582581",
+      "title": " Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+      "status": "In development",
+      "description": "<p>We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including <strong>GitHub Copilot CLI</strong>, <strong>Claude Code</strong>, <strong>Codex</strong>, <strong>Cursor</strong>, and <strong>OpenCode</strong>.</p>\n<p>By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows.</p>\n<p><strong>What's new</strong></p>\n<ul>\n<li><strong>AI-assisted flow authoring</strong>: Create desktop flows from natural language instructions, reducing the need to manually configure individual actions.</li>\n<li><strong>Troubleshooting and maintenance:</strong> Use AI coding assistants to understand existing flows, investigate issues, and make changes through natural language instructions.</li>\n<li><strong>Bring your preferred AI coding assistant:</strong> Connect compatible AI coding CLIs to Power Automate for desktop through the MCP server.</li>\n<li><strong>Computer use-assisted UI automation authoring:</strong> Leverage the computer use capabilities of supported AI models to interact with applications, identify UI elements, capture selectors, and generate deterministic UI automation actions.</li>\n<li><strong>Integrated designer terminal:</strong> Access your AI coding CLI directly within the Power Automate for desktop designer to create, modify, and troubleshoot flows without switching between applications.</li>\n<li></li>\n</ul>\n<p><strong>AI-assisted authoring with deterministic execution</strong></p>\n<p>The MCP server enables makers to use AI during flow creation while retaining traditional RPA execution.<br>\nFor example, an AI coding assistant can use computer use capabilities to identify UI elements and generate corresponding Power Automate for desktop actions. Once created, these actions execute through PAD's automation framework without requiring the AI model to repeat the same interactions at runtime.<br>\nThis approach helps organizations reduce AI consumption during recurring executions while continuing to use their existing Power Automate licensing.</p>",
+      "created": "2026-12-29T00:04:11",
+      "modified": "2026-12-29T00:04:11",
+      "tags": [
+        "Worldwide (Standard Multi-Tenant)",
+        "GCC",
+        "GCC High",
+        "DoD",
+        "Desktop",
+        "Power Automate",
+        "General Availability",
+        "Preview"
+      ],
+      "descHash": "7b34b6c9082aa302"
+    },
     {
       "id": "583886",
       "title": "SharePoint: AI-powered workflows",
@@ -8483,10 +8562,10 @@
     {
       "id": "513284",
       "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
-      "status": "In development",
-      "description": "Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.",
+      "status": "Launched",
+      "description": "<p>Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.</p>",
       "created": "2025-10-24T22:00:49",
-      "modified": "2025-10-24T22:00:49",
+      "modified": "2026-12-29T00:09:44",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
@@ -8588,10 +8667,10 @@
     {
       "id": "515161",
       "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
-      "status": "In development",
-      "description": "Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.",
+      "status": "Launched",
+      "description": "<p>Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.</p>",
       "created": "2025-10-23T23:00:40",
-      "modified": "2025-10-23T23:00:40",
+      "modified": "2026-12-29T00:08:39",
       "tags": [
         "Worldwide (Standard Multi-Tenant)",
         "Web",
